@@ -1,47 +1,66 @@
-# [284] 직구 관세 더 냈다면 돌려받자 — 과오납 환급·경정청구 신청법
+# [284] 과오납 환급, 직구 관세 더 냈다면 돌려받자 — 경정청구·FTA 사후적용
 
 - status: publish / date: 2026-08-11T20:35:00 / link: https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%ea%b4%80%ec%84%b8-%eb%8d%94-%eb%83%88%eb%8b%a4%eb%a9%b4-%eb%8f%8c%eb%a0%a4%eb%b0%9b%ec%9e%90-%ea%b3%bc%ec%98%a4%eb%82%a9-%ed%99%98%ea%b8%89%c2%b7%ea%b2%bd%ec%a0%95/
-- 글자수(공백제외): 2995 / h2: 5 / 표: 1 / 리스트: 1
-- 내부링크: 2 / 외부링크: 1 / 이미지: 1(alt 1)
-- excerpt: 반품했거나 세금을 잘못 냈는데 그냥 넘어가지 않으셨나요. 직구 관세를 돌려받을 수 있는 경우와 경정청구·환급 신청 순서, 기한까지 정리했습니다.
+- 글자수(공백제외): 3078 / h2: 7 / 표: 2 / 리스트: 2
+- 내부링크: 3 / 외부링크: 2 / 이미지: 4(alt 4)
+- excerpt: 세금을 잘못 냈거나 FTA 원산지증명서를 늦게 받았는데 그냥 넘어가지 않으셨나요. 직구 관세를 돌려받는 경정청구·과오납 환급·FTA 사후적용의 기한과 신청 순서를 관세법 근거로 정리했습니다.
 
 ---
 
-<div class="geo-summary" style="margin:0 0 1.4em;padding:14px 18px;border-left:4px solid #c9a44a;background:#f7f4ec;border-radius:6px;font-size:15.5px;line-height:1.7;"><strong>한눈 요약</strong><br>결론부터 말하면, 잘못 냈거나 더 낸 직구 관세는 신청하면 돌려받을 수 있습니다. 반품·반송한 물건의 관세(위약물품 환급), 나중에 원산지증명서를 받은 FTA 사후적용(관세 0%), HS코드·세율 오적용, 중복 납부가 대표적인 환급 대상입니다. 경정청구는 원칙적으로 최초 납세신고일로부터 5년 이내에 하면 되며, 통관을 대행한 특송업체·관세사에 요청하거나 관세청 유니패스에서 직접 신청할 수 있습니다.</div>
-<p>직구를 하다 보면 관세를 낸 뒤에 "어? 이거 더 낸 것 같은데" 싶은 순간이 옵니다. 물건을 반품했는데 이미 세금은 냈거나, 원래 안 내도 될 걸 냈거나, 금액이 잘못 매겨진 경우입니다. 그런데 대부분은 "몇 만 원인데 뭐"라며 그냥 넘어갑니다. 결론부터 말하면, <strong>잘못 낸 관세는 신청하면 돌려받을 수 있습니다.</strong> 이걸 '과오납 환급'이라 하고, 세액을 바로잡는 절차를 '경정청구'라고 합니다. 의외로 많은 분이 이 제도를 몰라 그냥 손해를 봅니다.</p>
+<div class="geo-summary" style="margin:0 0 1.5em;padding:18px 20px;border-left:5px solid #c9a44a;background:#f7f4ec;border-radius:8px;font-size:17.5px;line-height:1.75;"><strong style="display:block;font-size:15px;color:#a9822f;letter-spacing:.02em;margin-bottom:4px;">📌 한눈 요약</strong>직구 관세를 잘못·더 냈다면 신청해서 돌려받을 수 있습니다. 세액을 바로잡는 절차가 경정청구로, 최초 납세신고일부터 5년 이내에 관세법 제38조의3에 따라 신청합니다. 특히 놓치기 쉬운 두 가지는 FTA 사후적용(원산지증명서를 나중에 받았을 때 수입신고 수리일부터 1년 이내 신청하면 관세율이 0%로 정정)과 HS코드·세율 오적용입니다. 반품·반송으로 낸 관세를 되돌려받는 위약물품 환급은 별도 제도(자가사용물품은 6개월)입니다. 신청은 통관을 대행한 특송업체·관세사에 요청하거나 관세청 유니패스에서 직접 할 수 있습니다.</div>
+<!--jl-toc--><nav class="jl-toc" aria-label="목차" style="margin:0 0 1.8em;padding:16px 20px;border:1px solid #e3e6ec;border-radius:12px;background:#fff;"><p style="margin:0 0 6px;font-size:15px;font-weight:800;color:#1f2a44;">이 글의 목차</p><ol style="margin:0;padding-left:20px;font-size:15px;line-height:1.8;"><li style="margin:2px 0;"><a href="#sec-1" style="color:#2c4a8a;text-decoration:none;">먼저 자가진단 — 나는 돌려받을 수 있나</a></li><li style="margin:2px 0;"><a href="#sec-2" style="color:#2c4a8a;text-decoration:none;">기한부터 확인 — 놓치면 못 돌려받는다</a></li><li style="margin:2px 0;"><a href="#sec-3" style="color:#2c4a8a;text-decoration:none;">가장 아깝게 놓치는 것 — FTA 사후적용</a></li><li style="margin:2px 0;"><a href="#sec-4" style="color:#2c4a8a;text-decoration:none;">세율·품목분류가 잘못 매겨진 경우</a></li><li style="margin:2px 0;"><a href="#sec-5" style="color:#2c4a8a;text-decoration:none;">실제 신청은 이렇게 한다</a></li><li style="margin:2px 0;"><a href="#sec-6" style="color:#2c4a8a;text-decoration:none;">소액이라 포기하기 전에 — 따져볼 기준</a></li><li style="margin:2px 0;"><a href="#sec-7" style="color:#2c4a8a;text-decoration:none;">자주 묻는 질문</a></li></ol></nav><!--/jl-toc-->
+<p>직구를 하다 보면 관세를 낸 뒤에 "어? 이거 더 낸 것 같은데" 싶은 순간이 옵니다. 원래 안 내도 될 걸 냈거나, 금액이 잘못 매겨졌거나, FTA로 관세가 0%인데 그냥 일반 세율로 낸 경우입니다. 그런데 대부분은 "몇 만 원인데 뭐"라며 넘어갑니다. 결론부터 말하면, <strong>잘못 낸 관세는 신청하면 돌려받을 수 있습니다.</strong> 세액을 바로잡는 절차를 '경정청구', 이미 더 낸 돈을 돌려받는 것을 '과오납 환급'이라고 합니다.</p>
 
-<h2 class="wp-block-heading">먼저 자가진단 — 나는 돌려받을 수 있나</h2>
+<h2 id="sec-1" class="wp-block-heading">먼저 자가진단 — 나는 돌려받을 수 있나</h2>
 <p>아래 중 하나라도 해당하면 환급 대상일 가능성이 있습니다.</p>
 <figure class="wp-block-table"><table>
 <thead><tr><th>이런 경우</th><th>돌려받는 근거</th></tr></thead>
 <tbody>
-<tr><td>물건을 반품·반송했다(계약과 다르거나 하자)</td><td>위약물품 환급 — 낸 관세를 되돌려받음</td></tr>
 <tr><td>결제 뒤 FTA 원산지증명서를 나중에 받았다</td><td>협정관세 사후적용 — 관세 0%로 정정</td></tr>
 <tr><td>품목분류(HS코드)나 세율이 잘못 적용됐다</td><td>과다 납부분 경정·환급</td></tr>
 <tr><td>같은 건을 중복 납부했다</td><td>과오납금 환급</td></tr>
+<tr><td>물건을 반품·반송했다(계약과 다르거나 하자)</td><td>위약물품·자가사용물품 재수출 환급 (→ 별도 제도)</td></tr>
 </tbody>
 </table></figure>
-<p>특히 <strong>반품</strong>과 <strong>FTA 사후적용</strong> 두 가지에서 놓치는 돈이 많습니다. 반품은 이렇습니다. 관세를 내고 통관까지 끝난 물건이라도, 사이즈가 안 맞거나 하자가 있어 해외로 <strong>반송</strong>하면 이미 낸 관세를 돌려받을 수 있습니다. 이걸 위약물품 환급이라고 하는데, "세금까지 냈으니 반품하면 손해"라고 지레 포기하는 분이 많지만 실제로는 되돌려받는 길이 열려 있습니다.</p>
-<p>FTA 사후적용은 더 아깝게 놓치는 경우입니다. 미국·유럽·중국 등 FTA 체결국 물건은 <strong>원산지증명서</strong>가 있으면 관세율이 0%가 되는 품목이 많은데, 구매 당시엔 증명서가 없어 일반 세율로 냈다가 나중에 판매자에게 받는 경우가 있습니다. 이때 사후에 협정관세를 적용해 <strong>냈던 관세를 통째로</strong> 돌려받을 수 있습니다. 세율이 왜 물건마다 다른지는 <a href="https://jaylog.co.kr/?p=42">HS코드란 무엇인가</a>에서, 세금이 어떻게 계산됐는지는 <a href="https://jaylog.co.kr/?p=27">관부가세 계산법</a>에서 확인하면 내가 더 냈는지 가늠할 수 있습니다.</p>
+<p>이 중 <strong>반품으로 낸 관세를 돌려받는 것</strong>은 절차와 기한이 조금 달라서, <a href="https://jaylog.co.kr/?p=113">직구 반품 관세 환급(6개월)</a>에서 따로 정리했습니다. 이 글은 나머지 — 특히 세액 자체가 잘못됐거나 FTA를 놓친 경우에 집중합니다.</p>
 
-<figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/08/customs-refund-claim-body.jpg" alt="관세 영수증과 환급 신청 서류 위로 돈이 되돌아오는 모습"/></figure><h2 class="wp-block-heading">얼마나, 언제까지 신청할 수 있나</h2>
+<h2 id="sec-2" class="wp-block-heading">기한부터 확인 — 놓치면 못 돌려받는다</h2>
+<figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/customs-refund-claim-body.jpg" alt="관세 영수증과 환급 신청 서류 위로 돈이 되돌아오는 모습"/></figure>
+<p>환급에서 가장 중요한 건 기한입니다. 근거 조문과 함께 정리하면 이렇습니다.</p>
+<figure class="wp-block-table"><table>
+<thead><tr><th>제도</th><th>기한</th><th>근거</th></tr></thead>
+<tbody>
+<tr><td>경정청구(세액 정정)</td><td>최초 납세신고일부터 <strong>5년</strong></td><td>관세법 제38조의3</td></tr>
+<tr><td>FTA 협정관세 사후적용</td><td>수입신고 수리일부터 <strong>1년</strong></td><td>FTA 관세법</td></tr>
+<tr><td>자가사용물품 반품 환급</td><td>수입신고 수리일부터 <strong>6개월</strong></td><td>관세법 제106조의2</td></tr>
+</tbody>
+</table><figcaption>출처: <a href="https://www.law.go.kr" target="_blank" rel="noopener">국가법령정보센터</a> 관세법 제38조의3·제106조의2, 자유무역협정(FTA)관세법 (2026년 기준).</figcaption></figure>
+<p>경정청구 기간이 5년으로 꽤 길어서, 몇 달 전은 물론 몇 년 전 건도 아직 늦지 않은 경우가 많습니다.</p>
 
-<p>돌려받는 금액은 잘못 낸 관세와 부가세 전부입니다. 중요한 건 <strong>기한</strong>입니다. 경정청구는 원칙적으로 <strong>최초로 납세신고를 한 날부터 5년 이내</strong>에 해야 합니다(관세법 기준). 생각보다 기간이 길어서, 몇 달 전 반품 건도 아직 늦지 않은 경우가 많습니다. 다만 위약물품 환급처럼 사안에 따라 별도의 요건과 기간이 있으니, 애매하면 서둘러 확인하는 편이 안전합니다.</p>
+<h2 id="sec-3" class="wp-block-heading">가장 아깝게 놓치는 것 — FTA 사후적용</h2>
+<figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/customs-refund-claim-body2.jpg" alt="관세 영수증과 환급 신청 서류 위로 돈이 되돌아오는 모습"/></figure>
+<p>미국·유럽·중국 등 FTA 체결국 물건은 <strong>원산지증명서</strong>가 있으면 관세율이 0%가 되는 품목이 많습니다. 그런데 구매 당시엔 증명서가 없어 일반 세율로 냈다가, 나중에 판매자에게 증명서를 받는 경우가 있습니다. 이때 <strong>수입신고 수리일부터 1년 이내</strong>에 협정관세 사후적용을 신청하면, 냈던 관세를 통째로 돌려받을 수 있습니다. 예를 들어 유럽에서 30만 원짜리 의류를 사며 관세 13%(약 3만9천 원)를 냈는데 나중에 원산지증명서를 받았다면, 사후적용으로 그 관세가 0원이 되어 낸 관세를 환급받습니다. 세율이 왜 물건마다 다른지는 <a href="https://jaylog.co.kr/?p=42">HS코드란 무엇인가</a>에서 확인할 수 있습니다.</p>
 
-<h2 class="wp-block-heading">실제 신청은 이렇게 한다</h2>
+<h2 id="sec-4" class="wp-block-heading">세율·품목분류가 잘못 매겨진 경우</h2>
+<figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/customs-refund-claim-body3.jpg" alt="관세 영수증과 환급 신청 서류 위로 돈이 되돌아오는 모습"/></figure>
+<p>같은 물건이라도 HS코드를 어떻게 잡느냐에 따라 세율이 달라집니다. 특송 통관 과정에서 품목이 실제보다 높은 세율로 분류돼 세금이 과다하게 나온 경우, 경정청구로 바로잡을 수 있습니다. 내 세금이 제대로 계산됐는지 가늠하려면 <a href="https://jaylog.co.kr/?p=27">관부가세 계산법</a>으로 대략 맞춰 보고, 실제 낸 금액과 크게 차이 나면 통관을 대행한 곳에 확인을 요청하세요.</p>
+
+<h2 id="sec-5" class="wp-block-heading">실제 신청은 이렇게 한다</h2>
 <p>직구 물건은 대부분 특송으로 들어와, 통관을 대행한 곳을 통하는 것이 가장 빠릅니다.</p>
 <ol>
-<li><strong>납부·통관 내역부터 확보</strong> — 관세 납부 영수증, 수입신고 내역, 반품이라면 반송 증빙(송장·환불 내역)을 모읍니다.</li>
-<li><strong>통관을 대행한 특송업체나 관세사에 요청</strong> — 개인이 직접 하기 번거로운 경정청구·환급 신청을 대행해 줍니다. 반품 건은 특히 이 경로가 편합니다.</li>
-<li><strong>직접 할 경우 관세청 유니패스</strong>에서 경정청구·환급을 신청할 수 있습니다. 개인통관고유부호로 로그인해 내 수입내역을 조회한 뒤 진행합니다.</li>
+<li><strong>납부·통관 내역부터 확보</strong> — 관세 납부 영수증, 수입신고 내역, FTA 건이라면 원산지증명서를 모읍니다.</li>
+<li><strong>통관을 대행한 특송업체나 관세사에 요청</strong> — 개인이 직접 하기 번거로운 경정청구·사후적용 신청을 대행해 줍니다.</li>
+<li><strong>직접 할 경우 관세청 유니패스</strong>에서 신청 — 개인통관고유부호로 로그인해 수입내역을 조회한 뒤 진행합니다.</li>
 <li><strong>환급 결정 후 계좌로 입금</strong> — 심사를 거쳐 지정한 계좌로 돌려받습니다.</li>
 </ol>
-<p>개인 직구족이 가장 자주 겪는 상황은 이렇습니다. 아마존·아이허브 등에서 산 물건을 반품했는데 특송사가 "환불은 판매자에게 받으세요"라고만 안내해, 정작 <strong>세금은 되돌려받을 수 있다는 걸 아무도 알려주지 않는</strong> 경우입니다. 이럴 땐 통관을 대행한 특송사 고객센터에 "위약물품 환급(반송분 관세 환급)을 신청하고 싶다"고 콕 집어 요청하세요. 담당자가 필요한 서류를 안내해 줍니다. 반송 송장과 판매자 환불 내역만 잘 갖춰 두면 절차 자체는 어렵지 않습니다.</p>
 
-<h2 class="wp-block-heading">소액이라 포기하기 전에 — 따져볼 기준</h2>
-<p>솔직히 몇 천 원 때문에 서류를 갖추는 건 실익이 없습니다. 하지만 반품한 물건의 세금이 수만 원 이상이거나, FTA로 관세율 자체가 통째로 빠질 수 있는 경우라면 이야기가 다릅니다. 판단 기준은 간단합니다. <strong>돌려받을 금액이 내 시간·수고보다 크면 신청하고, 아니면 넘긴다.</strong> 반품·위약물품은 금액이 큰 경우가 많아 대부분 신청할 값어치가 있고, 특송업체가 대행해 주면 품도 적게 듭니다. 정확한 요건과 내 건의 환급 가능 여부는 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a>(국번없이 125)이나 통관을 맡았던 관세사에게 확인하는 것이 가장 빠르고 정확합니다.</p>
-<h2 class="wp-block-heading">자주 묻는 질문</h2>
-<p><strong>Q. 직구 관세를 잘못 냈는데 언제까지 돌려받을 수 있나요</strong><br>경정청구는 원칙적으로 최초로 납세신고를 한 날부터 5년 이내에 하면 됩니다(관세법 기준). 기간이 생각보다 길어서 몇 달 전 반품 건도 아직 늦지 않은 경우가 많습니다. 다만 위약물품 환급처럼 사안에 따라 별도의 요건과 기간이 있으니, 애매하면 서둘러 관세청이나 관세사에 확인하는 편이 안전합니다.</p>
-<p><strong>Q. 반품한 직구 물건의 관세도 돌려받을 수 있나요</strong><br>네, 관세를 내고 통관까지 끝난 물건이라도 사이즈가 안 맞거나 하자가 있어 해외로 반송하면 이미 낸 관세와 부가세를 돌려받을 수 있습니다. 이를 위약물품 환급이라고 합니다. 통관을 대행한 특송사 고객센터에 '위약물품 환급(반송분 관세 환급)을 신청하고 싶다'고 콕 집어 요청하고, 반송 송장과 판매자 환불 내역을 갖추면 됩니다.</p>
-<p><strong>Q. FTA 사후적용으로 관세를 돌려받는다는 게 무슨 뜻인가요</strong><br>미국·유럽·중국 등 FTA 체결국 물건은 원산지증명서가 있으면 관세율이 0%가 되는 품목이 많은데, 구매 당시 증명서가 없어 일반 세율로 냈다가 나중에 판매자에게 증명서를 받는 경우가 있습니다. 이때 사후에 협정관세를 적용해 냈던 관세를 통째로 돌려받을 수 있습니다. 특송업체나 관세사에 요청하거나 유니패스에서 직접 신청하면 됩니다.</p>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"직구 관세를 잘못 냈는데 언제까지 돌려받을 수 있나요","acceptedAnswer":{"@type":"Answer","text":"경정청구는 원칙적으로 최초로 납세신고를 한 날부터 5년 이내에 하면 됩니다(관세법 기준). 기간이 생각보다 길어서 몇 달 전 반품 건도 아직 늦지 않은 경우가 많습니다. 다만 위약물품 환급처럼 사안에 따라 별도의 요건과 기간이 있으니, 애매하면 서둘러 관세청이나 관세사에 확인하는 편이 안전합니다."}},{"@type":"Question","name":"반품한 직구 물건의 관세도 돌려받을 수 있나요","acceptedAnswer":{"@type":"Answer","text":"네, 관세를 내고 통관까지 끝난 물건이라도 사이즈가 안 맞거나 하자가 있어 해외로 반송하면 이미 낸 관세와 부가세를 돌려받을 수 있습니다. 이를 위약물품 환급이라고 합니다. 통관을 대행한 특송사 고객센터에 '위약물품 환급(반송분 관세 환급)을 신청하고 싶다'고 콕 집어 요청하고, 반송 송장과 판매자 환불 내역을 갖추면 됩니다."}},{"@type":"Question","name":"FTA 사후적용으로 관세를 돌려받는다는 게 무슨 뜻인가요","acceptedAnswer":{"@type":"Answer","text":"미국·유럽·중국 등 FTA 체결국 물건은 원산지증명서가 있으면 관세율이 0%가 되는 품목이 많은데, 구매 당시 증명서가 없어 일반 세율로 냈다가 나중에 판매자에게 증명서를 받는 경우가 있습니다. 이때 사후에 협정관세를 적용해 냈던 관세를 통째로 돌려받을 수 있습니다. 특송업체나 관세사에 요청하거나 유니패스에서 직접 신청하면 됩니다."}}]}</script>
+<h2 id="sec-6" class="wp-block-heading">소액이라 포기하기 전에 — 따져볼 기준</h2>
+<figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/customs-refund-claim-body4.jpg" alt="관세 영수증과 환급 신청 서류 위로 돈이 되돌아오는 모습"/></figure>
+<p>솔직히 몇 천 원 때문에 서류를 갖추는 건 실익이 적습니다. 하지만 FTA로 관세율 자체가 통째로 빠지거나(수만 원 단위), 세율이 잘못 잡혀 과다 납부한 경우라면 이야기가 다릅니다. 판단 기준은 간단합니다. <strong>돌려받을 금액이 내 시간·수고보다 크면 신청하고, 아니면 넘긴다.</strong> FTA 사후적용과 위약물품 환급은 금액이 큰 경우가 많아 대부분 신청할 값어치가 있고, 특송업체가 대행해 주면 품도 적게 듭니다. 정확한 요건과 내 건의 환급 가능 여부는 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a>(국번없이 125)이나 통관을 맡았던 관세사에게 확인하는 것이 가장 빠르고 정확합니다.</p>
+<h2 id="sec-7" class="wp-block-heading">자주 묻는 질문</h2>
+<p><strong>Q. 관세 경정청구는 언제까지 할 수 있나요?</strong><br>최초로 납세신고를 한 날부터 5년 이내에 세관장에게 신고 세액의 경정을 청구할 수 있습니다(관세법 제38조의3). 기간이 길어 몇 달 전, 심지어 몇 년 전 건도 아직 늦지 않은 경우가 많습니다.</p>
+<p><strong>Q. FTA 원산지증명서를 나중에 받았는데 관세를 돌려받을 수 있나요?</strong><br>네. 구매 당시 증명서가 없어 일반 세율로 냈더라도, 수입신고 수리일부터 1년 이내에 유효한 원산지증명서를 갖춰 협정관세 사후적용을 신청하면 관세율이 0%인 품목은 낸 관세를 통째로 돌려받을 수 있습니다.</p>
+<p><strong>Q. 반품한 물건의 관세 환급과는 다른 건가요?</strong><br>다릅니다. 반품·반송으로 낸 관세를 되돌려받는 것은 위약물품·자가사용물품 재수출 환급으로, 자가사용 직구품은 6개월 기한이 적용됩니다. 세액 자체가 잘못 매겨진 경우(과다 납부·중복 납부·FTA 미적용)는 경정청구·과오납 환급으로 처리합니다.</p>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"관세 경정청구는 언제까지 할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"최초로 납세신고를 한 날부터 5년 이내에 세관장에게 신고 세액의 경정을 청구할 수 있습니다(관세법 제38조의3). 기간이 길어 몇 달 전, 심지어 몇 년 전 건도 아직 늦지 않은 경우가 많습니다."}},{"@type":"Question","name":"FTA 원산지증명서를 나중에 받았는데 관세를 돌려받을 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 구매 당시 증명서가 없어 일반 세율로 냈더라도, 수입신고 수리일부터 1년 이내에 유효한 원산지증명서를 갖춰 협정관세 사후적용을 신청하면 관세율이 0%인 품목은 낸 관세를 통째로 돌려받을 수 있습니다."}},{"@type":"Question","name":"반품한 물건의 관세 환급과는 다른 건가요?","acceptedAnswer":{"@type":"Answer","text":"다릅니다. 반품·반송으로 낸 관세를 되돌려받는 것은 위약물품·자가사용물품 재수출 환급으로, 자가사용 직구품은 6개월 기한이 적용됩니다. 세액 자체가 잘못 매겨진 경우(과다 납부·중복 납부·FTA 미적용)는 경정청구·과오납 환급으로 처리합니다."}}]}</script>
+<p><em>본 글은 일반 정보 제공 목적이며, 개별 사안은 관세청(국번없이 125) 또는 관세사 확인이 필요합니다.</em></p>
+<!--jl-editor--><aside class="jl-editor" style="margin:2.4em 0 0;padding:20px 22px;border:1px solid #e3e6ec;border-radius:14px;background:#f8f9fb;line-height:1.75;"><p style="margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.04em;color:#6b7385;">이 글을 정리한 사람</p><p style="margin:0 0 8px;font-size:17px;font-weight:800;color:#1f2a44;"><a href="https://jaylog.co.kr/editor/" style="color:#1f2a44;text-decoration:none;">제이</a> <span style="font-size:14px;font-weight:600;color:#6b7385;">· 제이로그 운영자</span></p><p style="margin:0 0 10px;font-size:15px;color:#3a4150;">해외직구·통관 규정을 처음 직구하는 분도 따라올 수 있게 풀어 씁니다. 관세율·면세 기준 같은 수치는 관세청과 법령 등 공식 자료로 확인하고, 글 안에 출처를 함께 적습니다.</p><p style="margin:0 0 10px;font-size:14px;"><a href="https://jaylog.co.kr/editor/" style="color:#2c4a8a;font-weight:700;">운영자 소개</a> · <a href="https://jaylog.co.kr/editorial-policy/" style="color:#2c4a8a;font-weight:700;">편집 원칙</a> · <a href="https://jaylog.co.kr/contact/" style="color:#2c4a8a;font-weight:700;">틀린 내용 제보하기</a></p><p style="margin:0;font-size:13px;color:#7a8191;">규정이 바뀌거나 오류가 확인되면 본문을 고치고 수정일을 갱신합니다.</p></aside><!--/jl-editor-->

@@ -1,37 +1,41 @@
 # [80] 골프 거리측정기 해외직구, 전파인증에 걸리는 이유와 면제 조건
 
 - status: publish / date: 2026-08-05T17:10:00 / link: https://jaylog.co.kr/%ea%b3%a8%ed%94%84-%ea%b1%b0%eb%a6%ac%ec%b8%a1%ec%a0%95%ea%b8%b0-%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%ec%a0%84%ed%8c%8c%ec%9d%b8%ec%a6%9d%ec%97%90-%ea%b1%b8%eb%a6%ac%eb%8a%94-%ec%9d%b4%ec%9c%a0/
-- 글자수(공백제외): 3689 / h2: 6 / 표: 1 / 리스트: 2
-- 내부링크: 2 / 외부링크: 1 / 이미지: 1(alt 1)
-- excerpt: 골프 거리측정기·GPS 워치 해외직구 시 전파인증(KC) 문제와 1인 1대 면제 조건, 관세까지 한 번에 정리했습니다.
+- 글자수(공백제외): 3004 / h2: 6 / 표: 2 / 리스트: 2
+- 내부링크: 4 / 외부링크: 1 / 이미지: 4(alt 4)
+- excerpt: 골프 거리측정기·GPS 워치 해외직구 시 전파인증(KC) 문제와 1인 1대 면제 조건, 2대 이상 주문의 함정, 관세 계산까지 한 번에 정리했습니다.
 
 ---
 
-<div class="geo-summary" style="margin:0 0 1.4em;padding:14px 18px;border-left:4px solid #c9a44a;background:#f7f4ec;border-radius:6px;font-size:15.5px;line-height:1.7;"><strong>한눈 요약</strong><br>골프 거리측정기와 GPS 워치는 전파를 주고받는 무선기기라 전파인증(KC) 대상이지만, 개인이 직접 쓸 목적이면 같은 모델 1인당 1대까지 인증 없이 자가사용 면제로 들여올 수 있습니다. 가장 흔한 사고는 부부가 같은 모델 2대를 한 사람 이름으로 주문해 통관 보류·반송되는 경우이며, 각자 개인통관고유부호로 수취인을 달리해 따로 주문하면 각각 1대 면제가 적용됩니다. 면세 한도(미국발 200달러, 그 외 150달러)를 넘기면 대략 구매가의 18~19%가 세금으로 붙고, 여기에 국내 A/S 불가 리스크까지 얹어 실익을 따져야 합니다.</div>
-<p>골프 거리측정기는 국내가보다 20~30% 싼 해외 가격이 눈에 확 들어옵니다. 그래서 장바구니에 담아 결제까지 마쳤는데, 정작 통관에서 발이 묶여 며칠씩 물건을 못 받는 분들이 꽤 계십니다. 세금이 아까워서가 아니라 <strong>전파인증</strong>이라는 문턱 때문입니다. 골프채나 골프공은 관세만 내면 끝이지만, 거리측정기와 골프 GPS 워치는 성격이 전혀 다릅니다. 오늘은 "얼마나 싸냐"가 아니라 "무사히 손에 들어오느냐"를 기준으로, 이 두 품목이 통관에서 왜 다르게 취급되는지 짚어 보겠습니다.</p>
+<div class="geo-summary" style="margin:0 0 1.5em;padding:18px 20px;border-left:5px solid #c9a44a;background:#f7f4ec;border-radius:8px;font-size:17.5px;line-height:1.75;"><strong style="display:block;font-size:15px;color:#a9822f;letter-spacing:.02em;margin-bottom:4px;">📌 한눈 요약</strong>골프 레이저 거리측정기와 GPS 워치는 전파를 쓰는 무선기기라 전파법상 적합성평가(KC 전파인증) 대상입니다. 다만 개인 자가사용이면 동일 모델 1대까지 인증 없이 들여올 수 있습니다(1인 1대 면제). 같은 모델 2대를 한 번에 주문하면 면제 한도를 넘어 통관이 보류되니, 부부가 쓸 거라면 각자의 개인통관고유부호로 따로 주문하세요. 인증을 통과하면 세금은 일반 직구와 같아 미국발 200달러(그 외 150달러) 이하는 면세, 초과 시 전체 금액에 관세 8%+부가세 10%가 붙습니다.</div>
+<!--jl-toc--><nav class="jl-toc" aria-label="목차" style="margin:0 0 1.8em;padding:16px 20px;border:1px solid #e3e6ec;border-radius:12px;background:#fff;"><p style="margin:0 0 6px;font-size:15px;font-weight:800;color:#1f2a44;">이 글의 목차</p><ol style="margin:0;padding-left:20px;font-size:15px;line-height:1.8;"><li style="margin:2px 0;"><a href="#sec-1" style="color:#2c4a8a;text-decoration:none;">거리측정기는 왜 전파인증 대상일까</a></li><li style="margin:2px 0;"><a href="#sec-2" style="color:#2c4a8a;text-decoration:none;">개인이 쓸 1대는 면제된다 — 조건 정리</a></li><li style="margin:2px 0;"><a href="#sec-3" style="color:#2c4a8a;text-decoration:none;">2대 이상 사면 어떻게 되나 — 흔한 실수</a></li><li style="margin:2px 0;"><a href="#sec-4" style="color:#2c4a8a;text-decoration:none;">관세는 얼마나 나올까 — 실제 계산</a></li><li style="margin:2px 0;"><a href="#sec-5" style="color:#2c4a8a;text-decoration:none;">국내가와 비교할 때 꼭 넣어야 할 것</a></li><li style="margin:2px 0;"><a href="#sec-6" style="color:#2c4a8a;text-decoration:none;">자주 묻는 질문</a></li></ol></nav><!--/jl-toc-->
+<p>골프 거리측정기를 해외직구로 사면 국내보다 20~30% 싼 경우가 많습니다. 그런데 막상 주문하고 나서 "전파인증 대상이라 통관이 안 된다"는 안내를 받고 당황하는 분들이 적지 않습니다. 관세 문제가 아니라 <strong>전파인증</strong>이 먼저 발목을 잡는 품목이기 때문입니다. 오늘은 거리측정기·골프 GPS 워치 직구에서 꼭 알아야 할 인증과 세금 문제를 2026년 기준으로 정리합니다.</p>
 
-<h2 class="wp-block-heading">레이저형과 GPS 워치형, 통관 성격이 다릅니다</h2>
-<p>거리측정기라고 다 같은 물건이 아닙니다. 크게 <strong>레이저형</strong>과 <strong>GPS 워치형</strong>으로 나뉘는데, 통관에서 걸리는 지점이 조금씩 다릅니다. 레이저형은 깃대를 향해 레이저를 쏘아 거리를 재고, GPS형은 위성 신호를 받아 위치를 잡습니다. 둘 다 전파를 주고받는 <strong>무선기기</strong>라 전파법상 적합성평가(KC 전파인증) 대상이라는 점은 같습니다.</p>
-<p>다만 GPS 워치형은 대개 블루투스·GPS 수신 모듈이 들어가 스마트워치와 비슷하게 분류되고, 레이저형은 거리측정 전용 기기로 분류됩니다. 전파인증이 어떤 원리로, 어떤 기기에 적용되는지 <strong>일반 규정</strong>이 궁금하시다면 <a href="https://jaylog.co.kr/?p=44">전자제품 직구와 전파인증(KC) — 1인 1대 면제 조건</a> 글에 원리부터 정리해 두었습니다. 여기서는 골프 기기에서 실제로 벌어지는 상황에 집중하겠습니다.</p>
+<h2 id="sec-1" class="wp-block-heading">거리측정기는 왜 전파인증 대상일까</h2>
+<p>레이저 거리측정기는 레이저를 쏘아 깃대까지 거리를 재고, GPS 워치는 위성 신호를 수신합니다. 둘 다 전파를 쏘거나 받는 <strong>무선기기</strong>라서 전파법상 적합성평가(흔히 말하는 KC 전파인증) 대상입니다. 인증 없는 기기는 원칙적으로 국내 반입·판매가 제한됩니다.</p>
+<p>같은 골프용품이라도 골프채·골프공은 인증과 무관하게 관세만 내면 되지만, 거리측정기는 <strong>인증 요건을 먼저 통과해야</strong> 하는 것이 큰 차이입니다. "왜 내 거리측정기만 통관이 까다롭지?"의 답이 여기에 있습니다.</p>
 
-<figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/08/post80-body.jpg" alt="골프 거리측정기 직구와 전파인증"/></figure>
+<h2 id="sec-2" class="wp-block-heading">개인이 쓸 1대는 면제된다 — 조건 정리</h2>
+<figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/golf-rangefinder-jikgu-body.jpg" alt="골프 거리측정기와 GPS 워치, 전파 신호를 상징하는 이미지"/></figure>
+<p>다행히 개인 사용 목적이라면 인증 없이도 들여올 길이 열려 있습니다. 전파법상 <strong>개인 자가사용 면제</strong> 조건입니다.</p>
+<figure class="wp-block-table"><table>
+<thead><tr><th>요건</th><th>내용</th><th>근거</th></tr></thead>
+<tbody>
+<tr><td>수량</td><td>1인당 동일 모델 <strong>1대</strong> (다른 모델이면 각 1대씩)</td><td>전파법 적합성평가 면제</td></tr>
+<tr><td>목적</td><td>판매 목적이 아닐 것(자가사용)</td><td>전파법</td></tr>
+<tr><td>절차</td><td>세관 요구 시 면제확인 신청(전파연구원·유니패스)</td><td>세관 통관 심사</td></tr>
+</tbody>
+</table><figcaption>출처: 전파법 적합성평가 면제 규정(국립전파연구원)·<a href="https://www.law.go.kr" target="_blank" rel="noopener">국가법령정보센터</a> 전파법 (2026년 기준).</figcaption></figure>
+<p>주의할 점은 "1인 1대"가 자동 통과라는 뜻이 아니라는 것입니다. 목록통관으로 조용히 지나가는 경우도 많지만, 일반통관으로 전환되거나 세관 확인이 걸리면 면제확인 절차를 밟아야 하고, 이때 며칠 지연될 수 있습니다.</p>
 
-<h2 class="wp-block-heading">개인이 쓸 1대는 왜 통과되나</h2>
-<p>다행히 개인이 직접 쓸 목적이라면 인증 없이도 들여올 길이 있습니다. 전파법상 <strong>개인 자가사용 면제</strong>인데, 골프 기기에 대입하면 이렇게 됩니다.</p>
-<ul>
-<li><strong>같은 모델은 1인당 1대</strong>까지. 레이저형 1대와 GPS 워치형 1대처럼 모델이 다르면 각각 1대씩은 가능합니다.</li>
-<li><strong>되팔 목적이 아닐 것.</strong> 중고로 넘길 생각이면 면제가 아니라 정식 인증 대상이 됩니다.</li>
-<li>세관이 요구하면 <strong>면제확인</strong>을 거쳐야 할 수 있습니다(전파연구원·유니패스에서 처리).</li>
-</ul>
-<p>여기서 오해가 하나 있습니다. "1인 1대면 무조건 자동 통과"가 아니라는 점입니다. 실제로 이 대목을 헷갈리는 경우가 가장 많습니다. 목록통관으로 조용히 지나가는 경우가 많은 건 사실이지만, 일반통관으로 전환되거나 세관 확인이 걸리면 면제확인 절차를 밟아야 하고, 그동안 며칠은 물건이 창고에 묶입니다. 라운딩 날짜 맞춰 급하게 주문하는 분들이 여기서 낭패를 봅니다.</p>
+<h2 id="sec-3" class="wp-block-heading">2대 이상 사면 어떻게 되나 — 흔한 실수</h2>
+<figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/golf-rangefinder-jikgu-body2.jpg" alt="골프 거리측정기와 GPS 워치, 전파 신호를 상징하는 이미지"/></figure>
+<p>부부가 쓸 거라고 같은 모델 2대를 한 번에 주문하는 경우가 흔한데, 이러면 <strong>1대 면제 한도를 초과</strong>해 통관이 보류될 수 있습니다. 해결 방법은 결국 반송하거나, 정식 인증 절차(비용이 기기값을 넘는 경우가 많음)를 밟는 것뿐이라 사실상 반송이 됩니다.</p>
+<p>부부가 각자 쓸 거라면 <strong>각자의 개인통관고유부호로 따로 주문</strong>하는 것이 안전합니다. 수취인이 다르면 각각 1대 면제가 적용됩니다. 통관부호 준비가 안 됐다면 <a href="https://jaylog.co.kr/?p=710">개인통관고유부호 발급법</a>을 먼저 챙기세요. 참고로, 면제로 들여온 전자제품은 반입 후 1년간 판매가 금지된다는 점도 함께 알아두면 좋습니다(<a href="https://jaylog.co.kr/?p=110">직구 되팔기 기준</a> 참고).</p>
 
-<h2 class="wp-block-heading">부부가 같은 모델 2대, 이게 가장 흔한 사고입니다</h2>
-<p>실제로 가장 많이 발생하는 실수는 부부·부자가 함께 쓰겠다며 <strong>같은 모델 2대를 한 번에, 한 사람 이름으로</strong> 주문하는 경우입니다. 배송비도 아끼고 한꺼번에 받으니 편할 것 같지만, 이 순간 1대 면제 한도를 넘깁니다. 동일 모델 2대는 "자가사용"으로 보기 어렵다고 판단되면 통관이 보류됩니다.</p>
-<p>이때 선택지는 사실상 둘뿐입니다. 정식 인증을 받거나(개인이 기기 1대 때문에 받는 건 비용이 기기값을 웃도는 경우가 많아 현실성이 없습니다), 아니면 <strong>반송</strong>입니다. 결국 대부분 반송으로 귀결되고, 왕복 배송비와 시간만 날립니다. 아낀 20~30%가 여기서 그대로 사라지는 셈입니다.</p>
-<p>부부가 각자 쓸 거라면 방법은 간단합니다. <strong>각자의 개인통관고유부호로, 각각 수취인을 달리해</strong> 따로 주문하는 것입니다. 수취인이 다르면 각각 1대 면제가 적용됩니다. 배송비 몇 푼 아끼려다 2대를 묶는 것보다 훨씬 안전합니다.</p>
-
-<h2 class="wp-block-heading">세금은 얼마나 — 그리고 A/S라는 함정</h2>
-<p>인증 문턱을 넘겼다면 세금 계산은 일반 직구와 같습니다. 미국발 200달러(그 외 150달러) 이하면 면세, 넘으면 전체 금액에 과세됩니다.</p>
+<h2 id="sec-4" class="wp-block-heading">관세는 얼마나 나올까 — 실제 계산</h2>
+<figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/golf-rangefinder-jikgu-body3.jpg" alt="골프 거리측정기와 GPS 워치, 전파 신호를 상징하는 이미지"/></figure>
+<p>인증 문제를 통과했다면 세금은 일반 직구와 같습니다. 미국발 200달러(그 외 150달러) 이하면 면세, 초과하면 전체 금액에 과세됩니다.</p>
 <figure class="wp-block-table"><table>
 <thead><tr><th>구매 예시</th><th>가격(운임 포함)</th><th>관세(8%)</th><th>부가세(10%)</th><th>총 세금</th></tr></thead>
 <tbody>
@@ -40,22 +44,22 @@
 <tr><td>골프 GPS 워치(유럽발)</td><td>$250 (약 35만원)</td><td>약 28,000원</td><td>약 37,800원</td><td>약 65,800원</td></tr>
 </tbody>
 </table></figure>
-<p>환율에 따라 다르지만, 면세 한도를 넘기면 대략 <strong>구매가의 18~19%</strong>가 세금으로 붙는다고 보면 됩니다. 내 물건 가격으로 직접 넣어 보면 감이 확실히 잡힙니다.</p>
-<p style="text-align:center;margin:1.6em 0;"><a href="https://jaylog.co.kr/gwanbuga-calculator/" style="display:inline-block;padding:12px 26px;background:#16233f;color:#e8c56f;border:1px solid #c9a44a;border-radius:8px;font-weight:700;text-decoration:none;">💰 거리측정기 예상 세금 계산하기 →</a></p>
-<p>그런데 거리측정기 직구에서 진짜 무서운 건 세금이 아니라 <strong>A/S</strong>입니다. 레이저 광학 모듈이나 GPS 칩은 정밀 부품이라 몇 년 쓰다 고장이 나면 국내 정식 서비스센터에서 수리를 거부하는 경우가 대부분입니다. 해외 병행수입·직구 제품은 국내 보증 대상이 아니기 때문입니다. 결국 다시 해외로 보내야 하는데, 왕복 배송비와 수리비를 합치면 새로 사는 게 나은 상황이 벌어집니다. 세금 계산에 이 리스크까지 얹어야 진짜 이득인지 보입니다. 세금 계산 자체가 헷갈리면 <a href="https://jaylog.co.kr/?p=27">관부가세 계산법 완벽 정리</a>를 참고하세요.</p>
+<p>환율에 따라 달라지지만, 면세 한도를 넘기면 대략 <strong>구매가의 18~19%</strong>가 세금으로 붙는다고 보면 됩니다. 내 물건의 정확한 예상 세액은 아래 계산기로 확인해 보세요.</p>
 
-<h2 class="wp-block-heading">그래서, 언제 직구가 이득일까</h2>
-<p>거리측정기 직구는 조건이 맞을 때만 이득입니다. 정리하자면, 다음 세 가지가 모두 맞아떨어질 때 추천할 만합니다.</p>
+<h2 id="sec-5" class="wp-block-heading">국내가와 비교할 때 꼭 넣어야 할 것</h2>
+<figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/golf-rangefinder-jikgu-body4.jpg" alt="골프 거리측정기와 GPS 워치, 전파 신호를 상징하는 이미지"/></figure>
+<p>직구가 싸 보여도, 진짜 이득인지는 세 가지를 더해 봐야 압니다. 첫째, 면세 한도를 넘기면 붙는 <strong>세금(약 18~19%)</strong>. 둘째, 고장 시 <strong>국내 정식 A/S가 안 되는 경우</strong>가 많다는 점(해외 발송 수리는 배보다 배꼽). 셋째, 전파인증 면제확인으로 인한 <strong>통관 지연 가능성</strong>. 이 셋을 국내가에 얹어도 여전히 싸다면 직구가 답이고, 아니면 국내 정품이 나을 수 있습니다.</p>
 <ul>
-<li><strong>본인이 오래 쓸 1대</strong>를 사는 경우 — 되팔거나 여러 대 묶는 게 아니라면 면제 안에서 깔끔하게 들어옵니다.</li>
-<li><strong>국내가와 차이가 확실히 클 때</strong> — 세금 18~19%와 A/S 불가 리스크를 얹고도 국내가보다 싸다면 실익이 남습니다. 차이가 10% 남짓이면 굳이 감수할 이유가 약합니다.</li>
-<li><strong>라운딩 일정에 여유가 있을 때</strong> — 통관 지연 며칠을 견딜 수 있어야 마음이 편합니다.</li>
+<li>무선기기라 <strong>전파인증 대상</strong> — 개인 자가사용은 모델당 1대 면제</li>
+<li>같은 모델 2대는 통관 보류 위험 — 가족이면 <strong>각자 통관부호로 주문</strong></li>
+<li>미국발 200달러 초과 시 전체 금액에 관세 8% + 부가세 10%</li>
+<li>고장 시 국내 정식 A/S가 안 되는 경우가 많다는 점까지 계산</li>
 </ul>
-<p>반대로 부부가 같이 쓸 2대, 되팔 계획, 급한 일정, 잦은 고장이 걱정되는 고가 모델이라면 국내 정식 판매점이 오히려 속 편합니다. 싼값에 혹해 2대를 한 번에 담는 순간, 아낀 돈보다 반송으로 잃는 돈이 더 클 수 있다는 것만 기억하시면 됩니다.</p>
-
-<p><em>품목 분류와 인증 면제 판단은 사안마다 갈릴 수 있으니, 실제 면제 여부와 예상 세액은 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a>(국번 없이 125)이나 전파연구원에서 확인해 보시길 권합니다.</em></p>
-<h2 class="wp-block-heading">자주 묻는 질문</h2>
-<p><strong>Q. 골프 거리측정기 직구할 때 전파인증 없이 통관되나요?</strong><br>개인이 직접 쓸 목적이면 같은 모델 1인당 1대까지 전파법상 자가사용 면제로 인증 없이 들여올 수 있습니다. 다만 되팔 목적이면 정식 인증 대상이고, 세관이 요구하면 전파연구원·유니패스에서 면제확인 절차를 거쳐야 할 수 있습니다. 1인 1대라도 무조건 자동 통과가 아니라, 확인이 걸리면 며칠 물건이 묶일 수 있습니다.</p>
-<p><strong>Q. 부부가 같이 쓸 거리측정기 2대를 한꺼번에 주문해도 되나요?</strong><br>같은 모델 2대를 한 사람 이름으로 주문하면 1대 면제 한도를 넘겨 자가사용으로 보기 어려워 통관이 보류될 수 있습니다. 이 경우 개인이 받기 힘든 정식 인증을 받거나 반송하는 길밖에 없어 대부분 반송으로 왕복 배송비만 날립니다. 부부가 각자 쓸 거라면 각자의 개인통관고유부호로 수취인을 달리해 따로 주문하면 각각 1대 면제가 적용됩니다.</p>
-<p><strong>Q. 골프 거리측정기 직구 세금은 얼마나 나오나요?</strong><br>미국발 200달러(그 외 150달러) 이하면 면세이고, 넘으면 전체 금액에 관세 8%와 부가세 10%가 붙습니다. 환율에 따라 다르지만 면세 한도를 넘기면 대략 구매가의 18~19%가 세금이라고 보면 됩니다. 다만 고장 시 국내 정식 서비스센터 수리가 거부되는 A/S 불가 리스크가 있어, 세금과 이 위험을 얹고도 국내가보다 확실히 싸야 실익이 남습니다.</p>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"골프 거리측정기 직구할 때 전파인증 없이 통관되나요?","acceptedAnswer":{"@type":"Answer","text":"개인이 직접 쓸 목적이면 같은 모델 1인당 1대까지 전파법상 자가사용 면제로 인증 없이 들여올 수 있습니다. 다만 되팔 목적이면 정식 인증 대상이고, 세관이 요구하면 전파연구원·유니패스에서 면제확인 절차를 거쳐야 할 수 있습니다. 1인 1대라도 무조건 자동 통과가 아니라, 확인이 걸리면 며칠 물건이 묶일 수 있습니다."}},{"@type":"Question","name":"부부가 같이 쓸 거리측정기 2대를 한꺼번에 주문해도 되나요?","acceptedAnswer":{"@type":"Answer","text":"같은 모델 2대를 한 사람 이름으로 주문하면 1대 면제 한도를 넘겨 자가사용으로 보기 어려워 통관이 보류될 수 있습니다. 이 경우 개인이 받기 힘든 정식 인증을 받거나 반송하는 길밖에 없어 대부분 반송으로 왕복 배송비만 날립니다. 부부가 각자 쓸 거라면 각자의 개인통관고유부호로 수취인을 달리해 따로 주문하면 각각 1대 면제가 적용됩니다."}},{"@type":"Question","name":"골프 거리측정기 직구 세금은 얼마나 나오나요?","acceptedAnswer":{"@type":"Answer","text":"미국발 200달러(그 외 150달러) 이하면 면세이고, 넘으면 전체 금액에 관세 8%와 부가세 10%가 붙습니다. 환율에 따라 다르지만 면세 한도를 넘기면 대략 구매가의 18~19%가 세금이라고 보면 됩니다. 다만 고장 시 국내 정식 서비스센터 수리가 거부되는 A/S 불가 리스크가 있어, 세금과 이 위험을 얹고도 국내가보다 확실히 싸야 실익이 남습니다."}}]}</script>
+<p>전자제품 직구의 전파인증 기본 규정은 <a href="https://jaylog.co.kr/?p=44">전자제품 직구와 전파인증(KC) — 1인 1대 면제 조건</a>에서, 세금 계산 방법은 <a href="https://jaylog.co.kr/?p=27">관부가세 계산법 완벽 정리</a>에서 자세히 보실 수 있습니다.</p>
+<h2 id="sec-6" class="wp-block-heading">자주 묻는 질문</h2>
+<p><strong>Q. 골프 거리측정기는 왜 통관이 막히나요?</strong><br>레이저 거리측정기와 GPS 워치는 전파를 쏘거나 받는 무선기기라 전파법상 적합성평가(KC 전파인증) 대상이기 때문입니다. 관세 문제 이전에 인증 요건을 먼저 통과해야 하며, 인증 없는 기기는 원칙적으로 국내 반입·판매가 제한됩니다.</p>
+<p><strong>Q. 개인이 쓸 1대는 인증 없이 들여올 수 있나요?</strong><br>네. 전파법상 개인 자가사용 면제로 동일 모델 1대까지는 인증 없이 반입할 수 있습니다. 단 판매 목적이 아니어야 하고, 세관이 요구하면 면제확인 신청이 필요할 수 있으며, 이 경우 며칠 지연될 수 있습니다.</p>
+<p><strong>Q. 부부가 쓸 같은 모델 2대를 한 번에 사도 되나요?</strong><br>위험합니다. 같은 모델 2대는 1대 면제 한도를 넘어 통관이 보류될 수 있습니다. 각자 쓸 거라면 각자의 개인통관고유부호로 따로 주문하면 수취인이 달라 각각 1대 면제가 적용됩니다.</p>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"골프 거리측정기는 왜 통관이 막히나요?","acceptedAnswer":{"@type":"Answer","text":"레이저 거리측정기와 GPS 워치는 전파를 쏘거나 받는 무선기기라 전파법상 적합성평가(KC 전파인증) 대상이기 때문입니다. 관세 문제 이전에 인증 요건을 먼저 통과해야 하며, 인증 없는 기기는 원칙적으로 국내 반입·판매가 제한됩니다."}},{"@type":"Question","name":"개인이 쓸 1대는 인증 없이 들여올 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 전파법상 개인 자가사용 면제로 동일 모델 1대까지는 인증 없이 반입할 수 있습니다. 단 판매 목적이 아니어야 하고, 세관이 요구하면 면제확인 신청이 필요할 수 있으며, 이 경우 며칠 지연될 수 있습니다."}},{"@type":"Question","name":"부부가 쓸 같은 모델 2대를 한 번에 사도 되나요?","acceptedAnswer":{"@type":"Answer","text":"위험합니다. 같은 모델 2대는 1대 면제 한도를 넘어 통관이 보류될 수 있습니다. 각자 쓸 거라면 각자의 개인통관고유부호로 따로 주문하면 수취인이 달라 각각 1대 면제가 적용됩니다."}}]}</script>
+<p><em>본 글은 일반 정보 제공 목적이며, 개별 사안은 관세청(국번없이 125) 또는 관세사 확인이 필요합니다.</em></p>
+<!--jl-editor--><aside class="jl-editor" style="margin:2.4em 0 0;padding:20px 22px;border:1px solid #e3e6ec;border-radius:14px;background:#f8f9fb;line-height:1.75;"><p style="margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.04em;color:#6b7385;">이 글을 정리한 사람</p><p style="margin:0 0 8px;font-size:17px;font-weight:800;color:#1f2a44;"><a href="https://jaylog.co.kr/editor/" style="color:#1f2a44;text-decoration:none;">제이</a> <span style="font-size:14px;font-weight:600;color:#6b7385;">· 제이로그 운영자</span></p><p style="margin:0 0 10px;font-size:15px;color:#3a4150;">해외직구·통관 규정을 처음 직구하는 분도 따라올 수 있게 풀어 씁니다. 관세율·면세 기준 같은 수치는 관세청과 법령 등 공식 자료로 확인하고, 글 안에 출처를 함께 적습니다.</p><p style="margin:0 0 10px;font-size:14px;"><a href="https://jaylog.co.kr/editor/" style="color:#2c4a8a;font-weight:700;">운영자 소개</a> · <a href="https://jaylog.co.kr/editorial-policy/" style="color:#2c4a8a;font-weight:700;">편집 원칙</a> · <a href="https://jaylog.co.kr/contact/" style="color:#2c4a8a;font-weight:700;">틀린 내용 제보하기</a></p><p style="margin:0;font-size:13px;color:#7a8191;">규정이 바뀌거나 오류가 확인되면 본문을 고치고 수정일을 갱신합니다.</p></aside><!--/jl-editor-->
