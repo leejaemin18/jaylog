@@ -63,6 +63,9 @@ def audit(posts, log):
     ids = set(by_url.values())
     if len(ids) != len(posts):
         raise ValueError("발행 글 주소 중복")
+    _, _, _, index = fetch(SITE + "sitemap_index.xml")
+    maps = [node.text for node in ElementTree.fromstring(index).findall("{*}sitemap/{*}loc")]
+    log(f"사이트맵 색인 · 하위 {len(maps)}개 · 글 사이트맵 연결 {SITE + 'post-sitemap.xml' in maps}")
     _, _, _, xml = fetch(SITE + "post-sitemap.xml")
     root = ElementTree.fromstring(xml)
     locs = [unquote(loc.text) for loc in root.findall("{*}url/{*}loc")]
@@ -73,9 +76,17 @@ def audit(posts, log):
     robots.parse(raw.decode("utf-8", "replace").splitlines())
     log(f"robots.txt Googlebot 차단 글 {sorted(p['id'] for p in posts if not robots.can_fetch('Googlebot',p['link']))}")
     paths = {"home": SITE, "sitemap": SITE + "sitemap/", "blog": SITE + "blog/"}
+    paths.update({slug: SITE + slug + "/" for slug in ("customs-wizard", "gwanbuga-calculator")})
     paths.update({p["id"]: p["link"] for p in posts})
     short = Counter()
     inbound = Counter()
+    body_inbound = Counter()
+    for post in posts:
+        content = Page()
+        content.feed(post["content"]["rendered"])
+        linked = {unquote(urljoin(post["link"], u)) for u in content.links if not u.startswith("#")}
+        body_inbound.update({by_url[u] for u in linked if u in by_url} - {post["id"]})
+    log(f"다른 글 본문에서 직접 연결되지 않은 글 번호 {sorted(ids - body_inbound.keys())}")
     errors = 0
     with ThreadPoolExecutor(max_workers=3) as pool:
         for key, (issues, links) in zip(paths, pool.map(inspect_page, paths.values())):
