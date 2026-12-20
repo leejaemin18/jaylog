@@ -1,8 +1,8 @@
 # [325] 알리·테무 몇천 원짜리 사는데 통관부호를 왜 넣으라 할까
 
 - status: publish / date: 2026-08-15T10:30:22 / link: https://jaylog.co.kr/%ec%95%8c%eb%a6%ac%c2%b7%ed%85%8c%eb%ac%b4-%eb%aa%87%ec%b2%9c-%ec%9b%90%ec%a7%9c%eb%a6%ac-%ec%82%ac%eb%8a%94%eb%8d%b0-%ed%86%b5%ea%b4%80%eb%b6%80%ed%98%b8%eb%a5%bc-%ec%99%9c-%eb%84%a3%ec%9c%bc/
-- 글자수(공백제외): 3807 / h2: 7 / 표: 1 / 리스트: 2
-- 내부링크: 1 / 외부링크: 1 / 이미지: 1(alt 1)
+- 글자수(공백제외): 3834 / h2: 7 / 표: 1 / 리스트: 3
+- 내부링크: 8 / 외부링크: 1 / 이미지: 1(alt 1)
 - excerpt: 세금도 안 나오는 저가 직구에 개인통관고유부호를 요구하는 이유와, 함부로 빌려주면 안 되는 까닭을 정리했다.
 
 ---
@@ -50,13 +50,14 @@
 <p>다행히 대부분은 통관 전이라면 고칠 수 있습니다. 알리·아마존 같은 직배송은 주문 상세에서 통관부호를 수정하고, 이미 발송됐다면 배송대행사나 특송업체 고객센터에 정정을 요청하면 됩니다. 오타 한 글자로 며칠을 잡아먹는 경우가 흔하니, 입력할 때 P로 시작하는 13자리를 한 번 더 확인하는 습관을 들이면 좋습니다.</p>
 
 <h2 id="sec-6" class="wp-block-heading">아직 번호가 없다면</h2>
-<p>발급은 어렵지 않습니다. 관세청 유니패스(unipass.customs.go.kr)에서 본인인증만 하면 P로 시작하는 13자리 번호가 5분 안에 무료로 나옵니다. 2026년부터는 유효기간이 1년으로 바뀌어 매년 갱신해야 하니, 오랜만에 직구를 한다면 기존 번호가 살아 있는지도 확인해보세요. 발급 절차와 도용 여부 확인법은 <a href="https://jaylog.co.kr/?p=28">개인통관고유부호 발급 방법</a>에 자세히 정리해뒀습니다.</p>
+<p>발급은 어렵지 않습니다. 관세청 유니패스(unipass.customs.go.kr)에서 본인인증만 하면 P로 시작하는 13자리 번호가 5분 안에 무료로 나옵니다. 2026년부터는 유효기간이 1년으로 바뀌어 매년 갱신해야 하니, 오랜만에 직구를 한다면 기존 번호가 살아 있는지도 확인해보세요. 발급 절차와 도용 여부 확인법은 <a href="https://jaylog.co.kr/gaein-tonggwan-code-issue-theft-check/">개인통관고유부호 발급 방법</a>에 자세히 정리해뒀습니다.</p>
 <p>몇천 원짜리에 통관부호를 요구하는 건 과한 게 아니라 통관을 빨리 끝내기 위한 기본 절차입니다. 한 번 발급받아 두면 그다음부터는 번호만 입력하면 되니, 미루지 말고 만들어 두는 게 여러모로 편합니다.</p>
 
 
 <!--jaylog-tools-->
 <div style="margin:2.2em 0;padding:18px 20px;border:1px solid #e6ddc7;border-left:4px solid #c9a44a;border-radius:12px;background:#fbf8f1;"><div style="font-weight:800;color:#16233f;font-size:16px;margin-bottom:7px;">🧭 결제 전 30초, 직접 확인해 보세요</div><p style="margin:0 0 13px;font-size:14.5px;color:#4a4a4a;line-height:1.7;">내 물건이 면세인지, 무엇에 걸리는지 도구로 먼저 확인하면 대부분의 실수를 피할 수 있어요.</p><div style="display:flex;flex-wrap:wrap;gap:10px;"><a href="https://jaylog.co.kr/customs-wizard/" style="display:inline-block;padding:11px 20px;border-radius:10px;background:linear-gradient(135deg,#c9a44a,#e8c56f);color:#16233f;font-weight:700;font-size:14.5px;text-decoration:none;">🧭 통관 진단</a><a href="https://jaylog.co.kr/gwanbuga-calculator/" style="display:inline-block;padding:11px 20px;border-radius:10px;background:#fff;border:1px solid #c9a44a;color:#16233f;font-weight:700;font-size:14.5px;text-decoration:none;">💰 관부가세 계산기</a></div></div>
 <p><em>제도는 바뀔 수 있으니, 개인통관고유부호 발급·확인은 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a>(국번없이 125)이나 유니패스에서 확인해 보세요.</em></p>
+<div style="margin:24px 0;padding:15px 18px;border:1px solid #dce7e7;border-radius:10px;background:#f5f9f9;font-size:16px;line-height:1.7;"><strong style="color:#205551;">함께 보면 좋은 글</strong><ul style="margin:6px 0 0;padding-left:20px;"><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%eb%b8%94%eb%9e%99%ed%94%84%eb%9d%bc%ec%9d%b4%eb%8d%b0%ec%9d%b4%c2%b7%ec%97%b0%eb%a7%90-%ec%a7%81%ea%b5%ac-%ec%96%b8%ec%a0%9c-%ec%a3%bc%eb%ac%b8%ed%95%b4%ec%95%bc-%ec%95%88-%eb%8a%a6%eb%82%98/">블랙프라이데이 주문 전 확인할 배송·통관 일정</a></li></ul></div>
 <h2 id="sec-7" class="wp-block-heading">자주 묻는 질문</h2>
 <p><strong>Q. 세금도 안 나오는데 통관부호는 왜 넣나요?</strong><br>통관부호는 세금을 매기려는 게 아니라 '누구 앞으로 온 물건인지' 확인하는 신분 확인용입니다. 해외직구는 자가사용 물품으로 통관돼서 금액이 0원에 가까워도 수취인이 누구인지 세관이 알아야 하기 때문에, 면세 물건에도 요구됩니다.</p>
 <p><strong>Q. 개인통관고유부호를 다른 사람에게 빌려줘도 되나요?</strong><br>위험합니다. 통관부호는 주민등록번호에 준하는 개인정보라, 남에게 빌려주면 내 명의로 엉뚱한 물건이나 불법 물품이 들어올 수 있고 그 책임이 나에게 돌아올 수 있습니다. 가족이라도 각자 발급받아 쓰는 게 안전합니다.</p>

@@ -1,8 +1,8 @@
 # [281] 해외직구 사기·가품·미배송 당했을 때 — 돈 돌려받는 순서
 
 - status: publish / date: 2026-08-10T13:07:38 / link: https://jaylog.co.kr/%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%ec%82%ac%ea%b8%b0%c2%b7%ea%b0%80%ed%92%88%c2%b7%eb%af%b8%eb%b0%b0%ec%86%a1-%eb%8b%b9%ed%96%88%ec%9d%84-%eb%95%8c-%eb%8f%88-%eb%8f%8c%eb%a0%a4%eb%b0%9b/
-- 글자수(공백제외): 3590 / h2: 7 / 표: 2 / 리스트: 3
-- 내부링크: 2 / 외부링크: 1 / 이미지: 4(alt 4)
+- 글자수(공백제외): 3613 / h2: 7 / 표: 2 / 리스트: 4
+- 내부링크: 7 / 외부링크: 1 / 이미지: 4(alt 4)
 - excerpt: 결제만 하고 물건이 안 오거나, 짝퉁이 왔거나, 카드가 도용됐을 때. 직구 피해 유형별로 돈을 돌려받는 순서와 기댈 곳, 차지백 기한까지 소비자원 통계와 함께 정리했습니다.
 
 ---
@@ -29,7 +29,7 @@
 <li><strong>가품(짝퉁)</strong> — 물건은 왔는데 정품이 아니거나, 사진과 전혀 다른 물건이 온 경우.</li>
 <li><strong>결제 도용</strong> — 사려던 적 없는데 카드가 결제됐거나, 수상한 링크에 카드정보를 입력한 뒤 결제가 일어난 경우.</li>
 </ul>
-<p>결제 도용이 의심되면 그 즉시 카드사에 전화해 <strong>카드 정지</strong>부터 하는 게 순서입니다. 관세 사칭 문자로 정보를 넘긴 경우의 대처는 <a href="https://jaylog.co.kr/?p=98">관세 사기문자 확인·대처법</a>에 따로 정리해 두었습니다.</p>
+<p>결제 도용이 의심되면 그 즉시 카드사에 전화해 <strong>카드 정지</strong>부터 하는 게 순서입니다. 관세 사칭 문자로 정보를 넘긴 경우의 대처는 <a href="https://jaylog.co.kr/%ea%b4%80%ec%84%b8-%eb%82%b4%eb%9d%bc%eb%8a%94-%eb%ac%b8%ec%9e%90-%ec%a7%84%ec%a7%9c%ec%9d%b8%ec%a7%80-%ed%99%95%ec%9d%b8%ed%95%98%ea%b3%a0-%ec%95%88%ec%a0%84%ed%95%98%ea%b2%8c-%eb%82%a9%eb%b6%80/">관세 사기문자 확인·대처법</a>에 따로 정리해 두었습니다.</p>
 
 <h2 id="sec-3" class="wp-block-heading">돈을 되찾는 열쇠 — 결제수단이 운명을 가른다</h2>
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/jikgu-scam-response-body.jpg" alt="직구로 받은 상자를 열어 문제를 확인하고 카드사에 연락하는 모습"/></figure>
@@ -48,7 +48,7 @@
 <h2 id="sec-4" class="wp-block-heading">짝퉁이 왔다면 — 환불 말고도 '통관'이라는 함정이 있다</h2>
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/jikgu-scam-response-body2.jpg" alt="직구로 받은 상자를 열어 문제를 확인하고 카드사에 연락하는 모습"/></figure>
 <p>가품은 문제가 두 겹입니다. 첫째는 돈이고, 둘째는 통관입니다. 판매자에게 환불을 요구하되(오픈마켓이면 플랫폼에 신고), 동시에 알아둘 것이 있습니다. <strong>상표권을 침해한 가품은 개인 자가사용이라도 세관에서 통관이 막히거나 압류·폐기될 수 있습니다.</strong> "싸게 잘 샀다"고 생각한 명품 짝퉁이 통관 단계에서 걸리면 물건도 잃고 돈도 잃습니다.</p>
-<p>더 위험한 건 <strong>되파는 것</strong>입니다. 자가사용으로 들여온 가품을 중고로 판매하면 상표법 위반으로 개인도 처벌 대상이 될 수 있습니다. 되팔기의 합법·불법 경계는 <a href="https://jaylog.co.kr/?p=110">직구 되팔기 기준</a>에서 따로 정리했습니다.</p>
+<p>더 위험한 건 <strong>되파는 것</strong>입니다. 자가사용으로 들여온 가품을 중고로 판매하면 상표법 위반으로 개인도 처벌 대상이 될 수 있습니다. 되팔기의 합법·불법 경계는 <a href="https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%eb%90%98%ed%8c%94%ea%b8%b0-%ec%96%b4%eb%94%94%ea%b9%8c%ec%a7%80-%eb%90%98%ea%b3%a0-%ec%96%b4%eb%94%94%eb%b6%80%ed%84%b0-%ec%82%ac%ec%97%85%ec%9e%90-%ec%88%98%ec%9e%85%ec%9d%b8/">직구 되팔기 기준</a>에서 따로 정리했습니다.</p>
 <p>가품이 의심되면 감정에 앞서 <strong>증빙부터 확보</strong>하세요. 받은 물건을 개봉 과정까지 사진·영상으로 남기고, 상품 페이지에서 광고한 정품 표기와 실제 물건의 차이를 나란히 캡처해 둡니다. 이 자료가 카드 차지백과 플랫폼 신고 양쪽에서 결정적 증거가 됩니다. 브랜드 공식 A/S센터나 감정 서비스에서 가품 확인을 받아두면 더 확실합니다. "정품이라고 우기면 통과되겠지" 하고 세관에 정품이라 신고하는 것은 오히려 허위신고가 되니 삼가야 합니다.</p>
 
 <h2 id="sec-5" class="wp-block-heading">혼자 안 될 때 기댈 곳</h2>
@@ -65,6 +65,7 @@
 <h2 id="sec-6" class="wp-block-heading">가장 확실한 방어는 '결제하기 전'에 있다</h2>
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/jikgu-scam-response-body4.jpg" alt="직구로 받은 상자를 열어 문제를 확인하고 카드사에 연락하는 모습"/></figure>
 <p>결국 최선의 대비는 결제 전에 있습니다. 시세보다 지나치게 싼 가격, 계좌이체만 받는 사이트, 최근 만들어진 도메인, 후기가 없는 판매자는 일단 의심하고, 카드나 페이팔처럼 <strong>되돌릴 수 있는 수단</strong>으로만 결제하세요. 그리고 이미 당했다면, 오늘 안에 카드사에 이의제기부터 거는 것 — 그 한 통의 전화가 골든타임입니다. 통관 과정에서 물건이 가품으로 의심돼 멈춘 경우라면 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a>(국번없이 125)에 사유를 확인할 수 있고, 소비 분쟁은 한국소비자원 상담을 함께 이용하시길 권합니다.</p>
+<div style="margin:24px 0;padding:15px 18px;border:1px solid #dce7e7;border-radius:10px;background:#f5f9f9;font-size:16px;line-height:1.7;"><strong style="color:#205551;">함께 보면 좋은 글</strong><ul style="margin:6px 0 0;padding-left:20px;"><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%ec%a7%9d%ed%89%81-%ed%86%b5%ea%b4%80%ec%97%90%ec%84%9c-%ea%b1%b8%eb%a6%ac%eb%a9%b4-%ec%9d%b4%eb%a0%87%ea%b2%8c-%eb%90%a9%eb%8b%88%eb%8b%a4-%ec%a0%84%eb%9f%89-%ed%8f%90/">가품 의심으로 세관에 물건이 잡힌 경우</a></li></ul></div>
 <h2 id="sec-7" class="wp-block-heading">자주 묻는 질문</h2>
 <p><strong>Q. 직구 사기를 당했는데 가장 먼저 뭘 해야 하나요?</strong><br>결제수단부터 확인하세요. 카드로 결제했다면 카드사에 전화해 이의제기(차지백)를 접수하는 것이 가장 먼저입니다. 카드 도용이 의심되면 카드 정지부터 하세요. 차지백은 기한이 있으므로 미루면 안 됩니다.</p>
 <p><strong>Q. 계좌이체로 보냈는데 돌려받을 수 있나요?</strong><br>매우 어렵습니다. 계좌이체·무통장입금·가상자산·상품권은 차지백 같은 되돌림 장치가 없어 사실상 회수가 곤란합니다. 이 경우는 경찰청 사이버범죄 신고(ECRM)로 형사 신고를 진행하는 것이 현실적입니다. 애초에 계좌이체만 받는 쇼핑몰은 그 자체가 위험 신호입니다.</p>

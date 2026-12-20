@@ -2,7 +2,7 @@
 
 - status: publish / date: 2026-09-04T10:18:36 / link: https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%ec%98%b7%c2%b7%ec%8b%a0%eb%b0%9c-%ec%82%ac%ec%9d%b4%ec%a6%88-%ec%8b%a4%ed%8c%a8-%ec%97%86%ec%9d%b4-%ec%82%ac%eb%8a%94-%eb%b2%95-%eb%af%b8%ea%b5%ad%c2%b7%ec%9c%a0%eb%9f%bd/
 - 글자수(공백제외): 4028 / h2: 6 / 표: 2 / 리스트: 4
-- 내부링크: 3 / 외부링크: 1 / 이미지: 3(alt 3)
+- 내부링크: 7 / 외부링크: 1 / 이미지: 3(alt 3)
 - excerpt: 해외직구에서 가장 흔한 실패가 사이즈입니다. 미국·유럽·일본은 표기 체계가 달라 같은 'M'도 다르게 나옵니다. 옷·신발 사이즈 변환표와 브랜드 편차 확인법, 실패했을 때 교환·반품·관세 환급까지 정리했습니다.
 
 ---
@@ -71,7 +71,7 @@
 <li style="line-height:1.8;"><strong>낸 관세·부가세 환급</strong> — 세금을 내고 통관한 물건을 반품으로 해외에 돌려보내면, <strong style="color:#c47f17;">그 관세·부가세를 돌려받을 수 있습니다.</strong> 보통 수입신고 수리일로부터 6개월 안에 신청해야 하고, 반송을 증명할 서류가 필요해요.</li>
 </ol>
 <p style="line-height:1.85;">반품 대신 <strong>사이즈 교환</strong>을 택할 때도 국제 배송이 한 번 더 오가니, 왕복 배송비가 물건값에 육박하는 저가품이라면 차라리 <strong>중고로 되팔고 다시 사는 편</strong>이 이득일 때도 있어요. 계산기를 두드려 보고 결정하세요. 참고로 반품이 잦으면 계정에 불이익을 주는 쇼핑몰도 있으니, 처음부터 사이즈를 맞추는 게 결국 가장 싼 방법입니다.</p>
-<p style="line-height:1.85;">반품하며 세금까지 돌려받는 구체적인 절차는 <a href="https://jaylog.co.kr/?p=284">직구 반품하면 낸 관세 돌려받는 법</a>에 정리해 뒀어요. 의류·신발의 관세율이 궁금하다면 <a href="https://jaylog.co.kr/?p=458">의류 직구 관세(신발 13%·FTA)</a>도 함께 참고하세요.</p>
+<p style="line-height:1.85;">반품하며 세금까지 돌려받는 구체적인 절차는 <a href="https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%ea%b4%80%ec%84%b8-%eb%8d%94-%eb%83%88%eb%8b%a4%eb%a9%b4-%eb%8f%8c%eb%a0%a4%eb%b0%9b%ec%9e%90-%ea%b3%bc%ec%98%a4%eb%82%a9-%ed%99%98%ea%b8%89%c2%b7%ea%b2%bd%ec%a0%95/">직구 반품하면 낸 관세 돌려받는 법</a>에 정리해 뒀어요. 의류·신발의 관세율이 궁금하다면 <a href="https://jaylog.co.kr/%ec%9d%98%eb%a5%98-%ec%a7%81%ea%b5%ac-%ea%b4%80%ec%84%b8-%ec%8b%a0%eb%b0%9c%ea%b9%8c%ec%a7%80-13-%eb%af%b8%ea%b5%ad%ec%82%b0-fta%eb%8a%94-0%ec%9b%90/">의류 직구 관세(신발 13%·FTA)</a>도 함께 참고하세요.</p>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/jikgu-size-conversion-guide-body3-1.jpg" alt="줄자로 무상표 셔츠의 가슴 폭을 실측하는 손과 개어 놓은 니트"/></figure>
 
@@ -81,7 +81,7 @@
 <li><strong>상품 페이지 사이즈 차트</strong> — 표기(M) 말고 실측(총장·어깨·깔창 cm)을 본다.</li>
 <li><strong>리뷰의 몸 정보</strong> — 나와 비슷한 키·몸무게 후기의 구매 사이즈를 참고한다.</li>
 <li><strong>반품 조건</strong> — 반품 가능 기한과 반송비 부담 여부를 미리 확인한다.</li>
-<li><strong>면세 한도</strong> — 여러 벌 담다 150달러(미국 특송 200달러)를 넘기면 과세됩니다. (<a href="https://jaylog.co.kr/?p=19">면세 기준</a>)</li>
+<li><strong>면세 한도</strong> — 여러 벌 담다 150달러(미국 특송 200달러)를 넘기면 과세됩니다. (<a href="https://jaylog.co.kr/jikgu-customs-exemption-150-200/">면세 기준</a>)</li>
 </ul>
 <p style="line-height:1.85;">사이즈는 운이 아니라 <strong>준비의 문제</strong>예요. 표기를 믿는 대신 내 치수와 상품 실측을 맞춰보는 습관만 들이면, 직구 실패는 확 줄어듭니다.</p>
 

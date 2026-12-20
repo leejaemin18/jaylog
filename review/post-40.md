@@ -1,8 +1,8 @@
 # [40] 통관 단계별 배송조회 읽는 법 — 수입신고에서 반출까지
 
 - status: publish / date: 2026-07-30T20:42:03 / link: https://jaylog.co.kr/%ed%86%b5%ea%b4%80-%eb%8b%a8%ea%b3%84%eb%b3%84-%eb%b0%b0%ec%86%a1%ec%a1%b0%ed%9a%8c-%ec%9d%bd%eb%8a%94-%eb%b2%95-%ec%88%98%ec%9e%85%ec%8b%a0%ea%b3%a0%ec%97%90%ec%84%9c-%eb%b0%98%ec%b6%9c/
-- 글자수(공백제외): 4545 / h2: 7 / 표: 2 / 리스트: 3
-- 내부링크: 2 / 외부링크: 1 / 이미지: 1(alt 1)
+- 글자수(공백제외): 4566 / h2: 7 / 표: 2 / 리스트: 4
+- 내부링크: 9 / 외부링크: 1 / 이미지: 1(alt 1)
 - excerpt: 유니패스 배송조회에 뜨는 반입·수입신고·심사·수리·반출 단계의 뜻과 통관보류·검사대상 상태의 의미, 지연 이유와 조회 방법을 표로 정리했습니다.
 
 ---
@@ -40,7 +40,7 @@
 <tr><td>완료</td><td>통관목록 심사완료</td><td>수입신고 수리</td></tr>
 </tbody>
 </table></figure>
-<p>즉 목록통관에서 <strong>"통관목록 심사완료"</strong>가 떴다면, 이게 일반통관의 <strong>"수입신고 수리"</strong>와 같은 "끝났다" 신호입니다. 표현이 달라서 "수리라는 말이 안 뜨는데 통관이 된 건가?" 헷갈리기 쉬운데, 목록통관은 원래 수리라는 단어를 쓰지 않습니다. 반대로 일반통관에서 심사는 끝났는데 계속 멈춰 있다면 <strong>세금 납부 전</strong>일 가능성이 큽니다. 이 둘의 구조 차이가 애매하면 <a href="https://jaylog.co.kr/?p=23">목록통관과 일반통관 차이 정리 글</a>을 먼저 보고 오면 조회창이 훨씬 잘 읽힙니다.</p>
+<p>즉 목록통관에서 <strong>"통관목록 심사완료"</strong>가 떴다면, 이게 일반통관의 <strong>"수입신고 수리"</strong>와 같은 "끝났다" 신호입니다. 표현이 달라서 "수리라는 말이 안 뜨는데 통관이 된 건가?" 헷갈리기 쉬운데, 목록통관은 원래 수리라는 단어를 쓰지 않습니다. 반대로 일반통관에서 심사는 끝났는데 계속 멈춰 있다면 <strong>세금 납부 전</strong>일 가능성이 큽니다. 이 둘의 구조 차이가 애매하면 <a href="https://jaylog.co.kr/list-vs-general-customs/">목록통관과 일반통관 차이 정리 글</a>을 먼저 보고 오면 조회창이 훨씬 잘 읽힙니다.</p>
 
 <h2 id="sec-3" class="wp-block-heading">"심사진행"에서 며칠 멈추는 건 대부분 정상이다</h2>
 <p>배송조회가 가장 오래 멈추는 구간이 바로 심사 단계입니다. 반입까지는 하루 만에 쭉쭉 넘어가다가 심사에서 사나흘 멈추면 "내 물건이 잡힌 건가?" 불안하지만, 대부분은 세관 물량이 몰려 순번을 기다리는 정상 지연입니다. 지연 이유는 대체로 이 넷 중 하나입니다.</p>
@@ -57,7 +57,7 @@
 <h3 class="wp-block-heading">검사대상 — 열어서 확인하겠다는 뜻(내가 할 일은 대개 없음)</h3>
 <p>검사대상은 신고 내용과 실제 물품이 맞는지, 가격이 적정한지, 반입 금지품이 섞여 있지 않은지 확인하려고 지정하는 것입니다. 무작위로도 자주 걸리므로 뭔가 잘못했다는 신호가 아닙니다. 창고에서 개봉·검사하는 만큼 보통 며칠이 더 붙지만, 이 단계에서 <strong>소비자가 따로 할 일은 대부분 없습니다.</strong> 기다리면 다시 심사로 넘어갑니다.</p>
 <h3 class="wp-block-heading">통관보류 — 무언가 채워져야 진행된다(내가 움직여야 함)</h3>
-<p>통관보류는 규정상 필요한 요건이 아직 충족되지 않아 세관이 멈춰둔 상태입니다. 개인통관고유부호 오류, 수량 초과(예: 건강기능식품 6병 초과), 요건서류 미비, 가격 확인 필요 등이 대표 원인입니다. 검사대상과 달리 <strong>이건 내가 움직여야 풀립니다.</strong> 배송사(배대지·특송사)에서 추가 자료나 정정을 요청하는 연락이 오므로, 이메일·문자를 놓치지 말고 요청 서류를 빠르게 보내는 것이 핵심입니다. 조회가 특정 단계에서 오래 멈춰 답답할 때 무엇부터 확인해야 하는지는 <a href="https://jaylog.co.kr/?p=92">통관이 중간에 멈췄을 때 대처법 글</a>에 단계별로 정리해 두었습니다.</p>
+<p>통관보류는 규정상 필요한 요건이 아직 충족되지 않아 세관이 멈춰둔 상태입니다. 개인통관고유부호 오류, 수량 초과(예: 건강기능식품 6병 초과), 요건서류 미비, 가격 확인 필요 등이 대표 원인입니다. 검사대상과 달리 <strong>이건 내가 움직여야 풀립니다.</strong> 배송사(배대지·특송사)에서 추가 자료나 정정을 요청하는 연락이 오므로, 이메일·문자를 놓치지 말고 요청 서류를 빠르게 보내는 것이 핵심입니다. 조회가 특정 단계에서 오래 멈춰 답답할 때 무엇부터 확인해야 하는지는 <a href="https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%eb%ac%bc%ea%b1%b4%ec%9d%b4-%ed%86%b5%ea%b4%80%ec%a4%91%ec%97%90%ec%84%9c-%eb%a9%88%ec%b7%84%ec%9d%84-%eb%95%8c-%ec%a7%80%ec%97%b0-%ec%9b%90%ec%9d%b8-5%ea%b0%80/">통관이 중간에 멈췄을 때 대처법 글</a>에 단계별로 정리해 두었습니다.</p>
 
 <h2 id="sec-5" class="wp-block-heading">진행상태, 어디서 조회하나</h2>
 <p>직구 통관 상태는 관세청 <strong>유니패스(unipass.customs.go.kr)</strong>에서 직접 보는 것이 가장 정확합니다. 배송사 자체 조회는 업데이트가 느릴 수 있지만, 유니패스는 세관 원본 데이터를 보여줍니다.</p>
@@ -74,6 +74,7 @@
 <!--jaylog-tools-->
 <div style="margin:2.2em 0;padding:18px 20px;border:1px solid #e6ddc7;border-left:4px solid #c9a44a;border-radius:12px;background:#fbf8f1;"><div style="font-weight:800;color:#16233f;font-size:16px;margin-bottom:7px;">🧭 내 통관 상황, 미리 짚어보세요</div><p style="margin:0 0 13px;font-size:14.5px;color:#4a4a4a;line-height:1.7;">내 물건이 무엇에 걸릴 수 있는지, 세금은 얼마인지 결제·발송 전에 미리 진단해 보세요.</p><div style="display:flex;flex-wrap:wrap;gap:10px;"><a href="https://jaylog.co.kr/customs-wizard/" style="display:inline-block;padding:11px 20px;border-radius:10px;background:linear-gradient(135deg,#c9a44a,#e8c56f);color:#16233f;font-weight:700;font-size:14.5px;text-decoration:none;">🧭 통관 진단</a><a href="https://jaylog.co.kr/gwanbuga-calculator/" style="display:inline-block;padding:11px 20px;border-radius:10px;background:#fff;border:1px solid #c9a44a;color:#16233f;font-weight:700;font-size:14.5px;text-decoration:none;">💰 관부가세 계산기</a></div></div>
 <p><em>여기 정리한 소요 시간과 표기는 물품·시기·세관 상황에 따라 달라질 수 있으니, 내 화물의 정확한 상태는 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a> 고객지원(국번 없이 125)이나 담당 관세사에게 확인하시기 바랍니다.</em></p>
+<div style="margin:24px 0;padding:15px 18px;border:1px solid #dce7e7;border-radius:10px;background:#f5f9f9;font-size:16px;line-height:1.7;"><strong style="color:#205551;">함께 보면 좋은 글</strong><ul style="margin:6px 0 0;padding-left:20px;"><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%eb%b0%b0%ec%86%a1%ea%b8%b0%ea%b0%84-%ec%b4%9d%ec%a0%95%eb%a6%ac-%eb%82%98%eb%9d%bc%c2%b7%eb%b0%b0%ec%86%a1%eb%b0%a9%ec%8b%9d%eb%b3%84-%ec%96%bc%eb%a7%88%eb%82%98/">통관 전후 배송기간을 나눠 보는 법</a></li></ul></div>
 <h2 id="sec-7" class="wp-block-heading">자주 묻는 질문</h2>
 <p><strong>Q. 유니패스 수입신고 수리가 무슨 뜻인가요</strong><br>물건을 고친다(修理)는 뜻이 아니라 세관이 신고를 받아들여(受理) 통관을 승인했다는 뜻입니다. 이 표기가 뜨면 세금 정산과 세관 절차가 사실상 완료된 것이고, 남은 것은 창고에서 물건을 빼내 국내 배송으로 넘기는 일뿐입니다. 목록통관에서는 이 말 대신 '통관목록 심사완료'로 뜹니다.</p>
 <p><strong>Q. 검사대상과 통관보류는 어떻게 다른가요</strong><br>검사대상은 신고 내용과 실물이 맞는지 열어서 확인하겠다는 뜻으로, 무작위로도 자주 걸리며 소비자가 따로 할 일은 대개 없이 기다리면 됩니다. 반면 통관보류는 개인통관고유부호 오류, 수량 초과, 요건서류 미비 등 필요한 요건이 채워져야 풀리는 상태라 내가 직접 자료 제출이나 정정을 해야 합니다.</p>

@@ -2,7 +2,7 @@
 
 - status: publish / date: 2026-09-05T10:04:18 / link: https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%ed%86%b5%ea%b4%80%ec%9d%b4-%ec%9e%90%ea%be%b8-%eb%a7%89%ed%9e%8c%eb%8b%a4%eb%a9%b4-%ea%b0%9c%ec%9d%b8%ed%86%b5%ea%b4%80%eb%b6%80%ed%98%b8%c2%b7%ec%98%81%eb%ac%b8/
 - 글자수(공백제외): 3971 / h2: 6 / 표: 2 / 리스트: 4
-- 내부링크: 4 / 외부링크: 1 / 이미지: 3(alt 3)
+- 내부링크: 8 / 외부링크: 1 / 이미지: 3(alt 3)
 - excerpt: 직구 통관이 막히는 원인은 물건보다 '내 정보'인 경우가 많습니다. 개인통관고유부호 오류·미갱신, 영문 이름·주소 불일치 같은 흔한 실수와, 이미 막혔을 때 유니패스로 확인해 정정하는 법을 정리했습니다.
 
 ---
@@ -26,7 +26,7 @@
 </tbody>
 </table>
 </div>
-<p style="line-height:1.85;">개인통관고유부호가 왜 필요한지 자체가 헷갈린다면 <a href="https://jaylog.co.kr/?p=325">알리·테무에도 통관부호를 넣으라는 이유</a>부터 보고 오시면 이해가 빨라요. 아직 부호가 없다면 관세청 유니패스에서 본인인증만 하면 바로 발급되니, 주문 전에 미리 만들어 두는 게 좋습니다.</p>
+<p style="line-height:1.85;">개인통관고유부호가 왜 필요한지 자체가 헷갈린다면 <a href="https://jaylog.co.kr/%ec%95%8c%eb%a6%ac%c2%b7%ed%85%8c%eb%ac%b4-%eb%aa%87%ec%b2%9c-%ec%9b%90%ec%a7%9c%eb%a6%ac-%ec%82%ac%eb%8a%94%eb%8d%b0-%ed%86%b5%ea%b4%80%eb%b6%80%ed%98%b8%eb%a5%bc-%ec%99%9c-%eb%84%a3%ec%9c%bc/">알리·테무에도 통관부호를 넣으라는 이유</a>부터 보고 오시면 이해가 빨라요. 아직 부호가 없다면 관세청 유니패스에서 본인인증만 하면 바로 발급되니, 주문 전에 미리 만들어 두는 게 좋습니다.</p>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/customs-code-common-mistakes-fix-body-1.jpg" alt="스마트폰으로 개인통관고유부호와 주문 정보를 대조해 확인하는 손과 택배 상자"/></figure>
 
@@ -65,11 +65,11 @@
 <h2 id="sec-4" class="wp-block-heading" style="font-size:1.4em;font-weight:800;color:#20344a;margin:2.1em 0 .7em;line-height:1.5;"><span style="background:linear-gradient(transparent 60%,#bfe3ff 60%);padding:0 3px;">이미 막혔을 때 — 확인부터 정정·재신고까지</span></h2>
 <p style="line-height:1.85;">이미 멈췄다면 순서대로 대응하면 됩니다.</p>
 <ol>
-<li style="line-height:1.8;"><strong>상태 확인</strong> — <a href="https://jaylog.co.kr/?p=398">유니패스에서 운송장 번호로 통관 상태를 조회</a>합니다. 단순 '통관중'인지, '보류/정보 불일치'인지 먼저 구분하세요.</li>
+<li style="line-height:1.8;"><strong>상태 확인</strong> — <a href="https://jaylog.co.kr/%ec%9c%a0%eb%8b%88%ed%8c%a8%ec%8a%a4%eb%a1%9c-%ec%a7%81%ea%b5%ac-%ed%86%b5%ea%b4%80-%ec%83%81%ed%83%9c-%ec%a7%81%ec%a0%91-%ec%a1%b0%ed%9a%8c%ed%95%98%eb%8a%94-%eb%b2%95-%ec%9a%b4%ec%86%a1/">유니패스에서 운송장 번호로 통관 상태를 조회</a>합니다. 단순 '통관중'인지, '보류/정보 불일치'인지 먼저 구분하세요.</li>
 <li style="line-height:1.8;"><strong>원인별 정정</strong> — 부호 문제면 유니패스에서 부호를 갱신·정정하고, 이름·주소 문제면 배송사·배대지에 정정 정보를 전달합니다.</li>
 <li style="line-height:1.8;"><strong>재신고·서류 제출</strong> — 세관이나 배송사가 요청하는 서류(신분 확인 등)를 내면 재처리됩니다. 대개 정보만 맞추면 하루 이틀 안에 다시 흐르지만, 검사·요건 확인이 겹치면 더 걸릴 수 있어요. 배송사(특송·배대지) 고객센터가 세관과 나 사이를 중개하니, 어떤 정보가 안 맞는지부터 정확히 물어보는 게 빠릅니다.</li>
 </ol>
-<p style="line-height:1.85;">'통관중'에서 안 움직이는 것과 '보류'는 대응이 다릅니다. 원인별 자세한 대처는 <a href="https://jaylog.co.kr/?p=92">통관중에서 멈췄을 때 원인 5가지</a>와 <a href="https://jaylog.co.kr/?p=95">통관 보류 통지를 받았을 때</a>에 정리해 뒀어요.</p>
+<p style="line-height:1.85;">'통관중'에서 안 움직이는 것과 '보류'는 대응이 다릅니다. 원인별 자세한 대처는 <a href="https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%eb%ac%bc%ea%b1%b4%ec%9d%b4-%ed%86%b5%ea%b4%80%ec%a4%91%ec%97%90%ec%84%9c-%eb%a9%88%ec%b7%84%ec%9d%84-%eb%95%8c-%ec%a7%80%ec%97%b0-%ec%9b%90%ec%9d%b8-5%ea%b0%80/">통관중에서 멈췄을 때 원인 5가지</a>와 <a href="https://jaylog.co.kr/%ed%86%b5%ea%b4%80-%eb%b3%b4%eb%a5%98-%ed%86%b5%ec%a7%80%eb%a5%bc-%eb%b0%9b%ec%95%98%ec%9d%84-%eb%95%8c-%ec%82%ac%ec%9c%a0-%ed%99%95%ec%9d%b8%eb%b6%80%ed%84%b0-%ed%95%b4%ea%b2%b0-%eb%b0%98/">통관 보류 통지를 받았을 때</a>에 정리해 뒀어요.</p>
 <p style="line-height:1.85;">한 가지 더. 내가 주문한 적 없는데 <strong>내 부호로 통관됐다는 문자</strong>가 오면 <strong style="color:#c0392b;">명의 도용</strong>을 의심해야 합니다. 유니패스에서 내 부호의 <strong>통관 내역</strong>을 조회해 모르는 건이 있는지 확인하고, 이상하면 관세청(125)에 신고하세요. 이 경우의 재발급은 앞서 말한 연 5회 한도에서도 제외됩니다.</p>
 
 <h2 id="sec-5" class="wp-block-heading" style="font-size:1.4em;font-weight:800;color:#20344a;margin:2.1em 0 .7em;line-height:1.5;"><span style="background:linear-gradient(transparent 60%,#bfe3ff 60%);padding:0 3px;">주문 전, 30초 체크리스트</span></h2>

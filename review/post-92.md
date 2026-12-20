@@ -2,7 +2,7 @@
 
 - status: publish / date: 2026-08-06T09:55:00 / link: https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%eb%ac%bc%ea%b1%b4%ec%9d%b4-%ed%86%b5%ea%b4%80%ec%a4%91%ec%97%90%ec%84%9c-%eb%a9%88%ec%b7%84%ec%9d%84-%eb%95%8c-%ec%a7%80%ec%97%b0-%ec%9b%90%ec%9d%b8-5%ea%b0%80/
 - 글자수(공백제외): 3582 / h2: 8 / 표: 3 / 리스트: 3
-- 내부링크: 2 / 외부링크: 2 / 이미지: 4(alt 4)
+- 내부링크: 6 / 외부링크: 2 / 이미지: 4(alt 4)
 - excerpt: 해외직구가 '통관 진행중'에서 며칠째 안 움직일 때, 지연 원인 5가지와 3일·일주일·2주 상황별로 오늘 바로 할 수 있는 확인·대처 방법을 관세청 통계와 함께 정리했습니다.
 
 ---
@@ -51,7 +51,7 @@
 <tr><td>수리(반출)</td><td>통관 완료·국내 배송 시작</td><td>곧 받음</td></tr>
 </tbody>
 </table></figure>
-<p>각 단계가 무슨 뜻인지 더 자세히는 <a href="https://jaylog.co.kr/?p=40">통관 단계별 배송조회 읽는 법</a>에서 풀어 두었습니다. '수입신고' 단계에서 오래 멈춰 있다면 ②·④·⑤를, '검사'에서 멈춰 있다면 그냥 기다리면 되는 경우가 많습니다.</p>
+<p>각 단계가 무슨 뜻인지 더 자세히는 <a href="https://jaylog.co.kr/%ed%86%b5%ea%b4%80-%eb%8b%a8%ea%b3%84%eb%b3%84-%eb%b0%b0%ec%86%a1%ec%a1%b0%ed%9a%8c-%ec%9d%bd%eb%8a%94-%eb%b2%95-%ec%88%98%ec%9e%85%ec%8b%a0%ea%b3%a0%ec%97%90%ec%84%9c-%eb%b0%98%ec%b6%9c/">통관 단계별 배송조회 읽는 법</a>에서 풀어 두었습니다. '수입신고' 단계에서 오래 멈춰 있다면 ②·④·⑤를, '검사'에서 멈춰 있다면 그냥 기다리면 되는 경우가 많습니다.</p>
 
 <h2 id="sec-5" class="wp-block-heading">일주일 넘게 멈췄다면 이 순서로 연락하세요</h2>
 <figure class="wp-block-table"><table>
@@ -62,7 +62,7 @@
 <tr><td>3</td><td>관세청 고객센터 125</td><td>세관 단계에서 멈춘 사유</td></tr>
 </tbody>
 </table></figure>
-<p>이 순서인 데는 이유가 있습니다. 지연의 열에 아홉은 세관이 아니라 <strong>특송업체 단계의 서류 문제</strong>에서 생기기 때문입니다. 세관 검사로 뽑힌 경우라면 <a href="https://jaylog.co.kr/?p=41">세관 검사 대상으로 지정되는 이유 5가지</a>도 함께 보면 도움이 됩니다.</p>
+<p>이 순서인 데는 이유가 있습니다. 지연의 열에 아홉은 세관이 아니라 <strong>특송업체 단계의 서류 문제</strong>에서 생기기 때문입니다. 세관 검사로 뽑힌 경우라면 <a href="https://jaylog.co.kr/%ec%84%b8%ea%b4%80-%ea%b2%80%ec%82%ac-%eb%8c%80%ec%83%81%ec%9c%bc%eb%a1%9c-%ec%a7%80%ec%a0%95%eb%90%98%eb%8a%94-%ec%9d%b4%ec%9c%a0-5%ea%b0%80%ec%a7%80-2026%eb%85%84-%ea%b8%b0%ec%a4%80/">세관 검사 대상으로 지정되는 이유 5가지</a>도 함께 보면 도움이 됩니다.</p>
 
 <h2 id="sec-6" class="wp-block-heading">며칠째냐에 따라 — 상황별 행동 요령</h2>
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/customs-clearance-delay-body3.jpg" alt="세관 검사장에서 택배상자들이 줄지어 통관 순서를 기다리는 모습"/></figure>

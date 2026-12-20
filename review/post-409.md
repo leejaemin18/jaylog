@@ -2,7 +2,7 @@
 
 - status: publish / date: 2026-08-24T11:18:42 / link: https://jaylog.co.kr/%ed%94%8c%ec%8a%a45%c2%b7%eb%8b%8c%ed%85%90%eb%8f%84-%ec%8a%a4%ec%9c%84%ec%b9%98-%ec%a7%81%ea%b5%ac-%ec%84%b8%ea%b8%88%eb%b3%b4%eb%8b%a4-%eb%ac%b4%ec%84%9c%ec%9a%b4-%ec%a0%84%ed%8c%8c%ec%9d%b8/
 - 글자수(공백제외): 2681 / h2: 4 / 표: 2 / 리스트: 2
-- 내부링크: 2 / 외부링크: 0 / 이미지: 4(alt 4)
+- 내부링크: 6 / 외부링크: 0 / 이미지: 4(alt 4)
 - excerpt: 게임기 직구는 관세 8%보다 전파인증이 진짜 복병입니다. 플스5·스위치 실제 세금이 얼마인지 계산해 보고, 1대는 면제되지만 2대부터 통관에서 막히는 전파인증 규정과 미국판·일본판 주의점까지 정리했습니다.
 
 ---
@@ -46,8 +46,8 @@
 
 <div style="background:#fdf3ec;border:1px solid #f3d8c4;border-radius:16px;padding:18px 20px;margin:1.6em 0;font-size:16px;line-height:1.85;"><strong>⚠️ 2대부터는 이야기가 달라져요</strong><br>같은 기기를 <strong style="color:#d2691e;">2대 이상</strong> 들이면 '자가사용'으로 보지 않아 면제가 안 됩니다. 이 경우 전파인증 없이는 통관이 <strong>보류·반송</strong>될 수 있어요. 가족 것까지 한 번에 사거나, 되팔 생각으로 여러 대 시키면 여기서 걸립니다. 무선 컨트롤러를 여러 개 추가할 때도 기기 구성에 따라 살펴야 합니다.</div>
 
-<p style="line-height:1.85;">정리하면 <strong>1인 1대는 통과, 2대부터는 위험</strong>입니다. 전자제품 직구가 대부분 이 규칙을 따르는데, 게임기도 예외가 아니에요. 전파인증 규칙은 <a href="https://jaylog.co.kr/?p=44">전자제품 직구와 전파인증</a>에 더 자세히 정리해 뒀습니다.</p>
-<p style="line-height:1.85;">한 가지 더. 면제로 들여온 전자제품은 <strong>반입 후 1년간 판매가 금지</strong>됩니다. "국내 품절이라 하나 더 사서 웃돈 받고 팔자"는 생각은 전파법 위반이 될 수 있으니, 되팔이 목적의 다량 구매는 피하세요. 관련 기준은 <a href="https://jaylog.co.kr/?p=110">직구 되팔기 합법·불법 기준</a>에 정리해 뒀습니다.</p>
+<p style="line-height:1.85;">정리하면 <strong>1인 1대는 통과, 2대부터는 위험</strong>입니다. 전자제품 직구가 대부분 이 규칙을 따르는데, 게임기도 예외가 아니에요. 전파인증 규칙은 <a href="https://jaylog.co.kr/%ec%a0%84%ec%9e%90%ec%a0%9c%ed%92%88-%ec%a7%81%ea%b5%ac%ec%99%80-%ec%a0%84%ed%8c%8c%ec%9d%b8%ec%a6%9dkc-1%ec%9d%b8-1%eb%8c%80-%eb%a9%b4%ec%a0%9c-%ec%a1%b0%ea%b1%b4/">전자제품 직구와 전파인증</a>에 더 자세히 정리해 뒀습니다.</p>
+<p style="line-height:1.85;">한 가지 더. 면제로 들여온 전자제품은 <strong>반입 후 1년간 판매가 금지</strong>됩니다. "국내 품절이라 하나 더 사서 웃돈 받고 팔자"는 생각은 전파법 위반이 될 수 있으니, 되팔이 목적의 다량 구매는 피하세요. 관련 기준은 <a href="https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%eb%90%98%ed%8c%94%ea%b8%b0-%ec%96%b4%eb%94%94%ea%b9%8c%ec%a7%80-%eb%90%98%ea%b3%a0-%ec%96%b4%eb%94%94%eb%b6%80%ed%84%b0-%ec%82%ac%ec%97%85%ec%9e%90-%ec%88%98%ec%9e%85%ec%9d%b8/">직구 되팔기 합법·불법 기준</a>에 정리해 뒀습니다.</p>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/game-console-import-guide-body4.jpg" alt="게임기 직구 세금과 통관을 확인하는 모습"/></figure>
 

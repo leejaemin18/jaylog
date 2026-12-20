@@ -1,8 +1,8 @@
 # [330] 구매대행으로 사면 관세는 누가 낼까 — 직접 직구와 뭐가 다른지
 
 - status: publish / date: 2026-08-16T12:15:44 / link: https://jaylog.co.kr/%ea%b5%ac%eb%a7%a4%eb%8c%80%ed%96%89%ec%9c%bc%eb%a1%9c-%ec%82%ac%eb%a9%b4-%ea%b4%80%ec%84%b8%eb%8a%94-%eb%88%84%ea%b0%80-%eb%82%bc%ea%b9%8c-%ec%a7%81%ec%a0%91-%ec%a7%81%ea%b5%ac%ec%99%80/
-- 글자수(공백제외): 3056 / h2: 6 / 표: 1 / 리스트: 1
-- 내부링크: 1 / 외부링크: 1 / 이미지: 1(alt 1)
+- 글자수(공백제외): 3081 / h2: 6 / 표: 1 / 리스트: 2
+- 내부링크: 9 / 외부링크: 1 / 이미지: 1(alt 1)
 - excerpt: 구매대행과 직접 직구는 세금이 어떻게 다른지, 대행을 쓸 때 관부가세를 누가 부담하고 무엇을 확인해야 하는지 정리했다.
 
 ---
@@ -40,13 +40,14 @@
 <p>그래서 여러 명이 각자 살 물건을 '한 사람 명의로 묶어서' 대행받으면, 자가사용으로 보기 어려워지고 합산과세나 사업성 문제가 생길 수 있습니다. 각자 쓸 물건은 각자의 통관부호로 따로 받는 게 안전합니다.</p>
 
 <h2 id="sec-5" class="wp-block-heading">대행 쓸 때 조심할 것</h2>
-<p>몇 가지만 기억하면 뒤탈이 줄어듭니다. 견적에 관부가세가 포함인지 별도인지 먼저 확인하고, 개인통관고유부호는 정식 업체에만 제공하세요. 무엇보다 세금을 줄여준다며 실제 가격보다 낮게 신고하는 저가신고(언더밸류)를 제안하는 업체는 피해야 합니다. 적발되면 가산세와 함께 명의자인 내가 책임을 지게 되니까요. '세금 포함'이라는 말만 믿기보다, 내 물건에 세금이 얼마나 나올지 <a href="https://jaylog.co.kr/?p=19">면세 기준</a>을 알고 대략이라도 가늠해두면 대행 견적이 적정한지 스스로 판단할 수 있습니다.</p>
+<p>몇 가지만 기억하면 뒤탈이 줄어듭니다. 견적에 관부가세가 포함인지 별도인지 먼저 확인하고, 개인통관고유부호는 정식 업체에만 제공하세요. 무엇보다 세금을 줄여준다며 실제 가격보다 낮게 신고하는 저가신고(언더밸류)를 제안하는 업체는 피해야 합니다. 적발되면 가산세와 함께 명의자인 내가 책임을 지게 되니까요. '세금 포함'이라는 말만 믿기보다, 내 물건에 세금이 얼마나 나올지 <a href="https://jaylog.co.kr/jikgu-customs-exemption-150-200/">면세 기준</a>을 알고 대략이라도 가늠해두면 대행 견적이 적정한지 스스로 판단할 수 있습니다.</p>
 
 
 <!--jaylog-tools-->
 <div style="margin:2.2em 0;padding:18px 20px;border:1px solid #e6ddc7;border-left:4px solid #c9a44a;border-radius:12px;background:#fbf8f1;"><div style="font-weight:800;color:#16233f;font-size:16px;margin-bottom:7px;">💰 내 물건 세금, 바로 계산해 보세요</div><p style="margin:0 0 13px;font-size:14.5px;color:#4a4a4a;line-height:1.7;">이 글에서 다룬 세금, 내 물건 기준으로 직접 계산할 수 있어요. 면세인지 과세인지, 고가품이면 개별소비세까지 확인하세요.</p><div style="display:flex;flex-wrap:wrap;gap:10px;"><a href="https://jaylog.co.kr/gwanbuga-calculator/" style="display:inline-block;padding:11px 20px;border-radius:10px;background:#fff;border:1px solid #c9a44a;color:#16233f;font-weight:700;font-size:14.5px;text-decoration:none;">💰 관부가세 계산기</a><a href="https://jaylog.co.kr/customs-wizard/" style="display:inline-block;padding:11px 20px;border-radius:10px;background:linear-gradient(135deg,#c9a44a,#e8c56f);color:#16233f;font-weight:700;font-size:14.5px;text-decoration:none;">🧭 통관 진단</a></div></div>
 <p><em>대행 방식·업체에 따라 세부 사항이 다를 수 있으니, 정확한 과세는 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a>(국번없이 125)이나 관세사에게 확인해 보세요.</em></p>
 <p style="text-align:center;margin:1.6em 0;"><a href="https://jaylog.co.kr/gwanbuga-calculator/" style="display:inline-block;padding:12px 26px;background:#16233f;color:#e8c56f;border:1px solid #c9a44a;border-radius:8px;font-weight:700;text-decoration:none;">💰 구매대행 견적 전, 예상 세금 계산하기 →</a></p>
+<div style="margin:24px 0;padding:15px 18px;border:1px solid #dce7e7;border-radius:10px;background:#f5f9f9;font-size:16px;line-height:1.7;"><strong style="color:#205551;">함께 보면 좋은 글</strong><ul style="margin:6px 0 0;padding-left:20px;"><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ed%94%bc%ea%b7%9c%ec%96%b4%c2%b7%ed%94%84%eb%9d%bc%eb%aa%a8%eb%8d%b8%c2%b7%ea%b5%bf%ec%a6%88-%ec%a7%81%ea%b5%ac-%ea%b4%80%ec%84%b8-110%eb%a7%8c%ec%9b%90%ec%a7%9c%eb%a6%ac-%ec%8b%a4%ec%a0%9c/">피규어·프라모델 구매대행 비용 계산 예시</a></li></ul></div>
 <h2 id="sec-6" class="wp-block-heading">자주 묻는 질문</h2>
 <p><strong>Q. 구매대행이면 세금을 대행업체가 내주나요?</strong><br>세금 자체는 물건을 받는 개인이 부담하는 게 원칙입니다. 대행업체가 편의상 관부가세를 대신 납부하고 수수료와 함께 청구하는 경우가 많은데, 이때도 실제 세금 부담자는 구매자입니다. 견적서에 관부가세가 포함인지 별도인지 꼭 확인하세요.</p>
 <p><strong>Q. 구매대행은 면세 한도가 직접 직구와 다른가요?</strong><br>다르지 않습니다. 자가사용 목적 개인 물품이면 물품가격 150달러(미국발 특송 200달러) 이하 면세로 직접 직구와 같은 기준이 적용됩니다. 통관도 구매자의 개인통관고유부호로 진행됩니다.</p>

@@ -2,7 +2,7 @@
 
 - status: publish / date: 2026-08-23T22:09:51 / link: https://jaylog.co.kr/%ec%9c%a0%eb%8b%88%ed%8c%a8%ec%8a%a4%eb%a1%9c-%ec%a7%81%ea%b5%ac-%ed%86%b5%ea%b4%80-%ec%83%81%ed%83%9c-%ec%a7%81%ec%a0%91-%ec%a1%b0%ed%9a%8c%ed%95%98%eb%8a%94-%eb%b2%95-%ec%9a%b4%ec%86%a1/
 - 글자수(공백제외): 2772 / h2: 7 / 표: 3 / 리스트: 2
-- 내부링크: 4 / 외부링크: 0 / 이미지: 4(alt 4)
+- 내부링크: 8 / 외부링크: 0 / 이미지: 4(alt 4)
 - excerpt: 직구 물건이 통관에서 멈췄는지 답답할 때, 관세청 유니패스에서 직접 조회하면 지금 어느 단계인지 바로 보입니다. 운송장 번호로 보는 법과 개인통관고유부호로 내 전체 통관내역 확인하는 법까지 단계별로 정리했습니다.
 
 ---
@@ -37,7 +37,7 @@
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/unipass-customs-tracking-guide-body2.jpg" alt="노트북과 스마트폰으로 직구 통관 상태를 조회하는 모습"/></figure>
 
 <h2 id="sec-3" class="wp-block-heading">방법 2. 개인통관고유부호로 '내 전체 통관내역' 보기</h2>
-<p>이건 아는 사람이 드문데 유용합니다. 운송장 번호를 몰라도, <strong>개인통관고유부호</strong>로 본인인증을 하면 내 이름으로 통관된 <strong>전체 내역</strong>을 볼 수 있습니다. 여러 건을 한 번에 확인할 수 있고, 무엇보다 <strong>내가 산 적 없는 통관 건(명의 도용)</strong>이 있는지 점검하는 데도 씁니다. 이 조회는 본인인증(로그인)이 필요합니다. 개인통관고유부호 자체가 없거나 갱신이 필요하면 <a href="https://jaylog.co.kr/?p=710">개인통관고유부호 발급·도용 확인</a>을 먼저 보세요.</p>
+<p>이건 아는 사람이 드문데 유용합니다. 운송장 번호를 몰라도, <strong>개인통관고유부호</strong>로 본인인증을 하면 내 이름으로 통관된 <strong>전체 내역</strong>을 볼 수 있습니다. 여러 건을 한 번에 확인할 수 있고, 무엇보다 <strong>내가 산 적 없는 통관 건(명의 도용)</strong>이 있는지 점검하는 데도 씁니다. 이 조회는 본인인증(로그인)이 필요합니다. 개인통관고유부호 자체가 없거나 갱신이 필요하면 <a href="https://jaylog.co.kr/%ea%b0%9c%ec%9d%b8%ed%86%b5%ea%b4%80%ea%b3%a0%ec%9c%a0%eb%b6%80%ed%98%b8-%ec%99%84%ec%a0%84%ec%a0%95%eb%b3%b5-%eb%b0%9c%ea%b8%89%eb%b6%80%ed%84%b0-2026%eb%85%84-%eb%a7%a4%eb%85%84-%ea%b0%b1/">개인통관고유부호 발급·도용 확인</a>을 먼저 보세요.</p>
 
 <h2 id="sec-4" class="wp-block-heading">결과 화면 읽는 법 — 이 단어가 뜨면 끝</h2>
 <p>단계 이름이 낯설어서 헷갈리는데, 핵심만 보면 됩니다.</p>
@@ -50,7 +50,7 @@
 <tr><td>반출</td><td>창고에서 나가 국내 배송 시작</td></tr>
 </tbody>
 </table>
-<p>특송으로 온 소액물품은 단계가 더 단순해서 <strong>'목록통관 수리'</strong>가 뜨면 완료입니다. 반대로 '수입신고' 상태에서 여러 날 멈춰 있으면 검사 대상이거나 서류 보완이 필요한 경우가 많습니다(<a href="https://jaylog.co.kr/?p=92">통관이 멈췄을 때 원인과 대처</a>).</p>
+<p>특송으로 온 소액물품은 단계가 더 단순해서 <strong>'목록통관 수리'</strong>가 뜨면 완료입니다. 반대로 '수입신고' 상태에서 여러 날 멈춰 있으면 검사 대상이거나 서류 보완이 필요한 경우가 많습니다(<a href="https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%eb%ac%bc%ea%b1%b4%ec%9d%b4-%ed%86%b5%ea%b4%80%ec%a4%91%ec%97%90%ec%84%9c-%eb%a9%88%ec%b7%84%ec%9d%84-%eb%95%8c-%ec%a7%80%ec%97%b0-%ec%9b%90%ec%9d%b8-5%ea%b0%80/">통관이 멈췄을 때 원인과 대처</a>).</p>
 
 <div style="border:2px solid #c9a44a;border-radius:8px;padding:14px 18px;margin:1.6em 0;background:#fbfaf6;font-size:16px;">
 <strong>핵심 한 줄</strong> — 관세청 <strong>유니패스 → 화물진행정보</strong>에 운송장 번호만 넣으면 지금 단계가 보입니다. <strong>'수입신고수리'나 '반출'</strong>이면 통관 끝. 개인통관고유부호로는 내 전체 통관내역·도용까지 확인 가능.
@@ -70,7 +70,7 @@
 
 <h2 id="sec-6" class="wp-block-heading">모바일에서도 된다</h2>
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/unipass-customs-tracking-guide-body4.jpg" alt="노트북과 스마트폰으로 직구 통관 상태를 조회하는 모습"/></figure>
-<p>PC뿐 아니라 모바일 웹, '모바일 관세청' 앱으로도 같은 방식으로 조회됩니다. 스마트폰으로 배송조회하다 막혔을 때 바로 유니패스로 넘어가 확인하면 됩니다. 특송사 안내보다 한발 앞서 상황을 알 수 있어, 세금 고지나 서류 요청이 있으면 더 빨리 대응할 수 있습니다. 오래 멈춰 있을 때의 원인별 대처는 <a href="https://jaylog.co.kr/?p=92">통관 지연 대처법</a>에, 보류 통지를 받았다면 <a href="https://jaylog.co.kr/?p=95">통관 보류 해결법</a>에 정리해 뒀습니다.</p>
+<p>PC뿐 아니라 모바일 웹, '모바일 관세청' 앱으로도 같은 방식으로 조회됩니다. 스마트폰으로 배송조회하다 막혔을 때 바로 유니패스로 넘어가 확인하면 됩니다. 특송사 안내보다 한발 앞서 상황을 알 수 있어, 세금 고지나 서류 요청이 있으면 더 빨리 대응할 수 있습니다. 오래 멈춰 있을 때의 원인별 대처는 <a href="https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%eb%ac%bc%ea%b1%b4%ec%9d%b4-%ed%86%b5%ea%b4%80%ec%a4%91%ec%97%90%ec%84%9c-%eb%a9%88%ec%b7%84%ec%9d%84-%eb%95%8c-%ec%a7%80%ec%97%b0-%ec%9b%90%ec%9d%b8-5%ea%b0%80/">통관 지연 대처법</a>에, 보류 통지를 받았다면 <a href="https://jaylog.co.kr/%ed%86%b5%ea%b4%80-%eb%b3%b4%eb%a5%98-%ed%86%b5%ec%a7%80%eb%a5%bc-%eb%b0%9b%ec%95%98%ec%9d%84-%eb%95%8c-%ec%82%ac%ec%9c%a0-%ed%99%95%ec%9d%b8%eb%b6%80%ed%84%b0-%ed%95%b4%ea%b2%b0-%eb%b0%98/">통관 보류 해결법</a>에 정리해 뒀습니다.</p>
 
 <p>정리하면 직구 통관은 '유니패스 접속 → 화물진행정보 → 운송장 번호 입력'이면 누구나 직접 확인됩니다. 배송이 답답할 때 콜센터 기다리지 말고 여기부터 열어 보세요.</p>
 

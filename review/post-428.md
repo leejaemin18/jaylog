@@ -2,7 +2,7 @@
 
 - status: publish / date: 2026-08-27T21:52:24 / link: https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%ed%86%b5%ea%b4%80%ea%b2%80%ec%82%ac-%ea%b1%b8%eb%a0%b8%ec%9d%84-%eb%95%8c-%ea%b2%80%ec%82%ac%eb%8c%80%ea%b8%b0%eb%b6%80%ed%84%b0-%ea%b0%9c%ec%9e%a5%ea%b2%80%ec%82%ac/
 - 글자수(공백제외): 2798 / h2: 5 / 표: 2 / 리스트: 1
-- 내부링크: 2 / 외부링크: 1 / 이미지: 4(alt 4)
+- 내부링크: 6 / 외부링크: 1 / 이미지: 4(alt 4)
 - excerpt: 직구 통관검사에 걸려 '검사대기'에서 멈췄을 때 왜 그런지, 개장검사는 며칠 걸리는지, 무엇을 준비하고 어디에 문의해야 하는지 개인 직구자 입장에서 5단계로 정리했습니다.
 
 ---
@@ -42,7 +42,7 @@
 </tbody>
 </table>
 </div>
-<p style="line-height:1.85;">대부분은 X-ray로 끝나 금방 풀려요. 서류나 가격 확인이 필요해 개장검사로 넘어가면 조금 더 기다려야 합니다. 검사 유형과 지정 사유가 더 궁금하면 <a href="https://jaylog.co.kr/?p=41">세관 검사 대상 지정 이유</a>에 자세히 적어 뒀어요.</p>
+<p style="line-height:1.85;">대부분은 X-ray로 끝나 금방 풀려요. 서류나 가격 확인이 필요해 개장검사로 넘어가면 조금 더 기다려야 합니다. 검사 유형과 지정 사유가 더 궁금하면 <a href="https://jaylog.co.kr/%ec%84%b8%ea%b4%80-%ea%b2%80%ec%82%ac-%eb%8c%80%ec%83%81%ec%9c%bc%eb%a1%9c-%ec%a7%80%ec%a0%95%eb%90%98%eb%8a%94-%ec%9d%b4%ec%9c%a0-5%ea%b0%80%ec%a7%80-2026%eb%85%84-%ea%b8%b0%ec%a4%80/">세관 검사 대상 지정 이유</a>에 자세히 적어 뒀어요.</p>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/jikgu-customs-inspection-body2.jpg" alt="직구 통관검사로 세관 검사대에 놓인 택배상자를 확인하는 모습"/></figure>
 
@@ -62,7 +62,7 @@
 <h2 id="sec-4" class="wp-block-heading" style="font-size:1.4em;font-weight:800;color:#33352f;margin:2.1em 0 .7em;line-height:1.5;"><span style="background:linear-gradient(transparent 60%,#ffe89e 60%);padding:0 3px;">많이 묻는 것 — 관세 오나, 반송되나</span></h2>
 <p style="line-height:1.85;"><strong>검사받으면 무조건 세금 내나요?</strong> — 아니에요. 검사와 과세는 별개라, 물품가격이 면세 기준(미화 150달러, 미국발 특송 200달러)을 넘을 때만 관세·부가세가 붙어요.</p>
 <p style="line-height:1.85;"><strong>물건이 반송될 수도 있나요?</strong> — 내용물이 정상이면 대부분 그대로 통관돼요. 다만 <strong style="color:#d2691e;">수입 금지·제한 품목</strong>이거나 신고가격이 실제와 크게 다르면 반송·보류될 수 있습니다.</p>
-<p style="line-height:1.85;">조회 상태별 의미가 헷갈리면 <a href="https://jaylog.co.kr/?p=398">유니패스 조회하는 법</a>도 함께 보시면 도움이 돼요.</p>
+<p style="line-height:1.85;">조회 상태별 의미가 헷갈리면 <a href="https://jaylog.co.kr/%ec%9c%a0%eb%8b%88%ed%8c%a8%ec%8a%a4%eb%a1%9c-%ec%a7%81%ea%b5%ac-%ed%86%b5%ea%b4%80-%ec%83%81%ed%83%9c-%ec%a7%81%ec%a0%91-%ec%a1%b0%ed%9a%8c%ed%95%98%eb%8a%94-%eb%b2%95-%ec%9a%b4%ec%86%a1/">유니패스 조회하는 법</a>도 함께 보시면 도움이 돼요.</p>
 
 <div style="background:#fbf6ea;border:1px solid #ecdcb5;border-radius:16px;padding:18px 20px;margin:1.7em 0;font-size:16.5px;line-height:1.8;">
 <strong>🔑 핵심만</strong> — 직구 통관검사는 개인 직구에서도 흔하고, X-ray면 하루이틀·개장검사면 며칠. <strong style="color:#d2691e;">검사 ≠ 세금</strong>이며, 유니패스 확인 + 요청 서류를 바로 내는 게 가장 빠른 길이에요.

@@ -1,8 +1,8 @@
 # [458] 의류 직구 관세 — 신발까지 13%, 미국산 FTA는 0원?
 
 - status: publish / date: 2026-08-30T13:44:11 / link: https://jaylog.co.kr/%ec%9d%98%eb%a5%98-%ec%a7%81%ea%b5%ac-%ea%b4%80%ec%84%b8-%ec%8b%a0%eb%b0%9c%ea%b9%8c%ec%a7%80-13-%eb%af%b8%ea%b5%ad%ec%82%b0-fta%eb%8a%94-0%ec%9b%90/
-- 글자수(공백제외): 2824 / h2: 5 / 표: 2 / 리스트: 1
-- 내부링크: 3 / 외부링크: 1 / 이미지: 4(alt 4)
+- 글자수(공백제외): 2847 / h2: 5 / 표: 2 / 리스트: 2
+- 내부링크: 8 / 외부링크: 1 / 이미지: 4(alt 4)
 - excerpt: 의류 직구 관세, 옷·신발은 관세율 13%로 높은 편입니다. 면세 150달러(미국 200달러) 기준, 미국산 FTA로 0원이 되는 조건과 흔한 오해까지 정리했습니다.
 
 ---
@@ -43,7 +43,7 @@
 </tbody>
 </table>
 </div>
-<p style="line-height:1.85;">즉 미국 브랜드라고 다 무관세가 아니라, <strong>실제 원산지</strong>가 관건이에요. 면세 기준과 계산법은 <a href="https://jaylog.co.kr/?p=19">면세 150달러·미국 200달러</a> 글에 정리해 뒀어요.</p>
+<p style="line-height:1.85;">즉 미국 브랜드라고 다 무관세가 아니라, <strong>실제 원산지</strong>가 관건이에요. 면세 기준과 계산법은 <a href="https://jaylog.co.kr/jikgu-customs-exemption-150-200/">면세 150달러·미국 200달러</a> 글에 정리해 뒀어요.</p>
 
 <div style="background:#fdf3ec;border:1px solid #f3d8c4;border-radius:16px;padding:18px 20px;margin:1.6em 0;font-size:16px;line-height:1.85;"><strong style="color:#c9713a;">⚠️ 주의</strong><br>인보이스에 'USA'라고 적혀 있어도 자동 무관세가 아니에요. 협정이 정한 원산지증명 요건을 갖춰야 하고, 개인 직구에선 이를 맞추기 어려운 경우가 많습니다.</div>
 
@@ -51,12 +51,12 @@
 
 <h2 id="sec-3" class="wp-block-heading" style="font-size:1.4em;font-weight:800;color:#33352f;margin:2.1em 0 .7em;line-height:1.5;"><span style="background:linear-gradient(transparent 60%,#ffe89e 60%);padding:0 3px;">사이즈 안 맞으면? 반품·환급</span></h2>
 <p style="line-height:1.85;">의류 직구의 최대 변수는 사이즈예요. 만약 세금을 내고 받았는데 사이즈가 안 맞아 <strong>반품(재수출)</strong>한다면, 낸 관세·부가세를 <strong style="color:#d2691e;">환급</strong>받을 수 있어요. 통관 후 정해진 기간 안에 반품하고, 반품 사실을 증빙할 자료(반품 라벨·영수증 등)를 남겨두는 게 핵심입니다.</p>
-<p style="line-height:1.85;">환급 절차가 궁금하면 <a href="https://jaylog.co.kr/?p=284">과오납 관세 환급 신청법</a>을 참고하세요. 그래서 옷은 처음부터 사이즈표를 꼼꼼히 보고, 애매하면 한 사이즈만 사보는 게 안전해요.</p>
+<p style="line-height:1.85;">환급 절차가 궁금하면 <a href="https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%ea%b4%80%ec%84%b8-%eb%8d%94-%eb%83%88%eb%8b%a4%eb%a9%b4-%eb%8f%8c%eb%a0%a4%eb%b0%9b%ec%9e%90-%ea%b3%bc%ec%98%a4%eb%82%a9-%ed%99%98%ea%b8%89%c2%b7%ea%b2%bd%ec%a0%95/">과오납 관세 환급 신청법</a>을 참고하세요. 그래서 옷은 처음부터 사이즈표를 꼼꼼히 보고, 애매하면 한 사이즈만 사보는 게 안전해요.</p>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/uiryu-jikgu-fta-body3.jpg" alt="의류 직구 관세를 계산하는 옷·신발과 계산기"/></figure>
 
 <h2 id="sec-4" class="wp-block-heading" style="font-size:1.4em;font-weight:800;color:#33352f;margin:2.1em 0 .7em;line-height:1.5;"><span style="background:linear-gradient(transparent 60%,#ffe89e 60%);padding:0 3px;">많이 묻는 것</span></h2>
-<p style="line-height:1.85;"><strong>여러 벌 나눠 사면 면세 되나요?</strong> — 같은 날 같은 판매자에게서 산 물건이 한 사람 앞으로 들어오면 <a href="https://jaylog.co.kr/?p=696">합산</a>돼 볼 수 있어요. 나눠 산다고 무조건 면세는 아니에요.</p>
+<p style="line-height:1.85;"><strong>여러 벌 나눠 사면 면세 되나요?</strong> — 같은 날 같은 판매자에게서 산 물건이 한 사람 앞으로 들어오면 <a href="https://jaylog.co.kr/%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%ed%95%a9%ec%82%b0%ea%b3%bc%ec%84%b8-%ec%97%ac%eb%9f%ac-%ea%b0%9c-%eb%82%98%eb%88%a0-%ec%82%ac%eb%a9%b4-%ea%b4%80%ec%84%b8-%ec%95%88-%eb%82%bc%ea%b9%8c/">합산</a>돼 볼 수 있어요. 나눠 산다고 무조건 면세는 아니에요.</p>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/uiryu-jikgu-fta-body4.jpg" alt="의류 직구 관세를 계산하는 옷·신발과 계산기"/></figure>
 <p style="line-height:1.85;"><strong>세금이 얼마 나올지 미리 알 수 있나요?</strong> — 금액과 품목(의류)을 넣어 계산기로 확인하면 대략 나와요. 아래 버튼으로 미리 계산해 보세요.</p>
@@ -69,6 +69,7 @@
 
 <p style="font-size:14px;color:#888;line-height:1.75;"><em>본 글은 2026년 8월 기준 일반 정보이며, 세율·FTA 요건은 품목·협정에 따라 다를 수 있습니다. 개별 사안은 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a>(국번없이 125) 또는 관세사 확인이 필요합니다.</em></p>
 </div>
+<div style="margin:24px 0;padding:15px 18px;border:1px solid #dce7e7;border-radius:10px;background:#f5f9f9;font-size:16px;line-height:1.7;"><strong style="color:#205551;">함께 보면 좋은 글</strong><ul style="margin:6px 0 0;padding-left:20px;"><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%ec%98%b7%c2%b7%ec%8b%a0%eb%b0%9c-%ec%82%ac%ec%9d%b4%ec%a6%88-%ec%8b%a4%ed%8c%a8-%ec%97%86%ec%9d%b4-%ec%82%ac%eb%8a%94-%eb%b2%95-%eb%af%b8%ea%b5%ad%c2%b7%ec%9c%a0%eb%9f%bd/">미국·유럽 신발 사이즈와 옷 치수 비교</a></li></ul></div>
 <h2 id="sec-5" class="wp-block-heading">자주 묻는 질문</h2>
 <p><strong>Q. 의류 직구 관세율은 얼마인가요?</strong><br>옷과 신발은 대체로 관세율 13%로 높은 편입니다. 여기에 부가세 10%가 더해집니다. 다만 물품가격이 면세 기준(미화 150달러, 미국발 200달러) 이하면 세금이 없습니다.</p>
 <p><strong>Q. 미국 사이트에서 사면 FTA로 관세가 0원인가요?</strong><br>자동으로 0원이 되는 건 아닙니다. 한·미 FTA 무관세는 '제품의 원산지가 미국'이어야 하고 원산지증명 요건도 갖춰야 합니다. 미국 사이트에서 팔아도 원산지가 베트남·중국 등이면 FTA 대상이 아닙니다.</p>

@@ -1,8 +1,8 @@
 # [56] 명품 가방 해외직구로 선물하기 — 관세 얼마나 나올까
 
 - status: publish / date: 2026-08-03T12:30:00 / link: https://jaylog.co.kr/%eb%aa%85%ed%92%88-%ea%b0%80%eb%b0%a9-%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac%eb%a1%9c-%ec%84%a0%eb%ac%bc%ed%95%98%ea%b8%b0-%ea%b4%80%ec%84%b8-%ec%96%bc%eb%a7%88%eb%82%98-%eb%82%98%ec%98%ac/
-- 글자수(공백제외): 3880 / h2: 7 / 표: 2 / 리스트: 2
-- 내부링크: 2 / 외부링크: 1 / 이미지: 1(alt 1)
+- 글자수(공백제외): 3914 / h2: 7 / 표: 2 / 리스트: 3
+- 내부링크: 11 / 외부링크: 1 / 이미지: 1(alt 1)
 - excerpt: 명품 가방을 배우자·부모님 선물로 해외직구할 때 관세는 얼마나 나올까요? 가죽가방 관세율, 200만원 초과 개별소비세, 1,000/2,000달러 실제 계산까지 50대 눈높이로 정리했습니다.
 
 ---
@@ -13,7 +13,7 @@
 
 <h2 id="sec-1" class="wp-block-heading">명품 가방은 왜 거의 다 세금이 붙나</h2>
 <p>해외직구에는 '150달러(미국은 200달러)까지 세금 면제'라는 기준이 있습니다. 문제는 명품 가방의 가격대가 이 선을 한참 웃돈다는 데 있습니다. 수십만 원짜리 엔트리 라인부터 수백만 원짜리 대표 모델까지, 면세 한도 150달러(약 20만 원) 안쪽에 들어오는 명품 가방은 현실적으로 찾기 어렵습니다.</p>
-<p>게다가 <strong>면세 한도를 넘으면 초과분이 아니라 물건값 전체가 과세 대상이 됩니다</strong>(155달러 가방이면 5달러가 아니라 155달러 전액). 면세 기준은 '넘느냐 안 넘느냐'의 문턱일 뿐이라고 기억해 두시면 되고, 이 원리는 <a href="https://jaylog.co.kr/?p=19">해외직구 관세 면제 기준 150달러 글</a>에서 더 자세히 다뤘습니다.</p>
+<p>게다가 <strong>면세 한도를 넘으면 초과분이 아니라 물건값 전체가 과세 대상이 됩니다</strong>(155달러 가방이면 5달러가 아니라 155달러 전액). 면세 기준은 '넘느냐 안 넘느냐'의 문턱일 뿐이라고 기억해 두시면 되고, 이 원리는 <a href="https://jaylog.co.kr/jikgu-customs-exemption-150-200/">해외직구 관세 면제 기준 150달러 글</a>에서 더 자세히 다뤘습니다.</p>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/08/post56-body.jpg" alt="명품 가방 직구 선물과 관세"/></figure>
 
@@ -29,7 +29,7 @@
 <h2 id="sec-4" class="wp-block-heading">1,000달러 가방과 2,000달러 가방, 숫자로 비교</h2>
 <p>세율만 나열하면 실감이 안 나니 실제 금액으로 옮겨 보겠습니다. 환율 1달러=1,350원(예시), 가죽 가방 관세율 8%를 적용했고, 배송비까지 포함한 과세가격 기준입니다.</p>
 <figure class="wp-block-table"><table><thead><tr><th>구분</th><th>1,000달러 가방(+배송30$)</th><th>2,000달러 가방(+배송40$)</th></tr></thead><tbody><tr><td>과세가격(원)</td><td>1,390,500</td><td>2,754,000</td></tr><tr><td>관세(8%)</td><td>111,240</td><td>220,320</td></tr><tr><td>개별소비세</td><td>없음(200만원 이하)</td><td>194,864</td></tr><tr><td>교육세</td><td>없음</td><td>58,459</td></tr><tr><td>부가세(10%)</td><td>150,174</td><td>322,764</td></tr><tr><td><strong>세금 합계</strong></td><td><strong>약 261,000원</strong></td><td><strong>약 796,000원</strong></td></tr></tbody></table></figure>
-<p>표에서 보시듯 1,000달러 가방은 세금이 약 26만 원 선이지만, 2,000달러 가방은 개별소비세와 교육세가 얹히면서 세금만 약 80만 원으로 뜁니다. 가방값은 두 배인데 세금은 세 배 넘게 벌어지는 셈이죠. <strong>200만 원 선을 넘는 순간 부담이 계단식으로 올라간다</strong>는 것이 이 표의 핵심입니다. 관세와 부가세를 합산하는 기본 원리가 궁금하시면 <a href="https://jaylog.co.kr/?p=27">관부가세 계산법 정리 글</a>을 함께 보시길 권합니다.</p>
+<p>표에서 보시듯 1,000달러 가방은 세금이 약 26만 원 선이지만, 2,000달러 가방은 개별소비세와 교육세가 얹히면서 세금만 약 80만 원으로 뜁니다. 가방값은 두 배인데 세금은 세 배 넘게 벌어지는 셈이죠. <strong>200만 원 선을 넘는 순간 부담이 계단식으로 올라간다</strong>는 것이 이 표의 핵심입니다. 관세와 부가세를 합산하는 기본 원리가 궁금하시면 <a href="https://jaylog.co.kr/%ea%b4%80%eb%b6%80%ea%b0%80%ec%84%b8-%ea%b3%84%ec%82%b0%eb%b2%95-%ec%99%84%eb%b2%bd-%ec%a0%95%eb%a6%ac-%ec%8b%a4%ec%a0%9c-%ec%98%88%ec%8b%9c-3%ea%b0%80%ec%a7%80/">관부가세 계산법 정리 글</a>을 함께 보시길 권합니다.</p>
 
 <p style="text-align:center;margin:1.6em 0;"><a href="https://jaylog.co.kr/gwanbuga-calculator/" style="display:inline-block;padding:12px 26px;background:#16233f;color:#e8c56f;border:1px solid #c9a44a;border-radius:8px;font-weight:700;text-decoration:none;">💰 선물할 가방, 예상 세금 먼저 계산해 보기 →</a></p>
 
@@ -45,6 +45,7 @@
 <!--jaylog-tools-->
 <div style="margin:2.2em 0;padding:18px 20px;border:1px solid #e6ddc7;border-left:4px solid #c9a44a;border-radius:12px;background:#fbf8f1;"><div style="font-weight:800;color:#16233f;font-size:16px;margin-bottom:7px;">💰 내 물건 세금, 바로 계산해 보세요</div><p style="margin:0 0 13px;font-size:14.5px;color:#4a4a4a;line-height:1.7;">이 글에서 다룬 세금, 내 물건 기준으로 직접 계산할 수 있어요. 면세인지 과세인지, 고가품이면 개별소비세까지 확인하세요.</p><div style="display:flex;flex-wrap:wrap;gap:10px;"><a href="https://jaylog.co.kr/gwanbuga-calculator/" style="display:inline-block;padding:11px 20px;border-radius:10px;background:#fff;border:1px solid #c9a44a;color:#16233f;font-weight:700;font-size:14.5px;text-decoration:none;">💰 관부가세 계산기</a><a href="https://jaylog.co.kr/customs-wizard/" style="display:inline-block;padding:11px 20px;border-radius:10px;background:linear-gradient(135deg,#c9a44a,#e8c56f);color:#16233f;font-weight:700;font-size:14.5px;text-decoration:none;">🧭 통관 진단</a></div></div>
 <p><em>2026년 기준 일반 정보로 실제 세액은 통관 시점 환율과 품목 분류에 따라 달라질 수 있으니, 구체적인 사안은 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a> 예상세액 조회나 국번 없이 125로 확인하세요.</em></p>
+<div style="margin:24px 0;padding:15px 18px;border:1px solid #dce7e7;border-radius:10px;background:#f5f9f9;font-size:16px;line-height:1.7;"><strong style="color:#205551;">함께 보면 좋은 글</strong><ul style="margin:6px 0 0;padding-left:20px;"><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%eb%aa%85%ed%92%88-%ec%8b%9c%ea%b3%84-%ec%a7%81%ea%b5%ac-200%eb%a7%8c%ec%9b%90-%eb%84%98%ec%9c%bc%eb%a9%b4-%ea%b0%9c%eb%b3%84%ec%86%8c%eb%b9%84%ec%84%b8-20-%ec%a3%bc%ec%96%bc%eb%a6%ac/">명품 시계와 주얼리의 개별소비세 계산</a></li><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ea%b0%80%eb%b0%a9-%ec%a7%81%ea%b5%ac-%ea%b4%80%ec%84%b8-%ec%99%84%ec%a0%84%ec%a0%95%eb%a6%ac-%eb%b0%b1%ed%8c%a9%c2%b7%ed%95%b8%eb%93%9c%eb%b0%b1-8-%ec%84%b8%ea%b8%88%ea%b3%bc-%ed%86%b5/">백팩과 핸드백의 세금 비교</a></li></ul></div>
 <h2 id="sec-7" class="wp-block-heading">자주 묻는 질문</h2>
 <p><strong>Q. 명품 가방 직구 관세율은 얼마인가요?</strong><br>가방은 소재에 따라 갈리는데 가죽 가방은 기본 관세율 약 8%, 나일론·직물 소재는 약 13%가 적용됩니다. 부가가치세 10%는 소재와 무관하게 모든 가방에 공통으로 붙으며, 과세 기준 금액(과세가격)은 물건값에 국제 배송비와 보험료를 더한 값입니다.</p>
 <p><strong>Q. 가방값이 200만원을 넘으면 세금이 어떻게 달라지나요?</strong><br>개당 200만원을 넘는 가방은 고급 가방으로 분류되어 개별소비세가 추가됩니다. 다만 전체 금액이 아니라 200만원을 초과하는 금액에 대해서만 20%가 부과되고, 그 개별소비세의 30%가 교육세로 다시 따라붙습니다. 예를 들어 과세가격과 관세 합이 300만원이면 초과분 100만원에 대해서만 개별소비세 20%(20만원)가 나옵니다.</p>

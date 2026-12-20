@@ -2,7 +2,7 @@
 
 - status: publish / date: 2026-08-25T12:32:15 / link: https://jaylog.co.kr/%ed%95%b4%ec%99%b8%ec%9b%90%ed%99%94%ea%b2%b0%ec%a0%9cdcc-%ed%95%a8%ec%a0%95-%ec%a7%81%ea%b5%ac-%ea%b2%b0%ec%a0%9c-%ec%8b%a4%ec%88%98%eb%a1%9c-5-%eb%8d%94-%eb%82%b4%eb%8a%94-%ec%9d%b4/
 - 글자수(공백제외): 2782 / h2: 6 / 표: 2 / 리스트: 1
-- 내부링크: 1 / 외부링크: 0 / 이미지: 4(alt 4)
+- 내부링크: 5 / 외부링크: 0 / 이미지: 4(alt 4)
 - excerpt: 해외원화결제(DCC)는 직구할 때 카드값을 3~8% 더 물게 만드는 함정입니다. 왜 손해인지, 무조건 현지통화로 결제하는 법과 카드사에서 해외원화결제를 아예 차단하는 방법까지 정리했습니다.
 
 ---
@@ -60,7 +60,7 @@
 <p style="line-height:1.85;">특히 흔한 곳은 이렇습니다. <strong>해외 항공권·호텔 예약 사이트</strong>는 결제 마지막 단계에서 원화 결제가 기본으로 잡혀 있는 경우가 잦고, <strong>해외 호텔 현장 카드 결제</strong>나 <strong>해외 ATM 인출</strong>에서도 "원화로 청구(with KRW)"를 먼저 권합니다. 금액이 큰 항공권·호텔일수록 DCC 손해도 커지니, 이런 곳에서 특히 통화를 한 번 더 확인하세요. 직구 쇼핑몰 중에서도 일부는 한국 IP로 접속하면 자동으로 원화 표기가 뜨는데, 결제 직전 통화 선택에서 현지통화로 바꿀 수 있습니다.</p>
 
 <h2 id="sec-5" class="wp-block-heading" style="font-size:1.4em;font-weight:800;color:#33352f;margin:2.1em 0 .7em;line-height:1.5;"><span style="background:linear-gradient(transparent 60%,#ffe89e 60%);padding:0 3px;">관세랑은 별개 — 헷갈리지 마세요</span></h2>
-<p style="line-height:1.85;">가끔 "원화로 결제하면 관세가 더 나오나요?" 묻는데, 관세는 결제 방식이 아니라 <strong>실제 물품가격(외화)</strong>에 관세청 고시 환율을 적용해 매깁니다. 즉 해외원화결제로 카드값을 더 냈다고 관세가 늘진 않아요. 손해는 어디까지나 <strong>내 카드 결제금액</strong>에서 생기는 겁니다. 관세·부가세 계산 기준이 궁금하면 <a href="https://jaylog.co.kr/?p=27">관부가세 계산법</a>을 참고하세요.</p>
+<p style="line-height:1.85;">가끔 "원화로 결제하면 관세가 더 나오나요?" 묻는데, 관세는 결제 방식이 아니라 <strong>실제 물품가격(외화)</strong>에 관세청 고시 환율을 적용해 매깁니다. 즉 해외원화결제로 카드값을 더 냈다고 관세가 늘진 않아요. 손해는 어디까지나 <strong>내 카드 결제금액</strong>에서 생기는 겁니다. 관세·부가세 계산 기준이 궁금하면 <a href="https://jaylog.co.kr/%ea%b4%80%eb%b6%80%ea%b0%80%ec%84%b8-%ea%b3%84%ec%82%b0%eb%b2%95-%ec%99%84%eb%b2%bd-%ec%a0%95%eb%a6%ac-%ec%8b%a4%ec%a0%9c-%ec%98%88%ec%8b%9c-3%ea%b0%80%ec%a7%80/">관부가세 계산법</a>을 참고하세요.</p>
 
 <div style="background:#fbf6ea;border:1px solid #ecdcb5;border-radius:16px;padding:18px 20px;margin:1.7em 0;font-size:16.5px;line-height:1.8;">
 <strong>🔑 핵심만</strong> — 직구 결제는 <strong style="color:#d2691e;">항상 현지통화</strong>. 원화결제(DCC)는 3~8% 손해. 카드사에 <strong>해외원화결제 차단</strong>을 걸어두면 실수해도 자동으로 막혀요.

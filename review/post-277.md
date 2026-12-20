@@ -1,8 +1,8 @@
 # [277] 배송대행지(배대지) 처음 쓰는 법 — 초보가 꼭 막히는 5가지
 
 - status: publish / date: 2026-08-09T23:52:07 / link: https://jaylog.co.kr/%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%eb%b0%b0%ec%86%a1%eb%8c%80%ed%96%89%ec%a7%80%eb%b0%b0%eb%8c%80%ec%a7%80-%ec%b2%98%ec%9d%8c-%ec%93%b0%eb%8a%94-%eb%b2%95-%ec%b4%88%eb%b3%b4%ea%b0%80/
-- 글자수(공백제외): 3758 / h2: 7 / 표: 3 / 리스트: 4
-- 내부링크: 3 / 외부링크: 1 / 이미지: 4(alt 4)
+- 글자수(공백제외): 3797 / h2: 7 / 표: 3 / 리스트: 5
+- 내부링크: 10 / 외부링크: 1 / 이미지: 4(alt 4)
 - excerpt: 해외 쇼핑몰이 한국 배송을 안 할 때 쓰는 배송대행지(배대지). 가입부터 부피무게·합배송·통관까지, 초보가 꼭 막히는 5가지 지점을 계산 예시와 함께 순서대로 정리했습니다.
 
 ---
@@ -20,7 +20,7 @@
 <li>내가 '한국으로 보내기'를 신청하면서 <strong>개인통관고유부호</strong>를 입력하고 국제배송비를 결제합니다.</li>
 <li>국제 운송 → 국내 통관 → 국내 택배로 집까지 옵니다.</li>
 </ol>
-<p>여기서 4번의 개인통관고유부호가 빠지거나 명의가 어긋나면 통관 자체가 멈춥니다. 부호가 없다면 <a href="https://jaylog.co.kr/?p=710">개인통관고유부호 발급과 도용 확인법</a>을 먼저 준비해 두세요.</p>
+<p>여기서 4번의 개인통관고유부호가 빠지거나 명의가 어긋나면 통관 자체가 멈춥니다. 부호가 없다면 <a href="https://jaylog.co.kr/%ea%b0%9c%ec%9d%b8%ed%86%b5%ea%b4%80%ea%b3%a0%ec%9c%a0%eb%b6%80%ed%98%b8-%ec%99%84%ec%a0%84%ec%a0%95%eb%b3%b5-%eb%b0%9c%ea%b8%89%eb%b6%80%ed%84%b0-2026%eb%85%84-%eb%a7%a4%eb%85%84-%ea%b0%b1/">개인통관고유부호 발급과 도용 확인법</a>을 먼저 준비해 두세요.</p>
 
 <h2 id="sec-2" class="wp-block-heading">어느 나라 배대지가 많이 쓰일까 — 직구 국가 분포</h2>
 <p>배대지를 고를 때 '취급 국가'가 중요한데, 실제 직구가 어느 나라에 몰리는지 보면 감이 잡힙니다.</p>
@@ -69,7 +69,7 @@
 <tr><td>고가 1건</td><td>보통</td><td>어차피 과세</td><td>부피무게만 신경</td></tr>
 </tbody>
 </table></figure>
-<p>합산과세가 정확히 어떻게 적용되는지는 <a href="https://jaylog.co.kr/?p=696">해외직구 합산과세</a>에서, 면세 기준의 세부 조건은 <a href="https://jaylog.co.kr/?p=19">관세 면제 기준 150달러</a>에서 다뤘습니다. 묶을지 나눌지 고민된다면, 예상 세금을 먼저 넣어 보고 결정하는 편이 빠릅니다.</p>
+<p>합산과세가 정확히 어떻게 적용되는지는 <a href="https://jaylog.co.kr/%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%ed%95%a9%ec%82%b0%ea%b3%bc%ec%84%b8-%ec%97%ac%eb%9f%ac-%ea%b0%9c-%eb%82%98%eb%88%a0-%ec%82%ac%eb%a9%b4-%ea%b4%80%ec%84%b8-%ec%95%88-%eb%82%bc%ea%b9%8c/">해외직구 합산과세</a>에서, 면세 기준의 세부 조건은 <a href="https://jaylog.co.kr/jikgu-customs-exemption-150-200/">관세 면제 기준 150달러</a>에서 다뤘습니다. 묶을지 나눌지 고민된다면, 예상 세금을 먼저 넣어 보고 결정하는 편이 빠릅니다.</p>
 <p style="text-align:center;margin:1.6em 0;"><a href="https://jaylog.co.kr/gwanbuga-calculator/" style="display:inline-block;padding:12px 26px;background:#16233f;color:#e8c56f;border:1px solid #c9a44a;border-radius:8px;font-weight:700;text-decoration:none;">💰 합배송 전, 예상 관부가세 먼저 계산해보기 →</a></p>
 
 <h2 id="sec-6" class="wp-block-heading">배대지 고르기 전, 이 다섯 가지만 비교하세요</h2>
@@ -83,6 +83,7 @@
 <li><strong>취급 국가</strong> — 사려는 쇼핑몰이 있는 나라(미국·독일·일본·중국)를 지원하는지.</li>
 </ul>
 <p>처음이라면 무리하게 여러 개를 묶기보다, 저렴한 물건 하나로 <strong>가입 → 주소 입력 → 검수 → 한국 배송</strong>까지 전 과정을 한 번 겪어 보시길 권합니다. 흐름을 한 번 익히면 그다음부터 부피무게와 합배송 계산이 눈에 들어옵니다. 통관 단계에서 막히거나 세액이 이상하다 싶을 때는 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a> 고객센터(국번없이 125)에 물어보면 생각보다 빠르게 풀립니다.</p>
+<div style="margin:24px 0;padding:15px 18px;border:1px solid #dce7e7;border-radius:10px;background:#f5f9f9;font-size:16px;line-height:1.7;"><strong style="color:#205551;">함께 보면 좋은 글</strong><ul style="margin:6px 0 0;padding-left:20px;"><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ec%9d%bc%eb%b3%b8-%ec%a7%81%ea%b5%ac-%ec%b2%98%ec%9d%8c%ec%9d%b4%eb%9d%bc%eb%a9%b4-%ec%84%b8%ea%b8%88%c2%b7%eb%b0%b0%ec%86%a1%c2%b7%ec%a3%bc%ec%9d%98%ec%a0%90-%ed%95%9c%eb%88%88%ec%97%90/">일본 직구에서 배송과 세금 확인하기</a></li><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ec%95%84%eb%a7%88%ec%a1%b4-%ec%a7%81%ea%b5%ac-%ec%b2%98%ec%9d%8c-%ea%b0%80%ec%9d%b4%eb%93%9c-%eb%b0%b0%ec%86%a1%c2%b7%ea%b4%80%ec%84%b8%c2%b7200%eb%8b%ac%eb%9f%ac-%eb%a9%b4%ec%84%b8/">아마존에서 직배송과 배송대행 고르는 법</a></li></ul></div>
 <h2 id="sec-7" class="wp-block-heading">자주 묻는 질문</h2>
 <p><strong>Q. 배송대행지(배대지)가 정확히 뭔가요?</strong><br>미국·독일·일본 등 현지에 있는 물류창고 주소를 나에게 하나 빌려주는 서비스입니다. 한국 배송을 지원하지 않는 해외 쇼핑몰에서 그 현지 주소로 물건을 받은 뒤, 배대지가 검수·무게 측정을 거쳐 한국까지 국제배송해 줍니다.</p>
 <p><strong>Q. 부피무게가 뭔가요? 왜 배송비가 예상보다 많이 나오나요?</strong><br>국제배송비는 실제 무게와 '부피무게' 중 큰 값으로 매깁니다. 부피무게는 보통 가로×세로×높이(cm)를 6000으로 나눈 값입니다. 그래서 패딩·운동화처럼 가볍지만 부피가 큰 물건은 실무게가 1kg이어도 부피무게로 5~6kg이 잡혀 배송비가 커집니다.</p>

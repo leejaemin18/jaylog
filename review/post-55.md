@@ -2,7 +2,7 @@
 
 - status: publish / date: 2026-08-01T08:40:00 / link: https://jaylog.co.kr/%ea%b3%a8%ed%94%84%ec%b1%84-%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%ea%b4%80%ec%84%b8-%eb%93%9c%eb%9d%bc%ec%9d%b4%eb%b2%84%c2%b7%ed%92%80%ec%84%b8%ed%8a%b8-%ec%8b%a4%ec%a0%9c%eb%a1%9c/
 - 글자수(공백제외): 3930 / h2: 8 / 표: 1 / 리스트: 4
-- 내부링크: 2 / 외부링크: 1 / 이미지: 1(alt 1)
+- 내부링크: 11 / 외부링크: 1 / 이미지: 1(alt 1)
 - excerpt: 골프채 직구는 거의 다 면세 기준을 넘어 세금이 붙습니다. 관세 8%+부가세 10%, 드라이버·아이언·풀세트별 실제 원화 세금과 개별소비세 오해까지 정리했습니다.
 
 ---
@@ -62,7 +62,7 @@
 <!--jaylog-tools-->
 <div style="margin:2.2em 0;padding:18px 20px;border:1px solid #e6ddc7;border-left:4px solid #c9a44a;border-radius:12px;background:#fbf8f1;"><div style="font-weight:800;color:#16233f;font-size:16px;margin-bottom:7px;">💰 내 물건 세금, 바로 계산해 보세요</div><p style="margin:0 0 13px;font-size:14.5px;color:#4a4a4a;line-height:1.7;">이 글에서 다룬 세금, 내 물건 기준으로 직접 계산할 수 있어요. 면세인지 과세인지, 고가품이면 개별소비세까지 확인하세요.</p><div style="display:flex;flex-wrap:wrap;gap:10px;"><a href="https://jaylog.co.kr/gwanbuga-calculator/" style="display:inline-block;padding:11px 20px;border-radius:10px;background:#fff;border:1px solid #c9a44a;color:#16233f;font-weight:700;font-size:14.5px;text-decoration:none;">💰 관부가세 계산기</a><a href="https://jaylog.co.kr/customs-wizard/" style="display:inline-block;padding:11px 20px;border-radius:10px;background:linear-gradient(135deg,#c9a44a,#e8c56f);color:#16233f;font-weight:700;font-size:14.5px;text-decoration:none;">🧭 통관 진단</a></div></div>
 <h2 id="sec-7" class="wp-block-heading">함께 읽으면 좋은 글</h2>
-<ul><li><a href="https://jaylog.co.kr/?p=80">골프 거리측정기 직구와 전파인증</a></li><li><a href="https://jaylog.co.kr/?p=27">관부가세 계산법 완벽 정리</a></li></ul>
+<ul><li><a href="https://jaylog.co.kr/%ea%b3%a8%ed%94%84-%ea%b1%b0%eb%a6%ac%ec%b8%a1%ec%a0%95%ea%b8%b0-%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%ec%a0%84%ed%8c%8c%ec%9d%b8%ec%a6%9d%ec%97%90-%ea%b1%b8%eb%a6%ac%eb%8a%94-%ec%9d%b4%ec%9c%a0/">골프 거리측정기 직구와 전파인증</a></li><li><a href="https://jaylog.co.kr/%ea%b4%80%eb%b6%80%ea%b0%80%ec%84%b8-%ea%b3%84%ec%82%b0%eb%b2%95-%ec%99%84%eb%b2%bd-%ec%a0%95%eb%a6%ac-%ec%8b%a4%ec%a0%9c-%ec%98%88%ec%8b%9c-3%ea%b0%80%ec%a7%80/">관부가세 계산법 완벽 정리</a></li></ul>
 <p><em>세율·기준은 2026년 기준 일반 정보이니, 품목 분류나 세액이 애매할 때는 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a> 예상세액 조회나 국번없이 125 상담으로 확인하시길 권합니다.</em></p>
 <h2 id="sec-8" class="wp-block-heading">자주 묻는 질문</h2>
 <p><strong>Q. 골프채 해외직구 관세율은 몇 퍼센트인가요?</strong><br>골프채는 HS코드 9506.31에 해당하며 2026년 기준 기본 관세율은 8%입니다. 여기에 수입물품 부가가치세 10%가 항상 더해져, 관세와 부가세를 합치면 물건값의 대략 18~19% 정도가 세금으로 나옵니다.</p>

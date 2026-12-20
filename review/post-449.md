@@ -1,8 +1,8 @@
 # [449] 유럽 직구 처음 가이드 — 독일·영국 VAT 환급과 150달러 면세
 
 - status: publish / date: 2026-08-29T18:14:01 / link: https://jaylog.co.kr/%ec%9c%a0%eb%9f%bd-%ec%a7%81%ea%b5%ac-%ec%b2%98%ec%9d%8c-%ea%b0%80%ec%9d%b4%eb%93%9c-%eb%8f%85%ec%9d%bc%c2%b7%ec%98%81%ea%b5%ad-vat-%ed%99%98%ea%b8%89%ea%b3%bc-150%eb%8b%ac%eb%9f%ac/
-- 글자수(공백제외): 3123 / h2: 7 / 표: 3 / 리스트: 1
-- 내부링크: 1 / 외부링크: 1 / 이미지: 4(alt 4)
+- 글자수(공백제외): 3165 / h2: 7 / 표: 3 / 리스트: 2
+- 내부링크: 7 / 외부링크: 1 / 이미지: 4(alt 4)
 - excerpt: 유럽 직구가 처음이라면 꼭 알아야 할 독일·영국 VAT(부가세) 환급, 한국 면세 150달러 기준, 배송 방법까지 정리했습니다. 현지 부가세를 빼고 사는 게 유럽 직구의 핵심입니다.
 
 ---
@@ -67,7 +67,7 @@
 
 <h2 id="sec-5" class="wp-block-heading" style="font-size:1.4em;font-weight:800;color:#33352f;margin:2.1em 0 .7em;line-height:1.5;"><span style="background:linear-gradient(transparent 60%,#ffe89e 60%);padding:0 3px;">배송 방법 — 직배송 vs 유럽 배대지</span></h2>
 <p style="line-height:1.85;">유럽 직구도 배송은 두 가지예요. 한국까지 <strong>직배송</strong>되는 사이트면 가장 편하고, 직배송이 안 되면 <strong>독일·영국 배송대행지</strong>를 거칩니다. 여러 사이트 물건을 묶어 받고 싶을 때도 배대지가 유리해요.</p>
-<p style="line-height:1.85;">배대지를 처음 쓴다면 <a href="https://jaylog.co.kr/?p=277">배송대행지 처음 쓰는 법</a>을 참고하세요. 참고로 배대지를 거치면 현지 배송비가 더해져 과세가격이 올라갈 수 있으니, 150달러 기준을 계산할 때 함께 보셔야 해요.</p>
+<p style="line-height:1.85;">배대지를 처음 쓴다면 <a href="https://jaylog.co.kr/%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%eb%b0%b0%ec%86%a1%eb%8c%80%ed%96%89%ec%a7%80%eb%b0%b0%eb%8c%80%ec%a7%80-%ec%b2%98%ec%9d%8c-%ec%93%b0%eb%8a%94-%eb%b2%95-%ec%b4%88%eb%b3%b4%ea%b0%80/">배송대행지 처음 쓰는 법</a>을 참고하세요. 참고로 배대지를 거치면 현지 배송비가 더해져 과세가격이 올라갈 수 있으니, 150달러 기준을 계산할 때 함께 보셔야 해요.</p>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/europe-jikgu-guide-body3.jpg" alt="유럽 직구에서 VAT를 빼고 결제하는 모습"/></figure>
 
@@ -85,6 +85,7 @@
 
 <p style="font-size:14px;color:#888;line-height:1.75;"><em>본 글은 2026년 8월 기준 일반 정보이며, 세율·환급 방식은 나라·사이트마다 다를 수 있습니다. 개별 사안은 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a>(국번없이 125) 또는 관세사 확인이 필요합니다.</em></p>
 </div>
+<div style="margin:24px 0;padding:15px 18px;border:1px solid #dce7e7;border-radius:10px;background:#f5f9f9;font-size:16px;line-height:1.7;"><strong style="color:#205551;">함께 보면 좋은 글</strong><ul style="margin:6px 0 0;padding-left:20px;"><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ed%95%b4%ec%99%b8%ec%9b%90%ed%99%94%ea%b2%b0%ec%a0%9cdcc-%ed%95%a8%ec%a0%95-%ec%a7%81%ea%b5%ac-%ea%b2%b0%ec%a0%9c-%ec%8b%a4%ec%88%98%eb%a1%9c-5-%eb%8d%94-%eb%82%b4%eb%8a%94-%ec%9d%b4/">해외 결제 화면에 원화가 뜰 때 환전 수수료 줄이기</a></li><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ec%9c%84%ec%8a%a4%ed%82%a4-%ec%a7%81%ea%b5%ac-%ec%84%b8%ea%b8%88-%ea%b4%80%ec%84%b8%eb%a7%8c-%ec%9e%88%eb%8a%94-%ea%b2%8c-%ec%95%84%eb%8b%88%eb%8b%a4-%ec%a3%bc%ec%84%b8%c2%b7%ea%b5%90/">유럽 와인 직구 시 원산지와 세금 계산</a></li></ul></div>
 <h2 id="sec-7" class="wp-block-heading">자주 묻는 질문</h2>
 <p><strong>Q. 유럽 직구는 얼마까지 면세인가요?</strong><br>유럽(독일·영국 등)은 물품가격 미화 150달러까지 면세입니다. 200달러 한도는 미국발 특송에만 적용됩니다. 150달러를 넘으면 초과분이 아니라 전체 금액에 관세와 부가세가 붙습니다.</p>
 <p><strong>Q. 유럽 VAT 환급은 어떻게 받나요?</strong><br>유럽 판매가에는 현지 부가세(독일 19%, 영국 20%)가 포함돼 있습니다. 한국 등 EU 밖으로 배송하면 이 부가세를 뺄 수 있는데, 결제 단계에서 자동으로 차감해 주는 사이트도 있고 별도 환급을 신청해야 하는 곳도 있습니다.</p>

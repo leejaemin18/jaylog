@@ -1,8 +1,8 @@
 # [443] 영양제 직구 체크리스트 — 6병 한도와 통관 주의점 3가지
 
 - status: publish / date: 2026-08-28T15:05:34 / link: https://jaylog.co.kr/%ec%98%81%ec%96%91%ec%a0%9c-%ec%a7%81%ea%b5%ac-%ec%b2%b4%ed%81%ac%eb%a6%ac%ec%8a%a4%ed%8a%b8-6%eb%b3%91-%ed%95%9c%eb%8f%84%ec%99%80-%ed%86%b5%ea%b4%80-%ec%a3%bc%ec%9d%98%ec%a0%90-3%ea%b0%80/
-- 글자수(공백제외): 2989 / h2: 6 / 표: 3 / 리스트: 1
-- 내부링크: 2 / 외부링크: 2 / 이미지: 4(alt 4)
+- 글자수(공백제외): 3012 / h2: 6 / 표: 3 / 리스트: 2
+- 내부링크: 7 / 외부링크: 2 / 이미지: 4(alt 4)
 - excerpt: 영양제 직구, 대부분 문제없지만 수량과 성분에서 걸립니다. 아이허브 6병 한도, 면세 150달러 기준, 주문 전 라벨 확인법까지 안전하게 사는 체크리스트로 정리했습니다.
 
 ---
@@ -40,7 +40,7 @@
 </table>
 </div>
 <p style="line-height:1.6;font-size:13.5px;color:#8a7a55;margin:-.4em 0 0;">관세 8%+부가세 10% 가정. 실제 세율은 품목분류에 따라 다릅니다.</p>
-<p style="line-height:1.85;">한 가지 더, 같은 날 같은 판매자에게서 산 물건이 한 사람 앞으로 들어오면 <a href="https://jaylog.co.kr/?p=696">합산</a>돼 볼 수 있어요. 6병을 피하려고 짧은 간격으로 나눠 사는 건 오히려 자가사용으로 안 볼 수 있으니 주의하세요.</p>
+<p style="line-height:1.85;">한 가지 더, 같은 날 같은 판매자에게서 산 물건이 한 사람 앞으로 들어오면 <a href="https://jaylog.co.kr/%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%ed%95%a9%ec%82%b0%ea%b3%bc%ec%84%b8-%ec%97%ac%eb%9f%ac-%ea%b0%9c-%eb%82%98%eb%88%a0-%ec%82%ac%eb%a9%b4-%ea%b4%80%ec%84%b8-%ec%95%88-%eb%82%bc%ea%b9%8c/">합산</a>돼 볼 수 있어요. 6병을 피하려고 짧은 간격으로 나눠 사는 건 오히려 자가사용으로 안 볼 수 있으니 주의하세요.</p>
 
 <div style="background:#eef7f0;border:1px solid #d3e9d9;border-radius:16px;padding:18px 20px;margin:1.6em 0;font-size:16px;line-height:1.85;"><strong style="color:#3f9268;">💡 팁</strong><br>정확한 세금이 궁금하면 금액을 넣어 미리 계산해 보세요. 건강기능식품은 관세율이 일반 공산품과 달라서, 계산기로 확인하면 편해요.</div>
 
@@ -67,7 +67,7 @@
 <p style="line-height:1.9;margin:.5em 0;"><span style="display:inline-block;min-width:24px;height:24px;line-height:24px;text-align:center;background:#ffe6a8;color:#8a6a1e;border-radius:50%;font-weight:800;font-size:13px;margin-right:9px;">1</span><strong>성분표 확인</strong> — 국내에서 의약품으로 분류되는 성분이 없는지 봅니다.</p>
 <p style="line-height:1.9;margin:.5em 0;"><span style="display:inline-block;min-width:24px;height:24px;line-height:24px;text-align:center;background:#ffe6a8;color:#8a6a1e;border-radius:50%;font-weight:800;font-size:13px;margin-right:9px;">2</span><strong>총 6병 이내</strong> — 여러 종류를 사도 합쳐서 6병을 넘기지 않습니다.</p>
 <p style="line-height:1.9;margin:.5em 0;"><span style="display:inline-block;min-width:24px;height:24px;line-height:24px;text-align:center;background:#ffe6a8;color:#8a6a1e;border-radius:50%;font-weight:800;font-size:13px;margin-right:9px;">3</span><strong>개인통관고유부호</strong> — 본인 명의로 정확히 입력합니다.</p>
-<p style="line-height:1.85;">건강기능식품 수량·과세 기준이 더 궁금하면 <a href="https://jaylog.co.kr/?p=43">건강기능식품 6병 규정</a>에 자세히 정리해 뒀어요.</p>
+<p style="line-height:1.85;">건강기능식품 수량·과세 기준이 더 궁금하면 <a href="https://jaylog.co.kr/%ea%b1%b4%ea%b0%95%ea%b8%b0%eb%8a%a5%ec%8b%9d%ed%92%88-%ec%a7%81%ea%b5%ac-6%eb%b3%91-%ea%b7%9c%ec%a0%95-%ec%b4%88%ea%b3%bc%ed%95%98%eb%a9%b4-%ec%96%b4%eb%96%bb%ea%b2%8c-%eb%90%a0%ea%b9%8c/">건강기능식품 6병 규정</a>에 자세히 정리해 뒀어요.</p>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/yeongyangje-jikgu-ingredients-body4.jpg" alt="영양제 직구 전 성분표를 돋보기로 확인하는 모습"/></figure>
 
@@ -83,6 +83,7 @@
 
 <p style="font-size:14px;color:#888;line-height:1.75;"><em>본 글은 2026년 8월 기준 일반 정보이며, 성분·수량 규정은 바뀔 수 있습니다. 개별 사안은 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a>(국번없이 125) 또는 식약처 확인이 필요합니다.</em></p>
 </div>
+<div style="margin:24px 0;padding:15px 18px;border:1px solid #dce7e7;border-radius:10px;background:#f5f9f9;font-size:16px;line-height:1.7;"><strong style="color:#205551;">함께 보면 좋은 글</strong><ul style="margin:6px 0 0;padding-left:20px;"><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ec%9c%a0%ec%95%84%ec%9a%a9%ed%92%88-%ec%a7%81%ea%b5%ac-%eb%b6%84%ec%9c%a0%c2%b7%ea%b8%b0%ec%a0%80%ea%b7%80%c2%b7%ec%b9%b4%ec%8b%9c%ed%8a%b8-%eb%ad%90%ea%b0%80-%ec%8b%b8%ea%b3%a0-%eb%ad%98/">아이 먹을 분유와 유아용품의 통관 기준</a></li></ul></div>
 <h2 id="sec-6" class="wp-block-heading">자주 묻는 질문</h2>
 <p><strong>Q. 영양제 직구는 몇 병까지 되나요?</strong><br>자가사용 목적이면 제품 종류와 상관없이 합쳐서 총 6병까지가 통관에서 안전한 기준입니다. 6병을 넘으면 목록통관에서 빠져 요건 확인 대상이 되거나 반송될 수 있습니다. 금액은 미화 150달러를 넘으면 관세·부가세가 붙습니다.</p>
 <p><strong>Q. 아이허브에서 산 영양제도 관세를 내나요?</strong><br>물품가격이 미화 150달러 이하면 면세로 통관됩니다. 150달러를 넘으면 전체 금액에 관세와 부가세가 붙고, 건강기능식품은 목록통관에서 제외돼 일반통관으로 처리되는 경우가 많습니다.</p>

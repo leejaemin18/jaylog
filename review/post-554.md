@@ -2,7 +2,7 @@
 
 - status: publish / date: 2026-09-03T12:09:52 / link: https://jaylog.co.kr/%eb%b8%94%eb%9e%99%ed%94%84%eb%9d%bc%ec%9d%b4%eb%8d%b0%ec%9d%b4%c2%b7%ec%97%b0%eb%a7%90-%ec%a7%81%ea%b5%ac-%ec%96%b8%ec%a0%9c-%ec%a3%bc%eb%ac%b8%ed%95%b4%ec%95%bc-%ec%95%88-%eb%8a%a6%eb%82%98/
 - 글자수(공백제외): 4100 / h2: 5 / 표: 2 / 리스트: 3
-- 내부링크: 6 / 외부링크: 1 / 이미지: 3(alt 3)
+- 내부링크: 10 / 외부링크: 1 / 이미지: 3(alt 3)
 - excerpt: 11월 광군제·블랙프라이데이부터 연말까지 해외직구 물량이 폭증하면서 통관도 함께 느려집니다. 통계청·관세청 데이터로 왜 늦어지는지, 크리스마스 전에 받으려면 언제까지 주문해야 하는지 지역별로 역산해 정리했습니다.
 
 ---
@@ -57,7 +57,7 @@
 <li style="line-height:1.8;"><strong>개인통관고유부호 오류</strong> — 이름과 부호가 한 글자라도 다르면 통관이 막힙니다. 성수기엔 이런 오류 정정 요청이 폭증해 처리가 몇 배로 밀린 사례도 있었어요. 주문 전 부호와 영문 이름을 정확히 맞춰 두는 게 가장 확실한 예방입니다.</li>
 <li style="line-height:1.8;"><strong>검역·요건 품목</strong> — 식품·화장품·전자제품 등은 검역이나 요건 확인이 걸리면 통관이 지연됩니다. 예를 들어 건강기능식품은 자가사용 인정 기준(총 6병)을 넘기면 요건 확인·반송 절차로 넘어가 며칠이 아니라 몇 주가 걸리기도 해요. 성수기라고 예외가 없습니다.</li>
 </ol>
-<p style="line-height:1.85;">즉, 늦지 않으려면 배송사를 재촉할 게 아니라 <strong>내 쪽 서류(통관부호)를 미리 정확히</strong> 해두고, 검사에 걸리기 쉬운 품목은 시기를 앞당기는 게 답입니다. 통관부호가 왜 필요한지는 <a href="https://jaylog.co.kr/?p=325">알리·테무에도 통관부호를 넣으라는 이유</a>에서 정리했어요.</p>
+<p style="line-height:1.85;">즉, 늦지 않으려면 배송사를 재촉할 게 아니라 <strong>내 쪽 서류(통관부호)를 미리 정확히</strong> 해두고, 검사에 걸리기 쉬운 품목은 시기를 앞당기는 게 답입니다. 통관부호가 왜 필요한지는 <a href="https://jaylog.co.kr/%ec%95%8c%eb%a6%ac%c2%b7%ed%85%8c%eb%ac%b4-%eb%aa%87%ec%b2%9c-%ec%9b%90%ec%a7%9c%eb%a6%ac-%ec%82%ac%eb%8a%94%eb%8d%b0-%ed%86%b5%ea%b4%80%eb%b6%80%ed%98%b8%eb%a5%bc-%ec%99%9c-%eb%84%a3%ec%9c%bc/">알리·테무에도 통관부호를 넣으라는 이유</a>에서 정리했어요.</p>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/black-friday-yearend-customs-delay-body3-1.jpg" alt="연말 성수기, 통관 물류센터 컨베이어에 무상표 택배가 산더미처럼 쌓여 처리를 기다리는 장면"/></figure>
 
@@ -68,10 +68,10 @@
 <li><strong>통관부호 확인</strong> — 영문 이름과 부호가 판매처 정보와 일치하는지 결제 전 점검.</li>
 <li><strong>추적 가능한 배송 선택</strong> — 성수기엔 무추적 일반우편 대신 추적되는 특송·등기를 권장.</li>
 <li><strong>검사 잘 걸리는 품목은 앞당기기</strong> — 식품·건강식품은 집중검사 기간을 피해 11월 초에.</li>
-<li><strong>면세 한도 확인</strong> — 세일가라도 150달러(미국 특송 200달러)를 넘기면 과세되어 통관이 한 단계 늘어납니다. (<a href="https://jaylog.co.kr/?p=19">면세 기준 자세히</a>)</li>
+<li><strong>면세 한도 확인</strong> — 세일가라도 150달러(미국 특송 200달러)를 넘기면 과세되어 통관이 한 단계 늘어납니다. (<a href="https://jaylog.co.kr/jikgu-customs-exemption-150-200/">면세 기준 자세히</a>)</li>
 </ul>
-<div style="margin:1.4em 0;padding:15px 18px;border:1px dashed #e3a99e;background:#fdf6f4;border-radius:10px;font-size:15.5px;line-height:1.75;"><strong style="color:#c0392b;">⚠ 성수기 함정 둘</strong> — ① <strong>관세 사칭 문자</strong>가 이 시기 급증합니다. 물량이 많아 "진짜 관세 문자를 받을 만한" 사람이 늘어난 걸 노린 스미싱이에요. 링크를 바로 누르지 말고 유니패스로 대조하세요(<a href="https://jaylog.co.kr/?p=98">안전 납부법</a>). ② <strong>반품·교환도 성수기엔 더 늘어집니다.</strong> 사이즈가 안 맞아 되돌려 보내면 재고 반영·환급까지 평소보다 오래 걸리니, 선물용은 사이즈·호환을 평소보다 더 꼼꼼히 확인하세요.</div>
-<p style="line-height:1.85;">이미 "통관중"에서 멈췄다면, 먼저 <a href="https://jaylog.co.kr/?p=398">유니패스에서 운송장 번호로 상태를 직접 조회</a>하세요. 단순 '통관중'은 성수기엔 2~5일 이상 걸리기도 해 기다리면 대개 풀립니다. 다만 <strong>'통관보류'나 '검사대상'</strong>으로 떴다면 원인 확인이 필요하니, <a href="https://jaylog.co.kr/?p=92">통관중에서 멈췄을 때 원인 5가지</a>와 <a href="https://jaylog.co.kr/?p=95">통관 보류 통지를 받았을 때</a>를 참고해 대처하면 됩니다.</p>
+<div style="margin:1.4em 0;padding:15px 18px;border:1px dashed #e3a99e;background:#fdf6f4;border-radius:10px;font-size:15.5px;line-height:1.75;"><strong style="color:#c0392b;">⚠ 성수기 함정 둘</strong> — ① <strong>관세 사칭 문자</strong>가 이 시기 급증합니다. 물량이 많아 "진짜 관세 문자를 받을 만한" 사람이 늘어난 걸 노린 스미싱이에요. 링크를 바로 누르지 말고 유니패스로 대조하세요(<a href="https://jaylog.co.kr/%ea%b4%80%ec%84%b8-%eb%82%b4%eb%9d%bc%eb%8a%94-%eb%ac%b8%ec%9e%90-%ec%a7%84%ec%a7%9c%ec%9d%b8%ec%a7%80-%ed%99%95%ec%9d%b8%ed%95%98%ea%b3%a0-%ec%95%88%ec%a0%84%ed%95%98%ea%b2%8c-%eb%82%a9%eb%b6%80/">안전 납부법</a>). ② <strong>반품·교환도 성수기엔 더 늘어집니다.</strong> 사이즈가 안 맞아 되돌려 보내면 재고 반영·환급까지 평소보다 오래 걸리니, 선물용은 사이즈·호환을 평소보다 더 꼼꼼히 확인하세요.</div>
+<p style="line-height:1.85;">이미 "통관중"에서 멈췄다면, 먼저 <a href="https://jaylog.co.kr/%ec%9c%a0%eb%8b%88%ed%8c%a8%ec%8a%a4%eb%a1%9c-%ec%a7%81%ea%b5%ac-%ed%86%b5%ea%b4%80-%ec%83%81%ed%83%9c-%ec%a7%81%ec%a0%91-%ec%a1%b0%ed%9a%8c%ed%95%98%eb%8a%94-%eb%b2%95-%ec%9a%b4%ec%86%a1/">유니패스에서 운송장 번호로 상태를 직접 조회</a>하세요. 단순 '통관중'은 성수기엔 2~5일 이상 걸리기도 해 기다리면 대개 풀립니다. 다만 <strong>'통관보류'나 '검사대상'</strong>으로 떴다면 원인 확인이 필요하니, <a href="https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%eb%ac%bc%ea%b1%b4%ec%9d%b4-%ed%86%b5%ea%b4%80%ec%a4%91%ec%97%90%ec%84%9c-%eb%a9%88%ec%b7%84%ec%9d%84-%eb%95%8c-%ec%a7%80%ec%97%b0-%ec%9b%90%ec%9d%b8-5%ea%b0%80/">통관중에서 멈췄을 때 원인 5가지</a>와 <a href="https://jaylog.co.kr/%ed%86%b5%ea%b4%80-%eb%b3%b4%eb%a5%98-%ed%86%b5%ec%a7%80%eb%a5%bc-%eb%b0%9b%ec%95%98%ec%9d%84-%eb%95%8c-%ec%82%ac%ec%9c%a0-%ed%99%95%ec%9d%b8%eb%b6%80%ed%84%b0-%ed%95%b4%ea%b2%b0-%eb%b0%98/">통관 보류 통지를 받았을 때</a>를 참고해 대처하면 됩니다.</p>
 
 <p style="line-height:1.85;">연말 통관 지연은 이변이 아니라 <strong style="color:#b9902f;">매년 예측되는 물량 정체</strong>입니다. 데이터가 보여주듯 4분기는 직구가 가장 몰리는 때이니, 선물용이라면 마지노선보다 넉넉히 앞서 주문하고 통관부호만 정확히 맞춰 두세요. 그게 재촉보다 훨씬 확실합니다.</p>
 

@@ -1,8 +1,8 @@
 # [19] 해외직구 관세 면제 기준 150달러, 미국만 200달러인 이유
 
 - status: publish / date: 2026-07-30T19:42:27 / link: https://jaylog.co.kr/jikgu-customs-exemption-150-200/
-- 글자수(공백제외): 3638 / h2: 7 / 표: 1 / 리스트: 4
-- 내부링크: 2 / 외부링크: 1 / 이미지: 1(alt 1)
+- 글자수(공백제외): 3672 / h2: 7 / 표: 1 / 리스트: 4
+- 내부링크: 11 / 외부링크: 1 / 이미지: 1(alt 1)
 - excerpt: 해외직구 관세 면제 기준 150달러와 미국발 200달러의 차이를 2026년 기준으로 정리했습니다. 한미 FTA 특송화물 특례의 배경, 200달러 적용 조건 3가지, 한도 초과 시 전체 금액 과세 계산 예시까지 담았습니다.
 
 ---
@@ -50,7 +50,7 @@
 <!--jaylog-tools-->
 <div style="margin:2.2em 0;padding:18px 20px;border:1px solid #e6ddc7;border-left:4px solid #c9a44a;border-radius:12px;background:#fbf8f1;"><div style="font-weight:800;color:#16233f;font-size:16px;margin-bottom:7px;">💰 내 물건 세금, 바로 계산해 보세요</div><p style="margin:0 0 13px;font-size:14.5px;color:#4a4a4a;line-height:1.7;">이 글에서 다룬 세금, 내 물건 기준으로 직접 계산할 수 있어요. 면세인지 과세인지, 고가품이면 개별소비세까지 확인하세요.</p><div style="display:flex;flex-wrap:wrap;gap:10px;"><a href="https://jaylog.co.kr/gwanbuga-calculator/" style="display:inline-block;padding:11px 20px;border-radius:10px;background:#fff;border:1px solid #c9a44a;color:#16233f;font-weight:700;font-size:14.5px;text-decoration:none;">💰 관부가세 계산기</a><a href="https://jaylog.co.kr/customs-wizard/" style="display:inline-block;padding:11px 20px;border-radius:10px;background:linear-gradient(135deg,#c9a44a,#e8c56f);color:#16233f;font-weight:700;font-size:14.5px;text-decoration:none;">🧭 통관 진단</a></div></div>
 <h2 id="sec-6" class="wp-block-heading">함께 읽으면 좋은 글</h2>
-<ul><li><a href="https://jaylog.co.kr/?p=27">관부가세 계산법 완벽 정리</a></li><li><a href="https://jaylog.co.kr/?p=23">목록통관 vs 일반통관 차이</a></li></ul>
+<ul><li><a href="https://jaylog.co.kr/%ea%b4%80%eb%b6%80%ea%b0%80%ec%84%b8-%ea%b3%84%ec%82%b0%eb%b2%95-%ec%99%84%eb%b2%bd-%ec%a0%95%eb%a6%ac-%ec%8b%a4%ec%a0%9c-%ec%98%88%ec%8b%9c-3%ea%b0%80%ec%a7%80/">관부가세 계산법 완벽 정리</a></li><li><a href="https://jaylog.co.kr/list-vs-general-customs/">목록통관 vs 일반통관 차이</a></li><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%ea%b4%80%ec%84%b8-%eb%98%91%ea%b0%99%ec%9d%b4-165%eb%8b%ac%eb%9f%ac-%eb%83%88%eb%8a%94%eb%8d%b0-%ec%99%9c-%eb%82%98%eb%a7%8c-%ec%84%b8%ea%b8%88%ec%9d%b4/">현지 배송비 1달러 차이로 과세가 갈리는 사례</a></li><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ed%95%b4%ec%99%b8-%ec%84%a0%eb%ac%bc-%ea%b4%80%ec%84%b8-%ec%a7%80%ec%9d%b8%ec%9d%b4-%eb%b3%b4%eb%82%b8-%ed%83%9d%eb%b0%b0-%ec%84%a0%eb%ac%bc%ec%9d%b4%eb%a9%b4-%eb%a9%b4%ec%84%b8/">해외 지인이 보내 준 선물도 면세일까</a></li></ul>
 <p><em>여기 담은 규정과 수치는 2026년 기준이며 품목·상황에 따라 실제 세액과 통관 처리는 달라질 수 있으니, 헷갈릴 땐 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a> 누리집이나 국번 없이 125로 확인하세요.</em></p>
 <h2 id="sec-7" class="wp-block-heading">자주 묻는 질문</h2>
 <p><strong>Q. 해외직구 면세 한도는 얼마인가요?</strong><br>일반적으로 물품가격 미화 150달러 이하면 관세와 부가세가 면제됩니다. 미국에서 특송화물로 들어오는 자가사용 물품만 한미 FTA 특례로 200달러까지 면세됩니다. 중국·유럽·일본 등 다른 국가는 모두 150달러 기준입니다.</p>

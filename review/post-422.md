@@ -1,8 +1,8 @@
 # [422] 아마존 직구 처음 가이드 — 배송·관세·200달러 면세까지 5단계로
 
 - status: publish / date: 2026-08-26T08:18:11 / link: https://jaylog.co.kr/%ec%95%84%eb%a7%88%ec%a1%b4-%ec%a7%81%ea%b5%ac-%ec%b2%98%ec%9d%8c-%ea%b0%80%ec%9d%b4%eb%93%9c-%eb%b0%b0%ec%86%a1%c2%b7%ea%b4%80%ec%84%b8%c2%b7200%eb%8b%ac%eb%9f%ac-%eb%a9%b4%ec%84%b8/
-- 글자수(공백제외): 3372 / h2: 8 / 표: 3 / 리스트: 1
-- 내부링크: 2 / 외부링크: 1 / 이미지: 4(alt 4)
+- 글자수(공백제외): 3399 / h2: 8 / 표: 3 / 리스트: 2
+- 내부링크: 7 / 외부링크: 1 / 이미지: 4(alt 4)
 - excerpt: 아마존 직구가 처음이라면 꼭 알아야 할 배송 방법, 미국발 200달러 면세 한도, 관세 계산까지 5단계로 정리했습니다. 개인통관고유부호 준비부터 세금 계산 예시, 착각하기 쉬운 3가지까지 한 번에 확인하세요.
 
 ---
@@ -48,7 +48,7 @@
 </tbody>
 </table>
 </div>
-<p style="line-height:1.85;">여러 사이트 물건을 모아 한 번에 받고 싶다면 배송대행지가 유리해요. 배대지 사용법은 <a href="https://jaylog.co.kr/?p=277">배송대행지 처음 쓰는 법</a>에 따로 정리해 뒀습니다.</p>
+<p style="line-height:1.85;">여러 사이트 물건을 모아 한 번에 받고 싶다면 배송대행지가 유리해요. 배대지 사용법은 <a href="https://jaylog.co.kr/%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%eb%b0%b0%ec%86%a1%eb%8c%80%ed%96%89%ec%a7%80%eb%b0%b0%eb%8c%80%ec%a7%80-%ec%b2%98%ec%9d%8c-%ec%93%b0%eb%8a%94-%eb%b2%95-%ec%b4%88%eb%b3%b4%ea%b0%80/">배송대행지 처음 쓰는 법</a>에 따로 정리해 뒀습니다.</p>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/amazon-jikgu-guide-body2.jpg" alt="아마존 직구 면세 기준 200달러를 보여주는 택배상자와 계산기"/></figure>
 
@@ -80,7 +80,7 @@
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/amazon-jikgu-guide-body4.jpg" alt="아마존 직구 면세 기준 200달러를 보여주는 택배상자와 계산기"/></figure>
 <p style="line-height:1.85;"><strong>① "배송비까지 합쳐 200달러 넘으면 과세된다?"</strong> — 아니에요. 면세 여부는 물품가격만 봅니다. 배송비는 면세 판단에서 빼고 생각하세요.</p>
 <p style="line-height:1.85;"><strong>② "아마존이 세금 다 알아서 하니 신경 안 써도 된다?"</strong> — 직배송은 예치금으로 정산되지만, 배송대행지를 쓰면 <strong style="color:#d2691e;">통관과 세금은 본인 몫</strong>이에요.</p>
-<p style="line-height:1.85;"><strong>③ "여러 개로 쪼개 사면 무조건 면세다?"</strong> — 같은 날 같은 판매자에게 산 물건이 함께 들어오면 <a href="https://jaylog.co.kr/?p=696">합산과세</a>로 묶여 과세될 수 있어요.</p>
+<p style="line-height:1.85;"><strong>③ "여러 개로 쪼개 사면 무조건 면세다?"</strong> — 같은 날 같은 판매자에게 산 물건이 함께 들어오면 <a href="https://jaylog.co.kr/%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%ed%95%a9%ec%82%b0%ea%b3%bc%ec%84%b8-%ec%97%ac%eb%9f%ac-%ea%b0%9c-%eb%82%98%eb%88%a0-%ec%82%ac%eb%a9%b4-%ea%b4%80%ec%84%b8-%ec%95%88-%eb%82%bc%ea%b9%8c/">합산과세</a>로 묶여 과세될 수 있어요.</p>
 
 <div style="background:#fbf6ea;border:1px solid #ecdcb5;border-radius:16px;padding:18px 20px;margin:1.7em 0;font-size:16.5px;line-height:1.8;">
 <strong>🔑 핵심만</strong> — 아마존 직구는 미국발이라 <strong style="color:#d2691e;">물품가격 200달러까지 면세</strong>. 넘으면 전체 금액에 과세. 주문 전 개인통관고유부호를 준비하고, 직배송이냐 배대지냐부터 정하면 나머지는 어렵지 않아요.
@@ -90,6 +90,7 @@
 
 <p style="font-size:14px;color:#888;line-height:1.75;"><em>본 글은 2026년 8월 기준 일반 정보이며, 개별 사안은 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a>(국번없이 125) 또는 관세사 확인이 필요합니다.</em></p>
 </div>
+<div style="margin:24px 0;padding:15px 18px;border:1px solid #dce7e7;border-radius:10px;background:#f5f9f9;font-size:16px;line-height:1.7;"><strong style="color:#205551;">함께 보면 좋은 글</strong><ul style="margin:6px 0 0;padding-left:20px;"><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ec%9e%90%ec%a0%84%ea%b1%b0-%ec%a7%81%ea%b5%ac-1%ec%b2%9c%eb%a7%8c-%ec%9b%90%eb%8c%80-%eb%a1%9c%eb%93%9c%eb%b0%94%ec%9d%b4%ed%81%ac-%ec%84%b8%ea%b8%88-%ec%96%bc%eb%a7%88-%ea%b4%80%ec%84%b8/">해외에서 자전거를 주문할 때 배송비와 세금 계산</a></li></ul></div>
 <h2 id="sec-8" class="wp-block-heading">자주 묻는 질문</h2>
 <p><strong>Q. 아마존 직구는 얼마까지 면세인가요?</strong><br>미국발은 물품가격 기준 미화 200달러까지 목록통관으로 면세입니다. 미국 외 나라는 150달러가 기준이고요. 200달러를 넘으면 초과분만이 아니라 전체 금액에 관세와 부가세가 붙습니다.</p>
 <p><strong>Q. 아마존 직배송과 배송대행지 중 뭐가 나은가요?</strong><br>편하게 받고 싶으면 아마존 직배송(AmazonGlobal), 배송비를 아끼고 여러 상품을 묶고 싶으면 배송대행지가 유리합니다. 직배송은 관세를 결제 때 예치금으로 미리 받고, 배대지는 본인이 통관·세금을 직접 처리합니다.</p>

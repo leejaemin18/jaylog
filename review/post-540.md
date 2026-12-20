@@ -2,7 +2,7 @@
 
 - status: publish / date: 2026-09-02T20:44:19 / link: https://jaylog.co.kr/%ec%9c%a0%ec%95%84%ec%9a%a9%ed%92%88-%ec%a7%81%ea%b5%ac-%eb%b6%84%ec%9c%a0%c2%b7%ea%b8%b0%ec%a0%80%ea%b7%80%c2%b7%ec%b9%b4%ec%8b%9c%ed%8a%b8-%eb%ad%90%ea%b0%80-%ec%8b%b8%ea%b3%a0-%eb%ad%98/
 - 글자수(공백제외): 2836 / h2: 6 / 표: 2 / 리스트: 2
-- 내부링크: 1 / 외부링크: 1 / 이미지: 4(alt 4)
+- 내부링크: 5 / 외부링크: 1 / 이미지: 4(alt 4)
 - excerpt: 유아용품은 해외 직구가 국내보다 싸거나 국내에 없는 제품이 많아 육아맘들이 많이 찾습니다. 면세 한도와 배송비, 분유 검역, 카시트·장난감 KC 안전인증까지 사기 전에 확인하세요.
 
 ---
@@ -26,7 +26,7 @@
 </table>
 </div>
 <p style="line-height:1.6;font-size:13.5px;color:#8a7a55;margin:-.4em 0 0;">기저귀처럼 가볍고 부피 큰 물건은 부피무게로 과금돼 배송비가 뜁니다.</p>
-<div style="margin:1.4em 0;padding:16px 20px;border-left:5px solid #c9a44a;background:#faf6ea;border-radius:8px;font-size:16.5px;line-height:1.75;"><strong style="color:#a9822f;">핵심</strong> — 면세는 물품가격 <strong style="color:#d2691e;">150달러</strong>(미국 특송 200달러). 부피 큰 유아용품은 배송비가 커서, 몇 개 묶으면 오히려 손해일 수 있어요. (<a href="https://jaylog.co.kr/?p=19">면세 기준 자세히</a>)</div>
+<div style="margin:1.4em 0;padding:16px 20px;border-left:5px solid #c9a44a;background:#faf6ea;border-radius:8px;font-size:16.5px;line-height:1.75;"><strong style="color:#a9822f;">핵심</strong> — 면세는 물품가격 <strong style="color:#d2691e;">150달러</strong>(미국 특송 200달러). 부피 큰 유아용품은 배송비가 커서, 몇 개 묶으면 오히려 손해일 수 있어요. (<a href="https://jaylog.co.kr/jikgu-customs-exemption-150-200/">면세 기준 자세히</a>)</div>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/baby-goods-jikgu-body-1.jpg" alt="세관 검사대 위 무상표 분유통과 카시트, 검역·안전 확인 클립보드가 놓인 장면"/></figure>
 

@@ -2,7 +2,7 @@
 
 - status: publish / date: 2026-09-01T10:47:54 / link: https://jaylog.co.kr/dhl%c2%b7%ed%8e%98%eb%8d%b1%ec%8a%a4%c2%b7ups-%ed%8a%b9%ec%86%a1-%ea%b4%80%ec%84%b8-%eb%88%84%ea%b0%80-%ec%96%b8%ec%a0%9c-%ec%b2%ad%ea%b5%ac%ed%95%a0%ea%b9%8c-%ed%86%b5%ea%b4%80%ec%88%98/
 - 글자수(공백제외): 2778 / h2: 6 / 표: 2 / 리스트: 3
-- 내부링크: 2 / 외부링크: 1 / 이미지: 4(alt 4)
+- 내부링크: 6 / 외부링크: 1 / 이미지: 4(alt 4)
 - excerpt: DHL·페덱스·UPS 특송으로 온 물건에 관세가 나오면 특송사가 세관에 대납하고 수취인에게 청구합니다. 면세 한도 이하면 청구가 없고, 초과하면 관세·부가세에 통관취급수수료까지 붙을 수 있습니다.
 
 ---
@@ -32,7 +32,7 @@
 </tbody>
 </table>
 </div>
-<div style="margin:1.4em 0;padding:16px 20px;border-left:5px solid #c9a44a;background:#faf6ea;border-radius:8px;font-size:16.5px;line-height:1.75;"><strong style="color:#a9822f;">핵심</strong> — 면세 한도는 물품가격 <strong style="color:#d2691e;">150달러</strong>(미국 특송만 200달러). 넘기면 초과분이 아니라 <strong>전체 금액에 과세</strong>되고, 정식통관이면 통관수수료까지 붙습니다. (<a href="https://jaylog.co.kr/?p=19">면세 기준 150달러·미국 200달러 자세히</a>)</div>
+<div style="margin:1.4em 0;padding:16px 20px;border-left:5px solid #c9a44a;background:#faf6ea;border-radius:8px;font-size:16.5px;line-height:1.75;"><strong style="color:#a9822f;">핵심</strong> — 면세 한도는 물품가격 <strong style="color:#d2691e;">150달러</strong>(미국 특송만 200달러). 넘기면 초과분이 아니라 <strong>전체 금액에 과세</strong>되고, 정식통관이면 통관수수료까지 붙습니다. (<a href="https://jaylog.co.kr/jikgu-customs-exemption-150-200/">면세 기준 150달러·미국 200달러 자세히</a>)</div>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/express-courier-customs-charge-body-1.jpg" alt="현관에서 무상표 특송 택배를 받으며 착불 관세를 결제하는 장면"/></figure>
 
@@ -66,7 +66,7 @@
 <li>결제는 문자 링크가 아니라 특송사 <strong>공식 앱·고객센터</strong>로 확인한 뒤 진행합니다.</li>
 <li>개인정보나 카드번호를 링크로 요구하면 의심하세요. 정상적인 통관 청구는 그렇게 받지 않습니다.</li>
 </ul>
-<p style="line-height:1.85;">관세 사칭 문자를 안전하게 가려내는 방법은 <a href="https://jaylog.co.kr/?p=98">관세 문자, 진짜인지 확인하고 안전하게 납부하는 법</a>에 더 자세히 정리해 뒀어요.</p>
+<p style="line-height:1.85;">관세 사칭 문자를 안전하게 가려내는 방법은 <a href="https://jaylog.co.kr/%ea%b4%80%ec%84%b8-%eb%82%b4%eb%9d%bc%eb%8a%94-%eb%ac%b8%ec%9e%90-%ec%a7%84%ec%a7%9c%ec%9d%b8%ec%a7%80-%ed%99%95%ec%9d%b8%ed%95%98%ea%b3%a0-%ec%95%88%ec%a0%84%ed%95%98%ea%b2%8c-%eb%82%a9%eb%b6%80/">관세 문자, 진짜인지 확인하고 안전하게 납부하는 법</a>에 더 자세히 정리해 뒀어요.</p>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/express-courier-customs-charge-body4.jpg" alt="현관에서 무상표 특송 택배를 받으며 착불 관세를 결제하는 장면"/></figure>
 

@@ -1,8 +1,8 @@
 # [946] 해외직구 영양제, 압수되는 성분 따로 있다 — 멜라토닌·다이어트 식품 통관 금지 확인법
 
 - status: publish / date: 2026-09-15T10:52:52 / link: https://jaylog.co.kr/%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%ec%98%81%ec%96%91%ec%a0%9c-%ec%95%95%ec%88%98%eb%90%98%eb%8a%94-%ec%84%b1%eb%b6%84-%eb%94%b0%eb%a1%9c-%ec%9e%88%eb%8b%a4-%eb%a9%9c%eb%9d%bc%ed%86%a0/
-- 글자수(공백제외): 4032 / h2: 6 / 표: 2 / 리스트: 3
-- 내부링크: 2 / 외부링크: 2 / 이미지: 4(alt 4)
+- 글자수(공백제외): 4076 / h2: 6 / 표: 2 / 리스트: 4
+- 내부링크: 8 / 외부링크: 2 / 이미지: 4(alt 4)
 - excerpt: 몸에 좋으라고 산 직구 영양제가 통관에서 압수·폐기되는 경우가 늘고 있다. 멜라토닌·다이어트·근육 보조제에 숨은 반입금지 성분과, 사기 전 30초 만에 확인하는 법을 정리했다.
 
 ---
@@ -79,10 +79,11 @@
 <li>정식으로 <strong>수입 신고된 국내 판매 제품</strong>이나, 식약처 인정 건강기능식품을 고르는 편이 안전합니다.</li>
 </ul>
 <p>팁을 하나 더 드리면, 해외 제품은 성분이 영어로 적혀 있어 놓치기 쉽습니다. 멜라토닌은 <em>Melatonin</em>, 요힘빈은 <em>Yohimbe/Yohimbine</em>, 센노사이드는 <em>Sennoside</em>로 표기되니 이 단어가 보이면 걸러 주세요. 제품명에 'sleep' 'burn' 'fat' 'test(테스토스테론)' 'male enhancement' 같은 말이 붙은 것도 의약성분이 숨어 있을 신호입니다. 리뷰가 아무리 좋아도 성분표가 먼저입니다.</p>
-<p>참고로 합법적인 건강기능식품(비타민·오메가3·유산균 등)은 <strong>1인 6병까지</strong> 자가사용으로 면세 반입됩니다. 수량·한도 규정은 <a href="https://jaylog.co.kr/?p=443">영양제 직구 체크리스트</a>와 <a href="https://jaylog.co.kr/?p=43">건강기능식품 6병 규정</a>에 정리해 뒀어요. 성분만 문제없으면 영양제 직구 자체는 얼마든지 괜찮습니다.</p>
+<p>참고로 합법적인 건강기능식품(비타민·오메가3·유산균 등)은 <strong>1인 6병까지</strong> 자가사용으로 면세 반입됩니다. 수량·한도 규정은 <a href="https://jaylog.co.kr/%ec%98%81%ec%96%91%ec%a0%9c-%ec%a7%81%ea%b5%ac-%ec%b2%b4%ed%81%ac%eb%a6%ac%ec%8a%a4%ed%8a%b8-6%eb%b3%91-%ed%95%9c%eb%8f%84%ec%99%80-%ed%86%b5%ea%b4%80-%ec%a3%bc%ec%9d%98%ec%a0%90-3%ea%b0%80/">영양제 직구 체크리스트</a>와 <a href="https://jaylog.co.kr/%ea%b1%b4%ea%b0%95%ea%b8%b0%eb%8a%a5%ec%8b%9d%ed%92%88-%ec%a7%81%ea%b5%ac-6%eb%b3%91-%ea%b7%9c%ec%a0%95-%ec%b4%88%ea%b3%bc%ed%95%98%eb%a9%b4-%ec%96%b4%eb%96%bb%ea%b2%8c-%eb%90%a0%ea%b9%8c/">건강기능식품 6병 규정</a>에 정리해 뒀어요. 성분만 문제없으면 영양제 직구 자체는 얼마든지 괜찮습니다.</p>
 <p>몸에 좋으라고 하는 직구인데, 성분 하나 확인 안 해서 돈도 잃고 건강까지 해치면 억울하잖아요. 사기 전 딱 30초, 성분표와 반입차단 목록만 대조하면 대부분 피할 수 있습니다.</p>
 
 <p><em>이 글은 2026년 기준 일반 정보이며, 반입 가능 여부·처벌은 성분과 사안에 따라 다릅니다. 정확한 내용은 <a href="https://www.foodsafetykorea.go.kr" target="_blank" rel="noopener">식품안전나라</a> 또는 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a>(국번없이 125)에 확인하시기 바랍니다.</em></p>
+<div style="margin:24px 0;padding:15px 18px;border:1px solid #dce7e7;border-radius:10px;background:#f5f9f9;font-size:16px;line-height:1.7;"><strong style="color:#205551;">함께 보면 좋은 글</strong><ul style="margin:6px 0 0;padding-left:20px;"><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ed%99%94%ec%9e%a5%ed%92%88%c2%b7%ed%96%a5%ec%88%98-%ec%a7%81%ea%b5%ac-%eb%ad%90%ea%b0%80-%ed%86%b5%ea%b3%bc%eb%90%98%ea%b3%a0-%eb%ad%90%ea%b0%80-%ea%b1%b8%eb%a6%b4%ea%b9%8c-%ec%88%98/">화장품·향수 직구 시 성분과 배송 제한 확인하기</a></li><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ec%bd%98%ed%83%9d%ed%8a%b8%eb%a0%8c%ec%a6%88-%ec%a7%81%ea%b5%ac%eb%8a%94-%eb%b6%88%eb%b2%95-%eb%8f%84%ec%88%98-%ec%97%86%eb%8a%94-%ec%bb%ac%eb%9f%ac%c2%b7%ec%84%9c%ed%81%b4%eb%a0%8c/">해외 콘택트렌즈 주문 전 확인할 반입 규정</a></li></ul></div>
 <h2 id="sec-6" class="wp-block-heading">자주 묻는 질문</h2>
 <p><strong>Q. 멜라토닌 영양제는 왜 직구가 안 되나요?</strong><br>멜라토닌은 미국 등에서는 건강보조제로 팔리지만 국내에서는 전문의약품으로 분류돼, 의사 처방 없이 해외직구로 들여오는 것이 제한됩니다. 통관에서 걸리면 반입이 막히므로, 수면 관련 제품은 성분표에 멜라토닌이 있는지 사기 전에 확인해야 합니다.</p>
 <p><strong>Q. 압수되면 돈은 돌려받나요?</strong><br>반입금지 성분이 확인돼 압수·폐기되면 물건도 못 받고 낸 돈도 돌려받기 어렵습니다. 판매자가 해외에 있어 환불도 쉽지 않습니다. 그래서 결제 전에 성분을 확인해 애초에 사지 않는 것이 유일한 방법입니다.</p>

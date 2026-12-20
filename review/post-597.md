@@ -2,7 +2,7 @@
 
 - status: publish / date: 2026-09-06T09:39:09 / link: https://jaylog.co.kr/%ed%95%b4%ec%99%b8-%ec%84%a0%eb%ac%bc-%ea%b4%80%ec%84%b8-%ec%a7%80%ec%9d%b8%ec%9d%b4-%eb%b3%b4%eb%82%b8-%ed%83%9d%eb%b0%b0-%ec%84%a0%eb%ac%bc%ec%9d%b4%eb%a9%b4-%eb%a9%b4%ec%84%b8/
 - 글자수(공백제외): 3947 / h2: 5 / 표: 1 / 리스트: 3
-- 내부링크: 3 / 외부링크: 1 / 이미지: 3(alt 3)
+- 내부링크: 7 / 외부링크: 1 / 이미지: 3(alt 3)
 - excerpt: 해외 지인이 보낸 선물이나 무료로 받은 비매품·견본품도 관세가 붙을 수 있습니다. '선물'이라고 적는다고 면세되는 게 아니라, 물품가격이 미화 150달러를 넘으면 과세됩니다. 선물·비매품 과세 기준과 통관 주의점을 정리했습니다.
 
 ---
@@ -33,10 +33,10 @@
 </table>
 <p style="font-size:12.5px;color:#8a8a8a;margin:6px 2px 0;">출처: 관세법 시행규칙(소액물품 면세) 및 관세청 「수입통관 사무처리에 관한 고시」 별표11(자가사용 인정기준). 150달러 이하라도 품목별 수량 제한이 있습니다.</p>
 </div>
-<p style="line-height:1.85;">숫자로 한 번 볼게요. 지인이 <strong>30만 원짜리 가방</strong>을 선물로 보냈다면, 30만 원은 약 210달러 안팎이라 150달러를 넘습니다. 이때 세금은 초과분만이 아니라 <strong>전체 금액에</strong> 붙어요. 과세가격(물품가격 30만 원 기준)에 가방 관세율 8%를 적용하면 관세는 약 2만 4천 원, 여기에 부가세 10%(과세가격+관세의 10%)가 약 3만 2천 원 더해져 <strong style="color:#b9762a;">합쳐서 대략 5만~6만 원대</strong> 세금이 나옵니다. 만약 명품처럼 200만 원을 넘는 고가 선물이라면 개별소비세까지 붙어 세금이 확 뛰어요. 정확한 예상세액은 <a href="https://jaylog.co.kr/?p=27">관부가세 계산 방법</a>으로 미리 확인해 보세요.</p>
+<p style="line-height:1.85;">숫자로 한 번 볼게요. 지인이 <strong>30만 원짜리 가방</strong>을 선물로 보냈다면, 30만 원은 약 210달러 안팎이라 150달러를 넘습니다. 이때 세금은 초과분만이 아니라 <strong>전체 금액에</strong> 붙어요. 과세가격(물품가격 30만 원 기준)에 가방 관세율 8%를 적용하면 관세는 약 2만 4천 원, 여기에 부가세 10%(과세가격+관세의 10%)가 약 3만 2천 원 더해져 <strong style="color:#b9762a;">합쳐서 대략 5만~6만 원대</strong> 세금이 나옵니다. 만약 명품처럼 200만 원을 넘는 고가 선물이라면 개별소비세까지 붙어 세금이 확 뛰어요. 정확한 예상세액은 <a href="https://jaylog.co.kr/%ea%b4%80%eb%b6%80%ea%b0%80%ec%84%b8-%ea%b3%84%ec%82%b0%eb%b2%95-%ec%99%84%eb%b2%bd-%ec%a0%95%eb%a6%ac-%ec%8b%a4%ec%a0%9c-%ec%98%88%ec%8b%9c-3%ea%b0%80%ec%a7%80/">관부가세 계산 방법</a>으로 미리 확인해 보세요.</p>
 <p style="line-height:1.85;">반대로 지인이 <strong>10만 원(약 70달러)짜리 소품</strong>을 보냈다면 150달러 이하라 대개 세금 없이 들어옵니다. 즉 '선물이라서'가 아니라 '150달러를 넘느냐'가 관건이에요.</p>
 <p style="line-height:1.85;">보내는 방식도 알아두면 좋아요. 국제우편(우체국 EMS 등)으로 온 선물은 우편물 통관 절차를, 특송(DHL·페덱스 등)으로 온 선물은 특송 통관 절차를 거칩니다. 어느 쪽이든 시가 150달러 기준은 같지만, 과세될 때 <strong>물품가격에 국제 운송료가 더해져</strong> 과세가격이 정해질 수 있으니, 배송비가 큰 선물은 그만큼 세금도 조금 올라갈 수 있습니다.</p>
-<div style="margin:1.4em 0;padding:16px 20px;border-left:5px solid #d99a3a;background:#fdf6ea;border-radius:8px;font-size:16.5px;line-height:1.75;"><strong style="color:#a56a1c;">핵심</strong> — 면세 여부는 '선물이냐'가 아니라 <strong style="color:#b9762a;">시가 150달러</strong>로 갈립니다. 미국에서 특송으로 구매한 물품은 200달러까지 목록통관 면세지만, 개인 간 선물은 150달러 기준으로 보는 게 안전합니다. (<a href="https://jaylog.co.kr/?p=19">면세 기준 자세히</a>)</div>
+<div style="margin:1.4em 0;padding:16px 20px;border-left:5px solid #d99a3a;background:#fdf6ea;border-radius:8px;font-size:16.5px;line-height:1.75;"><strong style="color:#a56a1c;">핵심</strong> — 면세 여부는 '선물이냐'가 아니라 <strong style="color:#b9762a;">시가 150달러</strong>로 갈립니다. 미국에서 특송으로 구매한 물품은 200달러까지 목록통관 면세지만, 개인 간 선물은 150달러 기준으로 보는 게 안전합니다. (<a href="https://jaylog.co.kr/jikgu-customs-exemption-150-200/">면세 기준 자세히</a>)</div>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/overseas-gift-customs-tax-body2-1.jpg" alt="리본을 두른 무상표 선물 상자와 국제 배송 송장이 놓인 장면"/></figure>
 
@@ -55,7 +55,7 @@
 
 <h2 id="sec-4" class="wp-block-heading" style="font-size:1.4em;font-weight:800;color:#5a3d1e;margin:2.1em 0 .7em;line-height:1.5;"><span style="background:linear-gradient(transparent 60%,#ffe1a8 60%);padding:0 3px;">선물 받을 때, 이것만 챙기세요</span></h2>
 <ul>
-<li style="line-height:1.8;"><strong>개인통관고유부호</strong> — 받는 사람 명의의 부호가 필요합니다. 없으면 미리 발급해 두고, 보내는 사람에게 정확히 전달하세요. 부호나 이름이 안 맞으면 선물이 통관에서 멈출 수 있어요. (<a href="https://jaylog.co.kr/?p=581">통관 막히는 흔한 실수</a>)</li>
+<li style="line-height:1.8;"><strong>개인통관고유부호</strong> — 받는 사람 명의의 부호가 필요합니다. 없으면 미리 발급해 두고, 보내는 사람에게 정확히 전달하세요. 부호나 이름이 안 맞으면 선물이 통관에서 멈출 수 있어요. (<a href="https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%ed%86%b5%ea%b4%80%ec%9d%b4-%ec%9e%90%ea%be%b8-%eb%a7%89%ed%9e%8c%eb%8b%a4%eb%a9%b4-%ea%b0%9c%ec%9d%b8%ed%86%b5%ea%b4%80%eb%b6%80%ed%98%b8%c2%b7%ec%98%81%eb%ac%b8/">통관 막히는 흔한 실수</a>)</li>
 <li style="line-height:1.8;"><strong>시가 그대로</strong> — 보내는 사람에게 물품의 실제 가치를 정확히 적어 달라고 하세요. 낮춰 적으면 나중에 저가신고로 더 곤란해질 수 있어요.</li>
 <li style="line-height:1.8;"><strong>수량 주의</strong> — 건강식품·화장품 등은 150달러 이하라도 자가사용 인정 수량이 정해져 있어요. 예를 들어 건강기능식품은 총 6병까지가 자가사용 기준이라, 선물이라도 여러 개를 몰아 받으면 초과분이 걸립니다.</li>
 <li style="line-height:1.8;"><strong>세금은 받는 사람 부담</strong> — 관세·부가세는 통상 수취인이 냅니다. 선물이라도 예외가 아니에요.</li>

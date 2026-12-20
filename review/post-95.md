@@ -1,78 +1,46 @@
 # [95] 통관 보류 통지를 받았을 때 — 사유 확인부터 소명·반송까지 전 과정
 
 - status: publish / date: 2026-08-07T21:20:00 / link: https://jaylog.co.kr/%ed%86%b5%ea%b4%80-%eb%b3%b4%eb%a5%98-%ed%86%b5%ec%a7%80%eb%a5%bc-%eb%b0%9b%ec%95%98%ec%9d%84-%eb%95%8c-%ec%82%ac%ec%9c%a0-%ed%99%95%ec%9d%b8%eb%b6%80%ed%84%b0-%ed%95%b4%ea%b2%b0-%eb%b0%98/
-- 글자수(공백제외): 3400 / h2: 8 / 표: 2 / 리스트: 4
-- 내부링크: 3 / 외부링크: 0 / 이미지: 4(alt 4)
+- 글자수(공백제외): 2682 / h2: 8 / 표: 1 / 리스트: 2
+- 내부링크: 12 / 외부링크: 1 / 이미지: 4(alt 4)
 - excerpt: 해외직구 통관 보류는 벌칙이 아니라 '확인 요청'입니다. 자주 나오는 보류 사유 4가지, 인보이스·결제내역·주문화면 소명법, 그래도 안 될 때의 반송 절차, 예방 습관까지 실제 사례와 함께 정리했습니다.
 
 ---
 
-<div class="geo-summary" style="margin:0 0 1.5em;padding:18px 20px;border-left:5px solid #c9a44a;background:#f7f4ec;border-radius:8px;font-size:17.5px;line-height:1.75;"><strong style="display:block;font-size:15px;color:#a9822f;letter-spacing:.02em;margin-bottom:4px;">📌 한눈 요약</strong>통관 보류는 처벌이 아니라 "확인이 필요하니 자료를 달라"는 세관의 요청입니다. 대표 사유는 가격 의심(저가신고)·품명 불명확·요건확인 대상·수취인 정보 불일치 네 가지이며, 대부분 인보이스·카드 결제내역·주문 화면 세 가지로 소명하면 2~5일 안에 풀립니다. 인증·검역 요건을 갖출 수 없는 품목은 소명으로 해결되지 않아 반송이나 폐기를 택하게 됩니다. 연락 순서는 특송업체 → 담당 세관입니다.</div>
-<!--jl-toc--><nav class="jl-toc" aria-label="목차" style="margin:0 0 1.8em;padding:16px 20px;border:1px solid #e3e6ec;border-radius:12px;background:#fff;"><p style="margin:0 0 6px;font-size:15px;font-weight:800;color:#1f2a44;">이 글의 목차</p><ol style="margin:0;padding-left:20px;font-size:15px;line-height:1.8;"><li style="margin:2px 0;"><a href="#sec-1" style="color:#2c4a8a;text-decoration:none;">보류는 흔한 일이다 — 직구가 늘며 확인 요청도 늘었다</a></li><li style="margin:2px 0;"><a href="#sec-2" style="color:#2c4a8a;text-decoration:none;">보류가 걸리는 대표 사유 4가지</a></li><li style="margin:2px 0;"><a href="#sec-3" style="color:#2c4a8a;text-decoration:none;">해결 절차 — 소명자료는 이렇게 낸다</a></li><li style="margin:2px 0;"><a href="#sec-4" style="color:#2c4a8a;text-decoration:none;">실제로 이렇게 풀린다 — 등산화 사례</a></li><li style="margin:2px 0;"><a href="#sec-5" style="color:#2c4a8a;text-decoration:none;">소명으로 안 풀리는 경우 — 남는 선택지는 둘</a></li><li style="margin:2px 0;"><a href="#sec-6" style="color:#2c4a8a;text-decoration:none;">보류를 아예 예방하는 주문 습관 3가지</a></li><li style="margin:2px 0;"><a href="#sec-7" style="color:#2c4a8a;text-decoration:none;">보류 통지를 받았을 때 오늘 할 일</a></li><li style="margin:2px 0;"><a href="#sec-8" style="color:#2c4a8a;text-decoration:none;">자주 묻는 질문</a></li></ol></nav><!--/jl-toc-->
-<p>"고객님의 물품이 통관 보류되었습니다." 이 문자를 받으면 가슴이 철렁합니다. 뭘 잘못 산 걸까, 벌금이 나오는 걸까 걱정부터 앞서지요. 하지만 통관 보류는 처벌이 아니라 <strong>"확인이 필요하니 자료를 달라"는 세관의 요청</strong>입니다. 요청에 제대로 답하면 대부분 며칠 안에 풀립니다. 무엇을 확인하겠다는 것인지, 어떻게 답해야 하는지를 2026년 기준으로 짚어 보겠습니다.</p>
-
-<h2 id="sec-1" class="wp-block-heading">보류는 흔한 일이다 — 직구가 늘며 확인 요청도 늘었다</h2>
-<p>보류 통지를 받으면 나만 걸린 것 같지만, 직구 자체가 폭증하면서 세관의 확인 요청도, 관련 상담도 함께 늘고 있습니다. 한국소비자원 국제거래 소비자상담 통계를 보면 흐름이 뚜렷합니다.</p>
-<figure class="wp-block-table"><table>
-<thead><tr><th>구분</th><th>2023년</th><th>2024년</th><th>증감</th></tr></thead>
-<tbody>
-<tr><td>국제거래 소비자상담 전체</td><td>19,418건</td><td>22,816건</td><td>+17.5%</td></tr>
-<tr><td>이 중 해외 직접구매(직구)</td><td>11,798건</td><td>14,720건</td><td>+24.8%</td></tr>
-<tr><td>구매·배송대행</td><td>7,218건</td><td>7,566건</td><td>+4.8%</td></tr>
-</tbody>
-</table><figcaption>출처: 한국소비자원 국제거래 소비자상담 통계(2024년 기준). 직구 상담이 전체의 64.5%로 가장 큰 비중을 차지.</figcaption></figure>
-<p>상담의 상당수는 배송·통관 단계에서 생깁니다. 즉 보류는 특별한 사고가 아니라 <strong>직구를 하다 보면 누구나 한 번쯤 겪는 절차</strong>에 가깝습니다. 그러니 겁먹기보다 사유를 정확히 파악하는 게 먼저입니다.</p>
-
-<h2 id="sec-2" class="wp-block-heading">보류가 걸리는 대표 사유 4가지</h2>
-<figure class="wp-block-table"><table>
-<thead><tr><th>사유</th><th>세관이 확인하려는 것</th><th>해결 열쇠</th></tr></thead>
-<tbody>
-<tr><td>가격 의심(저가신고)</td><td>신고가와 실제 결제액이 같은가</td><td>결제내역·주문화면 제출</td></tr>
-<tr><td>품명 불명확</td><td>'gift', 'sample'처럼 뭔지 알 수 없는 표기</td><td>상품 상세페이지·인보이스</td></tr>
-<tr><td>요건확인 대상</td><td>인증·검역이 필요한 품목인가 (전자제품·식품 등)</td><td>면제확인 신청 또는 요건 구비</td></tr>
-<tr><td>수취인 정보 불일치</td><td>통관부호 명의와 주문자가 같은 사람인가</td><td>정정 신고</td></tr>
-</tbody>
-</table></figure>
-<p>어느 사유인지는 특송업체 안내 문자나 유니패스 통관 내역에 표시됩니다. 사유를 모른 채 기다리기만 하는 것이 가장 나쁜 대응입니다. 사유를 알아야 낼 자료가 정해지기 때문입니다.</p>
-
-<h2 id="sec-3" class="wp-block-heading">해결 절차 — 소명자료는 이렇게 낸다</h2>
+<div class="geo-summary" style="margin:0 0 1.5em;padding:18px 20px;border-left:5px solid #c9a44a;background:#f7f4ec;border-radius:8px;font-size:17.5px;line-height:1.75;"><strong style="display:block;font-size:15px;color:#a9822f;letter-spacing:.02em;margin-bottom:4px;">한눈 요약</strong>통관 보류 문자가 오면 <strong>주문한 물건의 운송장 번호</strong>와 먼저 맞춰 보세요. 담당 특송사에 보류 사유와 회신 기한을 확인한 뒤, 가격 문제는 결제 자료로, 수취인 오류는 정보 정정으로 대응합니다.</div>
+<!--jl-toc--><nav class="jl-toc" aria-label="목차" style="margin:0 0 1.8em;padding:16px 20px;border:1px solid #e3e6ec;border-radius:12px;background:#fff;"><p style="margin:0 0 6px;font-size:15px;font-weight:800;color:#1f2a44;">이 글의 목차</p><ol style="margin:0;padding-left:20px;font-size:15px;line-height:1.8;"><li style="margin:2px 0;"><a href="#sec-1" style="color:#2c4a8a;text-decoration:none;">문자에 답장하기 전에 운송장부터 대조하세요</a></li><li style="margin:2px 0;"><a href="#sec-2" style="color:#2c4a8a;text-decoration:none;">보류 사유별로 첫 번째로 준비할 자료</a></li><li style="margin:2px 0;"><a href="#sec-3" style="color:#2c4a8a;text-decoration:none;">주문서와 카드 내역은 이렇게 맞춥니다</a></li><li style="margin:2px 0;"><a href="#sec-4" style="color:#2c4a8a;text-decoration:none;">등산화 가격은 120달러인데 카드에는 105달러가 찍혔다면</a></li><li style="margin:2px 0;"><a href="#sec-5" style="color:#2c4a8a;text-decoration:none;">가격을 증명해도 풀리지 않는 경우</a></li><li style="margin:2px 0;"><a href="#sec-6" style="color:#2c4a8a;text-decoration:none;">다음 주문을 위해 남겨 둘 기록</a></li><li style="margin:2px 0;"><a href="#sec-7" style="color:#2c4a8a;text-decoration:none;">서류를 보낸 뒤에도 조회 화면이 그대로라면</a></li><li style="margin:2px 0;"><a href="#sec-8" style="color:#2c4a8a;text-decoration:none;">자주 묻는 질문</a></li></ol></nav><!--/jl-toc-->
+<p>“서류를 보내라는데 뭘 보내야 하죠?” 통관이 멈췄다고 해서 카드 명세서부터 통째로 보낼 필요는 없습니다. 이름 한 글자가 다른 탓에 멈춘 건이라면 결제 내역을 아무리 보내도 해결되지 않으니까요.</p>
+<h2 id="sec-1" class="wp-block-heading">문자에 답장하기 전에 운송장부터 대조하세요</h2>
+<p>쇼핑몰의 주문 내역에서 해외 운송장 번호를 찾습니다. 그 번호로 <a href="https://jaylog.co.kr/%ec%9c%a0%eb%8b%88%ed%8c%a8%ec%8a%a4%eb%a1%9c-%ec%a7%81%ea%b5%ac-%ed%86%b5%ea%b4%80-%ec%83%81%ed%83%9c-%ec%a7%81%ec%a0%91-%ec%a1%b0%ed%9a%8c%ed%95%98%eb%8a%94-%eb%b2%95-%ec%9a%b4%ec%86%a1/">유니패스 화물 진행 정보</a>를 조회해 마지막 처리 단계와 처리 시각을 적어 두세요. 국내 배송용 송장 번호로는 검색되지 않을 수 있습니다.</p>
+<p>조회 화면에 ‘검사’나 ‘보류’만 뜨면 특송사 공식 홈페이지에서 고객센터 연락처를 찾아 문의하세요. 단순히 <a href="https://jaylog.co.kr/%ec%84%b8%ea%b4%80-%ea%b2%80%ec%82%ac-%eb%8c%80%ec%83%81%ec%9c%bc%eb%a1%9c-%ec%a7%80%ec%a0%95%eb%90%98%eb%8a%94-%ec%9d%b4%ec%9c%a0-5%ea%b0%80%ec%a7%80-2026%eb%85%84-%ea%b8%b0%ec%a4%80/">검사 대상으로 지정된 상태</a>와 구매자에게 추가 자료를 요청한 상태는 대처 방법이 다릅니다.</p>
+<div style="padding:18px 20px;margin:22px 0;border-left:4px solid #be913d;border-radius:5px;background:#fcf7ec;color:#24364b;line-height:1.75;"><strong style="display:block;margin-bottom:5px;">전화할 때 이 세 가지를 물어보세요</strong>“운송장 끝 네 자리가 ○○○○인 건입니다. 제가 회신해야 할 내용이 있나요? 어떤 서류를 어디로 보내면 되나요? 제출 기한과 보관료가 발생하는 시점도 알려 주세요.”</div>
+<h2 id="sec-2" class="wp-block-heading">보류 사유별로 첫 번째로 준비할 자료</h2>
+<figure class="wp-block-table" style="margin:24px 0;overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:15px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere;table-layout:fixed;"><caption style="caption-side:top;text-align:left;font-weight:700;color:#17344a;font-size:17px;padding:0 0 10px;">통관업체에서 들은 말에 따라 고르세요</caption><thead><tr><th scope="col" style="text-align:left;padding:12px 9px;border:1px solid #dce5e8;vertical-align:middle;color:#fff;background:#17344a;font-weight:700;">안내 내용</th><th scope="col" style="text-align:left;padding:12px 9px;border:1px solid #dce5e8;vertical-align:middle;color:#fff;background:#17344a;font-weight:700;">먼저 준비할 것</th></tr></thead><tbody><tr><th scope="row" style="text-align:left;padding:12px 9px;border:1px solid #dce5e8;vertical-align:middle;color:#165650;background:#edf6f3;font-weight:700;">“가격 확인이 필요합니다”</th><td style="text-align:left;padding:12px 9px;border:1px solid #dce5e8;vertical-align:middle;color:#233651;background:#ffffff;font-weight:400;">할인과 배송비가 나온 주문서, 실제 결제 내역</td></tr><tr><th scope="row" style="text-align:left;padding:12px 9px;border:1px solid #dce5e8;vertical-align:middle;color:#165650;background:#edf6f3;font-weight:700;">“품명이 불분명합니다”</th><td style="text-align:left;padding:12px 9px;border:1px solid #dce5e8;vertical-align:middle;color:#233651;background:#ffffff;font-weight:400;">상품명과 용도, 모델명이 보이는 상세 페이지</td></tr><tr><th scope="row" style="text-align:left;padding:12px 9px;border:1px solid #dce5e8;vertical-align:middle;color:#165650;background:#edf6f3;font-weight:700;">“수입 요건을 확인합니다”</th><td style="text-align:left;padding:12px 9px;border:1px solid #dce5e8;vertical-align:middle;color:#233651;background:#ffffff;font-weight:400;">제품 라벨과 성분표 또는 모델명, 수량</td></tr><tr><th scope="row" style="text-align:left;padding:12px 9px;border:1px solid #dce5e8;vertical-align:middle;color:#165650;background:#edf6f3;font-weight:700;">“수취인 정보가 다릅니다”</th><td style="text-align:left;padding:12px 9px;border:1px solid #dce5e8;vertical-align:middle;color:#233651;background:#ffffff;font-weight:400;">주문서와 유니패스 등록 정보를 비교해 틀린 항목 확인</td></tr></tbody></table></figure>
+<p>주문서에 적힌 사람이 실제 수취인과 다르다면 <a href="https://jaylog.co.kr/gaein-tonggwan-code-issue-theft-check/">개인통관고유부호 등록 정보</a>도 확인하세요. 쇼핑몰에서 주소만 수정해도 이미 제출된 통관 자료에는 반영되지 않을 수 있습니다.</p>
+<h2 id="sec-3" class="wp-block-heading">주문서와 카드 내역은 이렇게 맞춥니다</h2>
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/customs-hold-guide-body.jpg" alt="통관 보류 소명을 위해 준비한 인보이스와 결제내역, 주문내역 서류들"/></figure>
-<p>연락 순서는 <strong>특송업체 → 담당 세관</strong>입니다. 특송업체가 통관을 대행하고 있으므로, 대부분은 특송업체가 "이 서류를 보내 달라"고 알려주고 세관에 대신 제출해 줍니다. 준비할 것은 보통 세 가지입니다.</p>
-<ul>
-<li><strong>인보이스</strong> — 판매자가 발행한 거래명세서 (쇼핑몰 주문내역으로 갈음되는 경우가 많음)</li>
-<li><strong>결제 내역</strong> — 카드 승인 문자, 카드사 앱 캡처 등 실제 낸 금액 증빙</li>
-<li><strong>주문 화면</strong> — 상품명·수량·가격이 보이는 캡처</li>
-</ul>
-<p>자료가 맞으면 통상 2~5일 안에 보류가 해제됩니다. 검사로 이어지는 경우가 궁금하다면 <a href="https://jaylog.co.kr/?p=41">세관 검사 대상으로 지정되는 이유 5가지</a>를, 지연 자체가 문제라면 <a href="https://jaylog.co.kr/?p=92">통관이 멈추는 원인과 대처법</a>을 함께 참고하세요.</p>
-
-<h2 id="sec-4" class="wp-block-heading">실제로 이렇게 풀린다 — 등산화 사례</h2>
+<p>주문서에는 주문번호, 상품명, 수량, 할인 금액, 최종 결제액이 보여야 합니다. 판매자가 발행한 인보이스가 있다면 주문서와 금액이 같은지도 보세요.</p>
+<p>카드 내역에서는 결제일, 가맹점, 통화, 금액이 보이도록 해당 거래만 골라 냅니다. 다른 거래와 카드번호 전체는 가리고, 제출처는 배송사나 담당 관세사에게 직접 물어보세요. 문자에 담긴 링크가 의심스러우면 <a href="https://jaylog.co.kr/%ea%b4%80%ec%84%b8-%eb%82%b4%eb%9d%bc%eb%8a%94-%eb%ac%b8%ec%9e%90-%ec%a7%84%ec%a7%9c%ec%9d%b8%ec%a7%80-%ed%99%95%ec%9d%b8%ed%95%98%ea%b3%a0-%ec%95%88%ec%a0%84%ed%95%98%ea%b2%8c-%eb%82%a9%eb%b6%80/">관세 사칭 문자 확인법</a>을 먼저 보세요.</p>
+<h2 id="sec-4" class="wp-block-heading">등산화 가격은 120달러인데 카드에는 105달러가 찍혔다면</h2>
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/customs-hold-guide-body2.jpg" alt="통관 보류 소명을 위해 준비한 인보이스와 결제내역, 주문내역 서류들"/></figure>
-<p>미국 사이트에서 25만 원짜리 등산화를 샀는데, 판매자가 인보이스에 'shoes $50'라고만 적어 보냈다고 해 보겠습니다. 세관은 신고가가 실제 결제액과 너무 차이 난다며 보류를 겁니다. 구매자가 카드 승인 문자와 주문 화면을 특송업체에 보내면, 세관은 실제 결제액(25만 원)을 과세가격으로 잡아 세금을 매기고 며칠 안에 통관을 풀어 줍니다.</p>
-<p>여기서 교훈은 두 가지입니다. 판매자의 엉터리 신고는 <strong>내 잘못이 아니어도 내 시간을 뺏는다</strong>는 것, 그리고 <strong>실제 결제 증빙만 있으면 결국 풀린다</strong>는 것입니다. 오히려 신고가를 지나치게 낮게 적어 주는 판매자가 통관을 더 자주 막습니다.</p>
-
-<h2 id="sec-5" class="wp-block-heading">소명으로 안 풀리는 경우 — 남는 선택지는 둘</h2>
-<p>요건확인 대상인데 요건을 갖출 수 없는 경우(예: 전파인증 없는 전자제품 2대째, 반입 제한 성분이 든 식품)는 소명으로 해결되지 않습니다. 이때는 다음 둘 중 하나입니다.</p>
-<ul>
-<li><strong>반송</strong> — 판매자에게 되돌려 보내고 환불을 협의. 배송비는 대개 구매자 부담이라, 물건값이 크지 않으면 실익이 적을 수 있습니다.</li>
-<li><strong>폐기</strong> — 세관 관리하에 폐기. 반송비를 들일 가치가 없을 때 선택합니다.</li>
-</ul>
-<p>억울한 세금이 문제라면 이의신청 절차도 있지만, 소액 직구에서는 반송이 현실적인 경우가 많습니다. 그래서 애초에 '요건 걸릴 품목인지'를 사기 전에 아는 것이 가장 좋은 대비입니다.</p>
-
-<h2 id="sec-6" class="wp-block-heading">보류를 아예 예방하는 주문 습관 3가지</h2>
+<p>예를 들어 신발값 120달러에 판매자 쿠폰 20달러를 쓰고 배송비 5달러를 냈다고 해 볼게요. 카드에는 105달러만 찍힙니다. 상품 화면만 보내면 담당자는 15달러가 왜 차이 나는지 알 수 없습니다.</p>
+<div style="padding:18px 20px;margin:22px 0;border-left:4px solid #be913d;border-radius:5px;background:#fcf7ec;color:#24364b;line-height:1.75;"><strong style="display:block;margin-bottom:5px;">소명 메일에 적을 예시</strong>“등산화 1켤레를 주문했습니다. 상품가 120달러에서 판매자 쿠폰 20달러를 빼고 배송비 5달러를 더해 총 105달러를 결제했습니다. 할인 내역이 표시된 주문서와 카드 승인 내역을 첨부합니다.”</div>
+<p>이 산식은 실제로 낸 돈을 설명하기 위한 예입니다. 세관이 어떤 할인을 인정하는지, 운임을 어디까지 포함하는지에 따라 세관에서 인정하는 가격은 달라질 수 있습니다.</p>
+<h2 id="sec-5" class="wp-block-heading">가격을 증명해도 풀리지 않는 경우</h2>
+<p>영양제의 반입 제한 성분이나 전자기기의 인증 요건이 문제라면 결제액을 입증해도 추가 절차가 남습니다. <a href="https://jaylog.co.kr/%ea%b1%b4%ea%b0%95%ea%b8%b0%eb%8a%a5%ec%8b%9d%ed%92%88-%ec%a7%81%ea%b5%ac-6%eb%b3%91-%ea%b7%9c%ec%a0%95-%ec%b4%88%ea%b3%bc%ed%95%98%eb%a9%b4-%ec%96%b4%eb%96%bb%ea%b2%8c-%eb%90%a0%ea%b9%8c/">영양제의 수량·성분</a>이나 <a href="https://jaylog.co.kr/%ec%a0%84%ec%9e%90%ec%a0%9c%ed%92%88-%ec%a7%81%ea%b5%ac%ec%99%80-%ec%a0%84%ed%8c%8c%ec%9d%b8%ec%a6%9dkc-1%ec%9d%b8-1%eb%8c%80-%eb%a9%b4%ec%a0%9c-%ec%a1%b0%ea%b1%b4/">전자제품의 모델별 면제 조건</a>을 확인하고 통관업체에 필요한 자료를 문의하세요.</p>
+<p>반송을 결정하기 전에 판매자에게 반품 승인 번호와 반송 주소를 받습니다. 특송사에는 부분 반송 가능 여부와 비용을 확인하세요. 판매자가 환불해 줄 금액보다 반송비와 보관료가 크면 폐기 가능 여부와 비용도 비교해 보세요. 처리 방법은 세관과 협의해야 합니다.</p>
+<h2 id="sec-6" class="wp-block-heading">다음 주문을 위해 남겨 둘 기록</h2>
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/customs-hold-guide-body3.jpg" alt="통관 보류 소명을 위해 준비한 인보이스와 결제내역, 주문내역 서류들"/></figure>
-<ul>
-<li><strong>주문자와 통관부호 명의를 일치</strong>시킬 것 — 가족 부호로 대신 사면 이름이 달라 보류되기 쉽습니다.</li>
-<li><strong>목록통관 배제 품목인지 미리 확인</strong>할 것 — 건강기능식품·의약품 등은 정식 신고가 필요합니다. 이 구분은 <a href="https://jaylog.co.kr/?p=23">목록통관 vs 일반통관 차이</a>에 정리해 뒀습니다.</li>
-<li><strong>지나치게 싼 신고가를 제안하는 판매자는 피할 것</strong> — 세관이 가장 먼저 의심하는 것이 바로 그 '너무 싼 신고가'입니다.</li>
-</ul>
-
-<h2 id="sec-7" class="wp-block-heading">보류 통지를 받았을 때 오늘 할 일</h2>
+<p>할인 기간이 지나면 상품 페이지의 가격이 바뀝니다. 주문 직후 쿠폰 적용 내역과 최종 결제 화면을 한 번 저장해 두면 나중에 당시 가격을 설명하기가 수월합니다. 판매자가 낮은 금액으로 적어 주겠다고 해도 실제 거래 금액대로 신고해 달라고 하세요.</p>
+<h2 id="sec-7" class="wp-block-heading">서류를 보낸 뒤에도 조회 화면이 그대로라면</h2>
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/customs-hold-guide-body4.jpg" alt="통관 보류 소명을 위해 준비한 인보이스와 결제내역, 주문내역 서류들"/></figure>
-<p>정리하자면 순서는 이렇습니다. 먼저 문자나 유니패스에서 <strong>사유를 확인</strong>합니다. 가격·품명 문제라면 인보이스·결제내역·주문화면을 특송업체에 보냅니다. 요건 문제라면 인증·검역을 갖출 수 있는지 판단하고, 어려우면 반송·폐기를 결정합니다. 수취인 불일치라면 통관부호를 정정 신고합니다. 겁먹고 방치하는 것만 피하면, 보류는 대부분 며칠 안에 마무리되는 절차입니다.</p>
+<p>같은 자료를 다시 보내기 전에 담당자가 파일을 받았는지 먼저 확인하세요. 발송 시각과 파일명을 알려 주고, 보완할 서류가 남았는지 물어보면 됩니다. 보류가 풀리는 날짜는 검사 여부와 추가 확인에 따라 달라집니다.</p>
+<p>아직 보류 연락을 받은 적이 없고 조회 기록만 멈췄다면 <a href="https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%eb%ac%bc%ea%b1%b4%ec%9d%b4-%ed%86%b5%ea%b4%80%ec%a4%91%ec%97%90%ec%84%9c-%eb%a9%88%ec%b7%84%ec%9d%84-%eb%95%8c-%ec%a7%80%ec%97%b0-%ec%9b%90%ec%9d%b8-5%ea%b0%80/">배송 지연 단계별 확인 방법</a>부터 보시는 편이 빠릅니다.</p>
+<p><em>개별 건의 처리 상태는 담당 통관업체에, 제도 관련 문의는 <a href="https://www.customs.go.kr/">관세청</a> 상담센터 125에 확인하세요.</em></p>
+<div style="margin:24px 0;padding:15px 18px;border:1px solid #dce7e7;border-radius:10px;background:#f5f9f9;font-size:16px;line-height:1.7;"><strong style="color:#205551;">함께 보면 좋은 글</strong><ul style="margin:6px 0 0;padding-left:20px;"><li style="margin:5px 0;"><a href="https://jaylog.co.kr/list-vs-general-customs/">목록통관에서 수입신고로 바뀌는 이유</a></li></ul></div>
 <h2 id="sec-8" class="wp-block-heading">자주 묻는 질문</h2>
-<p><strong>Q. 통관 보류가 걸리면 벌금이나 처벌을 받나요?</strong><br>아닙니다. 보류는 세관이 신고 내용을 확인하려고 물품을 잠시 잡아 두는 절차이지 처벌이 아닙니다. 요청하는 자료를 제출하면 대부분 며칠 안에 해제됩니다. 다만 일부러 가격을 낮춰 신고한 정황이 확인되면 그건 별개의 문제가 됩니다.</p>
-<p><strong>Q. 소명자료로 무엇을 내면 되나요?</strong><br>보통 세 가지면 충분합니다. 판매자가 발행한 인보이스(쇼핑몰 주문내역으로 갈음되는 경우 많음), 카드 승인 문자나 카드사 앱 캡처 같은 실제 결제 증빙, 그리고 상품명·수량·가격이 보이는 주문 화면 캡처입니다. 특송업체에 전달하면 세관에 대신 제출해 줍니다.</p>
-<p><strong>Q. 소명해도 통관이 안 되면 어떻게 하나요?</strong><br>인증이나 검역 요건을 갖출 수 없는 품목(인증 없는 전자제품, 반입 제한 성분이 든 식품 등)은 소명으로 풀리지 않습니다. 이때는 판매자에게 되돌려 보내는 반송(환불 협의)이나 폐기 중에 선택해야 하며, 비용은 원칙적으로 구매자가 부담합니다.</p>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"통관 보류가 걸리면 벌금이나 처벌을 받나요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. 보류는 세관이 신고 내용을 확인하려고 물품을 잠시 잡아 두는 절차이지 처벌이 아닙니다. 요청하는 자료를 제출하면 대부분 며칠 안에 해제됩니다. 다만 일부러 가격을 낮춰 신고한 정황이 확인되면 그건 별개의 문제가 됩니다."}},{"@type":"Question","name":"소명자료로 무엇을 내면 되나요?","acceptedAnswer":{"@type":"Answer","text":"보통 세 가지면 충분합니다. 판매자가 발행한 인보이스(쇼핑몰 주문내역으로 갈음되는 경우 많음), 카드 승인 문자나 카드사 앱 캡처 같은 실제 결제 증빙, 그리고 상품명·수량·가격이 보이는 주문 화면 캡처입니다. 특송업체에 전달하면 세관에 대신 제출해 줍니다."}},{"@type":"Question","name":"소명해도 통관이 안 되면 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"인증이나 검역 요건을 갖출 수 없는 품목(인증 없는 전자제품, 반입 제한 성분이 든 식품 등)은 소명으로 풀리지 않습니다. 이때는 판매자에게 되돌려 보내는 반송(환불 협의)이나 폐기 중에 선택해야 하며, 비용은 원칙적으로 구매자가 부담합니다."}}]}</script>
-<p><em>본 글은 일반 정보 제공 목적이며, 개별 사안은 관세청(국번없이 125) 또는 관세사 확인이 필요합니다.</em></p>
+<p><strong>Q. 통관 보류 문자가 오면 벌금이 나온 건가요?</strong><br>보류만으로 벌금 부과 여부를 알 수 없습니다. 공식 조회 기록과 실제 요청 사항을 먼저 확인하세요.</p>
+<p><strong>Q. 통관 보류가 며칠 만에 풀리나요?</strong><br>보류 사유와 검사 여부에 따라 달라집니다. 서류를 제출했다면 접수 여부, 추가 요청, 다음 확인 시점을 담당자에게 물어보세요.</p>
+<p><strong>Q. 서류를 냈는데 반송하라고 하면 어떻게 하나요?</strong><br>충족하지 못한 수입 요건과 일부 반송 가능 여부를 확인하세요. 판매자의 환불 조건, 반송비, 보관료를 확인하고 담당 업체와 처리 방법을 협의하세요.</p>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"통관 보류 문자가 오면 벌금이 나온 건가요?","acceptedAnswer":{"@type":"Answer","text":"보류만으로 벌금 부과 여부를 알 수 없습니다. 공식 조회 기록과 실제 요청 사항을 먼저 확인하세요."}},{"@type":"Question","name":"통관 보류가 며칠 만에 풀리나요?","acceptedAnswer":{"@type":"Answer","text":"보류 사유와 검사 여부에 따라 달라집니다. 서류를 제출했다면 접수 여부, 추가 요청, 다음 확인 시점을 담당자에게 물어보세요."}},{"@type":"Question","name":"서류를 냈는데 반송하라고 하면 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"충족하지 못한 수입 요건과 일부 반송 가능 여부를 확인하세요. 판매자의 환불 조건, 반송비, 보관료를 확인하고 담당 업체와 처리 방법을 협의하세요."}}]}</script>
 <!--jl-editor--><aside class="jl-editor" style="margin:2.4em 0 0;padding:20px 22px;border:1px solid #e3e6ec;border-radius:14px;background:#f8f9fb;line-height:1.75;"><p style="margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.04em;color:#6b7385;">이 글을 정리한 사람</p><p style="margin:0 0 8px;font-size:17px;font-weight:800;color:#1f2a44;"><a href="https://jaylog.co.kr/editor/" style="color:#1f2a44;text-decoration:none;">제이</a> <span style="font-size:14px;font-weight:600;color:#6b7385;">· 제이로그 운영자</span></p><p style="margin:0 0 10px;font-size:15px;color:#3a4150;">해외직구·통관 규정을 처음 직구하는 분도 따라올 수 있게 풀어 씁니다. 관세율·면세 기준 같은 수치는 관세청과 법령 등 공식 자료로 확인하고, 글 안에 출처를 함께 적습니다.</p><p style="margin:0 0 10px;font-size:14px;"><a href="https://jaylog.co.kr/editor/" style="color:#2c4a8a;font-weight:700;">운영자 소개</a> · <a href="https://jaylog.co.kr/editorial-policy/" style="color:#2c4a8a;font-weight:700;">편집 원칙</a> · <a href="https://jaylog.co.kr/contact/" style="color:#2c4a8a;font-weight:700;">틀린 내용 제보하기</a></p><p style="margin:0;font-size:13px;color:#7a8191;">규정이 바뀌거나 오류가 확인되면 본문을 고치고 수정일을 갱신합니다.</p></aside><!--/jl-editor-->

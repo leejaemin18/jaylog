@@ -2,7 +2,7 @@
 
 - status: publish / date: 2026-08-22T09:06:55 / link: https://jaylog.co.kr/%ed%94%bc%ea%b7%9c%ec%96%b4%c2%b7%ed%94%84%eb%9d%bc%eb%aa%a8%eb%8d%b8%c2%b7%ea%b5%bf%ec%a6%88-%ec%a7%81%ea%b5%ac-%ea%b4%80%ec%84%b8-110%eb%a7%8c%ec%9b%90%ec%a7%9c%eb%a6%ac-%ec%8b%a4%ec%a0%9c/
 - 글자수(공백제외): 2872 / h2: 6 / 표: 3 / 리스트: 1
-- 내부링크: 3 / 외부링크: 0 / 이미지: 4(alt 4)
+- 내부링크: 7 / 외부링크: 0 / 이미지: 4(alt 4)
 - excerpt: 피규어·프라모델·굿즈는 완구로 분류돼 관세 8%가 붙습니다. 타오바오 110만원 피규어 실제 사례로 세금이 얼마 나오는지, 여러 개 살 때 합산과세와 중고 굿즈 과세 기준까지 계산해 정리했습니다.
 
 ---
@@ -23,7 +23,7 @@
 <tr><td><strong>총 세금</strong></td><td><strong>약 206,800원</strong></td></tr>
 </tbody>
 </table>
-<p>즉 110만 원짜리 피규어에는 <strong>약 20만 원</strong>의 세금이 붙습니다. 여기에 국제배송비나 구매대행 수수료가 과세가격에 포함되면 조금 더 올라갈 수 있습니다. 참고로 이건 구매대행으로 사도 마찬가지예요. 개인이 쓸 물건이면 구매자 명의로 통관돼 세금은 구매자가 냅니다(<a href="https://jaylog.co.kr/?p=330">구매대행 관세는 누가 내나</a>).</p>
+<p>즉 110만 원짜리 피규어에는 <strong>약 20만 원</strong>의 세금이 붙습니다. 여기에 국제배송비나 구매대행 수수료가 과세가격에 포함되면 조금 더 올라갈 수 있습니다. 참고로 이건 구매대행으로 사도 마찬가지예요. 개인이 쓸 물건이면 구매자 명의로 통관돼 세금은 구매자가 냅니다(<a href="https://jaylog.co.kr/%ea%b5%ac%eb%a7%a4%eb%8c%80%ed%96%89%ec%9c%bc%eb%a1%9c-%ec%82%ac%eb%a9%b4-%ea%b4%80%ec%84%b8%eb%8a%94-%eb%88%84%ea%b0%80-%eb%82%bc%ea%b9%8c-%ec%a7%81%ec%a0%91-%ec%a7%81%ea%b5%ac%ec%99%80/">구매대행 관세는 누가 내나</a>).</p>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/figure-hobby-goods-import-tax-body.jpg" alt="진열된 피규어들 옆에서 계산기로 직구 세금을 계산하는 모습"/></figure>
 
@@ -53,13 +53,13 @@
 
 <h2 id="sec-3" class="wp-block-heading">사례 2. 낱개로 여러 개 사면 세금을 피할 수 있을까</h2>
 <p>"한 번에 20만 원어치를 3만 원짜리 7개로 쪼개서 주문하면 면세 아닌가요?" 안타깝지만 아닙니다. <strong>같은 날 같은 판매자</strong>에게서 산 물건은 하나로 합쳐서 과세하기 때문입니다. 굿즈나 뱃지처럼 작은 걸 여러 개 담으면 오히려 합산돼 면세선을 넘기기 쉽습니다.</p>
-<p>합산을 피하려면 주문 날짜나 판매자를 나눠야 하는데, 그러면 배송비가 각각 붙어 배보다 배꼽이 되기도 합니다. 합산과세의 정확한 기준은 <a href="https://jaylog.co.kr/?p=696">합산과세 정리</a>에 따로 담아 뒀습니다.</p>
+<p>합산을 피하려면 주문 날짜나 판매자를 나눠야 하는데, 그러면 배송비가 각각 붙어 배보다 배꼽이 되기도 합니다. 합산과세의 정확한 기준은 <a href="https://jaylog.co.kr/%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%ed%95%a9%ec%82%b0%ea%b3%bc%ec%84%b8-%ec%97%ac%eb%9f%ac-%ea%b0%9c-%eb%82%98%eb%88%a0-%ec%82%ac%eb%a9%b4-%ea%b4%80%ec%84%b8-%ec%95%88-%eb%82%bc%ea%b9%8c/">합산과세 정리</a>에 따로 담아 뒀습니다.</p>
 
 <figure class="wp-block-image size-large"><img src="https://jaylog.co.kr/wp-content/uploads/2026/09/figure-hobby-goods-import-tax-body3.jpg" alt="진열된 피규어들 옆에서 계산기로 직구 세금을 계산하는 모습"/></figure>
 
 <h2 id="sec-4" class="wp-block-heading">사례 3. 중고 굿즈·프리미엄 웃돈은 어떤 금액으로 잡히나</h2>
 <p>한정판 피규어가 매진돼 중고로 웃돈을 주고 사는 경우도 많습니다. 이때 과세 기준은 정가가 아니라 <strong>실제로 지불한 금액</strong>입니다. 정가 3만 원짜리를 프리미엄 붙여 8만 원에 샀다면 8만 원이 과세가격이 됩니다.</p>
-<p>메루카리·야후옥션 같은 일본 중고 플랫폼에서 사는 굿즈도 같은 원리로, 결제한 금액 기준으로 세금을 매깁니다. 면세선은 어느 나라에서 오느냐로 갈립니다(<a href="https://jaylog.co.kr/?p=19">해외직구 관세 면제 기준</a>).</p>
+<p>메루카리·야후옥션 같은 일본 중고 플랫폼에서 사는 굿즈도 같은 원리로, 결제한 금액 기준으로 세금을 매깁니다. 면세선은 어느 나라에서 오느냐로 갈립니다(<a href="https://jaylog.co.kr/jikgu-customs-exemption-150-200/">해외직구 관세 면제 기준</a>).</p>
 
 <div style="border:2px solid #c9a44a;border-radius:8px;padding:14px 18px;margin:1.6em 0;background:#fbfaf6;font-size:16px;">
 <strong>핵심 한 줄</strong> — 피규어·프라모델·굿즈는 <strong>완구라서 관세 8% + 부가세 10%</strong>. 과세가격은 정가가 아니라 <strong>실제 결제액</strong>이고, 같은 날·같은 판매자 주문은 <strong>합산</strong>됩니다.

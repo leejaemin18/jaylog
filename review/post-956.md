@@ -1,8 +1,8 @@
 # [956] 가전 직구 3대 함정 — KC 인증·220V·A/S 안 되는 이유
 
 - status: publish / date: 2026-09-16T10:00:51 / link: https://jaylog.co.kr/%ea%b0%80%ec%a0%84-%ec%a7%81%ea%b5%ac-3%eb%8c%80-%ed%95%a8%ec%a0%95-kc-%ec%9d%b8%ec%a6%9d%c2%b7220v%c2%b7a-s-%ec%95%88-%eb%90%98%eb%8a%94-%ec%9d%b4%ec%9c%a0/
-- 글자수(공백제외): 4102 / h2: 6 / 표: 2 / 리스트: 3
-- 내부링크: 2 / 외부링크: 2 / 이미지: 4(alt 4)
+- 글자수(공백제외): 4145 / h2: 6 / 표: 2 / 리스트: 4
+- 내부링크: 8 / 외부링크: 2 / 이미지: 4(alt 4)
 - excerpt: 싸다고 산 해외직구 가전이 통관에서 막히거나, 켜지지 않거나, 고장 나도 고칠 데가 없는 경우가 많다. KC 인증·전압(220V)·A/S 세 가지 함정과 사기 전 확인법을 정리했다.
 
 ---
@@ -75,9 +75,10 @@
 <li><strong>인증</strong> — 무선·전기제품이면 같은 모델 1대만(자가사용) 들여오는지. 2대 이상은 통관 보류 위험.</li>
 <li><strong>A/S</strong> — 국제 보증이 되는지, 안 되면 고장 시 포기할 수 있는 가격인지.</li>
 </ul>
-<p>전자제품의 전파인증(1인 1대 면제) 규정은 <a href="https://jaylog.co.kr/?p=44">전자제품 직구와 전파인증</a>에, 안마의자·마사지기 같은 전기용품 인증은 <a href="https://jaylog.co.kr/?p=58">안마의자 직구 관세와 전기용품 인증</a>에 자세히 정리해 뒀어요. 싼 가격에 혹하기 전에 인증·전압·A/S 이 세 가지부터 확인하면, 직구 가전도 얼마든지 똑똑하게 살 수 있습니다. 반대로 이 셋 중 하나라도 걸린다면, 조금 비싸도 국내 정식 제품을 사는 게 오히려 돈과 시간을 아끼는 길입니다.</p>
+<p>전자제품의 전파인증(1인 1대 면제) 규정은 <a href="https://jaylog.co.kr/%ec%a0%84%ec%9e%90%ec%a0%9c%ed%92%88-%ec%a7%81%ea%b5%ac%ec%99%80-%ec%a0%84%ed%8c%8c%ec%9d%b8%ec%a6%9dkc-1%ec%9d%b8-1%eb%8c%80-%eb%a9%b4%ec%a0%9c-%ec%a1%b0%ea%b1%b4/">전자제품 직구와 전파인증</a>에, 안마의자·마사지기 같은 전기용품 인증은 <a href="https://jaylog.co.kr/%ec%95%88%eb%a7%88%ec%9d%98%ec%9e%90%c2%b7%eb%a7%88%ec%82%ac%ec%a7%80%ea%b1%b4-%ed%95%b4%ec%99%b8%ec%a7%81%ea%b5%ac-%ea%b4%80%ec%84%b8%ec%99%80-%ec%a0%84%ea%b8%b0%ec%9a%a9%ed%92%88-%ec%9d%b8%ec%a6%9d/">안마의자 직구 관세와 전기용품 인증</a>에 자세히 정리해 뒀어요. 싼 가격에 혹하기 전에 인증·전압·A/S 이 세 가지부터 확인하면, 직구 가전도 얼마든지 똑똑하게 살 수 있습니다. 반대로 이 셋 중 하나라도 걸린다면, 조금 비싸도 국내 정식 제품을 사는 게 오히려 돈과 시간을 아끼는 길입니다.</p>
 
 <p><em>이 글은 2026년 기준 일반 정보이며, 인증 면제 범위와 통관 요건은 품목·모델에 따라 다릅니다. 정확한 내용은 <a href="https://www.rra.go.kr" target="_blank" rel="noopener">국립전파연구원</a> 또는 <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a>(국번없이 125)에 확인하시기 바랍니다.</em></p>
+<div style="margin:24px 0;padding:15px 18px;border:1px solid #dce7e7;border-radius:10px;background:#f5f9f9;font-size:16px;line-height:1.7;"><strong style="color:#205551;">함께 보면 좋은 글</strong><ul style="margin:6px 0 0;padding-left:20px;"><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ed%94%8c%ec%8a%a45%c2%b7%eb%8b%8c%ed%85%90%eb%8f%84-%ec%8a%a4%ec%9c%84%ec%b9%98-%ec%a7%81%ea%b5%ac-%ec%84%b8%ea%b8%88%eb%b3%b4%eb%8b%a4-%eb%ac%b4%ec%84%9c%ec%9a%b4-%ec%a0%84%ed%8c%8c%ec%9d%b8/">게임기 두 대를 주문할 때 생기는 인증 문제</a></li><li style="margin:5px 0;"><a href="https://jaylog.co.kr/%ec%bb%b4%ed%93%a8%ed%84%b0-%eb%b6%80%ed%92%88-%ec%a7%81%ea%b5%ac-%ea%b4%80%ec%84%b8-%ea%b7%b8%eb%9e%98%ed%94%bd%ec%b9%b4%eb%93%9c%c2%b7%eb%aa%a8%eb%8b%88%ed%84%b0%c2%b7%ed%82%a4%eb%b3%b4/">완제품 대신 컴퓨터 부품을 수입할 때 드는 세금</a></li></ul></div>
 <h2 id="sec-6" class="wp-block-heading">자주 묻는 질문</h2>
 <p><strong>Q. 직구 가전도 KC 인증이 꼭 있어야 하나요?</strong><br>개인이 자가사용으로 1대를 들여올 때는 전파인증(적합성평가)이 면제되는 경우가 많습니다. 다만 같은 모델을 2대 이상 들여오면 면제가 안 돼 통관이 보류될 수 있고, 판매 목적이면 정식 인증이 필요합니다.</p>
 <p><strong>Q. 미국에서 산 가전을 한국에서 그냥 쓸 수 있나요?</strong><br>전압이 다릅니다. 미국은 120V, 한국은 220V라 변압기(다운 트랜스)가 있어야 하고, 히터·모터가 든 고출력 제품은 변압기 용량도 넉넉해야 합니다. 주파수까지 다른 제품(모터·타이머류)은 변압기를 써도 성능이 떨어질 수 있습니다.</p>
