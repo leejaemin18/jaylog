@@ -304,6 +304,8 @@ def step_nav():
 
 def step_verify():
     """렌더 결과 점검(읽기 전용): 동적 글목록 블록·목차·편집자 박스·메뉴가 실제로 출력되는지."""
+    from index_health import audit
+    audit(all_posts("id,link"), log)
     def get(url):
         req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 jaylog-verify"})
         with urllib.request.urlopen(req, timeout=60) as r:
