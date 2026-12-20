@@ -17,6 +17,7 @@ class LinksTest(unittest.TestCase):
         expected = raw.replace("?p=23#", "list/#").replace("/?page_id=7", SITE + "info/")
         self.assertEqual(resolve_links(raw, wp), expected)
         self.assertEqual(internal_count(expected), 2)
+        self.assertEqual(resolve_links('«a href="/?p=23"»', wp), f'«a href="{SITE}list/"»')
         self.assertEqual(resolve_links(expected, self.fail), expected)
 
     def test_unpublished_or_wrong_host(self):

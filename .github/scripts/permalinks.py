@@ -1,11 +1,11 @@
-"""Resolve WordPress shortlinks in anchors only, before writing content."""
+"""Resolve WP shortlinks in anchors (including «a ...» templates in the customs wizard)."""
 import html
 import re
 from urllib.parse import urlsplit
 
 SITE = "https://jaylog.co.kr/"
 SHORT = re.compile(
-    r"""(<a\b[^>]*?\shref\s*=\s*)(["'])(?:https://jaylog\.co\.kr)?/\?(p|page_id)=(\d+)(#[^"'<>]*)?\2""",
+    r"""([<«]a\b[^>»]*?\shref\s*=\s*)(["'])(?:https://jaylog\.co\.kr)?/\?(p|page_id)=(\d+)(#[^"'<>]*)?\2""",
     re.I,
 )
 

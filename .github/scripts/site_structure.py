@@ -319,7 +319,7 @@ def step_page_links():
             continue
         if not DRY:
             os.makedirs("review/backup-structure", exist_ok=True)
-            with open(f"review/backup-structure/page-{pid}.html", "w", encoding="utf-8") as f:
+            with open(f"review/backup-structure/page-{pid}-{datetime.datetime.now():%Y%m%d%H%M%S}.html", "w", encoding="utf-8") as f:
                 f.write(old)
             result = wp(f"/pages/{pid}", "POST", {"content": new})
             if result["content"]["raw"].strip() != new.strip():
