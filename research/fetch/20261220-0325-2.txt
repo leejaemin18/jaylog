@@ -1,0 +1,4 @@
+URL: https://unipass.customs.go.kr/csp/persIndex.do
+가져온 시각(UTC): 20261220-0325
+
+가져오기 실패: <urlopen error timed out>

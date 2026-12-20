@@ -1,0 +1,4 @@
+URL: https://www.customs.go.kr/kcs/ad/tax/ItemTaxCalculation.do
+가져온 시각(UTC): 20261220-0325
+
+가져오기 실패: <urlopen error timed out>
