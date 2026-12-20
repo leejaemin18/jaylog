@@ -1,0 +1,68 @@
+<p>해외직구를 하다 보면 가장 먼저 궁금한 것이 "이거 세금 얼마나 나올까?"입니다. 아래 계산기에 물품 가격·배송비·환율만 넣으면 예상 관세와 부가세를 바로 보여드립니다. 발송 국가와 품목만 정확히 고르면 됩니다. (2026년 기준)</p>
+<!--jaylog-tax-calc-->
+<div id="jaylog-calc" data-preset="0" style="max-width:640px;margin:2em auto;padding:26px 22px;border-radius:16px;background:#16233f;color:#f5f0e6;border:1px solid #c9a44a;box-shadow:0 10px 30px rgba(0,0,0,.28);font-size:16px;line-height:1.7;"><style>#jaylog-calc label{font-size:13px;font-weight:600;color:#cfc6b3;display:block}#jaylog-calc select,#jaylog-calc input{-webkit-appearance:none;-moz-appearance:none;appearance:none}#jaylog-calc select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath fill='%23e8c56f' d='M6 8 0 0h12z'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:32px!important}#jaylog-calc input::-webkit-inner-spin-button,#jaylog-calc input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}#jaylog-calc select:focus,#jaylog-calc input:focus{outline:2px solid #e8c56f;outline-offset:1px}#jaylog-calc #jc-run{transition:filter .15s}#jaylog-calc #jc-run:hover{filter:brightness(1.07)}#jaylog-calc #jc-run:active{transform:translateY(1px)}#jaylog-calc #jc-out table td{padding:4px 0}@media(max-width:480px){#jaylog-calc label{min-width:100%!important}}</style><p style="margin:0 0 4px;font-size:21px;font-weight:800;color:#e8c56f;">💰 관부가세 계산기</p><p style="margin:0 0 16px;font-size:14px;color:#cfc6b3;">발송 경로·품목·금액만 넣으면 면세 여부와 예상 관세·부가세(고가품은 개별소비세까지)를 계산합니다. (2026년 기준)</p><div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px;"><label style="flex:1;min-width:150px;">발송 경로<br><select id="jc-country" style="width:100%;padding:10px;border-radius:8px;border:1px solid #c9a44a;background:#0f1a30;color:#f5f0e6;font-size:16px;"><option value="us_exp">미국 · 특송(DHL·FedEx·배대지)</option><option value="us_mail">미국 · 우체국 국제우편(EMS)</option><option value="cn_ali" selected>중국 · 알리익스프레스·테무</option><option value="cn_tao">중국 · 타오바오·1688</option><option value="etc">일본·유럽 등 그 외</option></select></label><label style="flex:1;min-width:160px;">품목<br><select id="jc-item" style="width:100%;padding:10px;border-radius:8px;border:1px solid #c9a44a;background:#0f1a30;color:#f5f0e6;font-size:16px;"><option value="8,0,std">일반 생활용품·잡화 (관세 8%)</option><option value="13,0,std">의류·신발 (관세 13%)</option><option value="8,0,lux">가방·지갑·벨트 (관세 8%)</option><option value="8,1,std">건강기능식품·영양제 (관세 8%)</option><option value="8,1,std">화장품·향수 (관세 8%)</option><option value="0,1,std">휴대폰·노트북·카메라 (관세 0%)</option><option value="8,1,std">그 밖의 전자제품 (관세 8%)</option><option value="8,0,lux">시계·주얼리·귀금속 (관세 8%)</option><option value="8,1,std">식품(가공·건조·커피 등) (관세 8%)</option><option value="8,0,std">완구·피규어·프라모델 (관세 8%)</option><option value="8,0,std">골프채·스포츠용품 (관세 8%)</option><option value="0,0,std">도서·서적 (관세 0%)</option></select></label></div><div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px;"><label style="flex:1;min-width:120px;">통화<br><select id="jc-cur" style="width:100%;padding:10px;border-radius:8px;border:1px solid #c9a44a;background:#0f1a30;color:#f5f0e6;font-size:16px;"><option value="usd">미국 달러 ($)</option><option value="cny">중국 위안 (¥)</option></select></label><label style="flex:1;min-width:120px;">물품 가격(<span class="jc-sym">$</span>)<br><input id="jc-price" type="number" min="0" placeholder="예: 180" style="width:100%;padding:10px;border-radius:8px;border:1px solid #c9a44a;background:#0f1a30;color:#f5f0e6;font-size:16px;box-sizing:border-box;"></label><label style="flex:1;min-width:110px;">국제 배송비(<span class="jc-sym">$</span>)<br><input id="jc-ship" type="number" min="0" value="0" style="width:100%;padding:10px;border-radius:8px;border:1px solid #c9a44a;background:#0f1a30;color:#f5f0e6;font-size:16px;box-sizing:border-box;"></label><label style="flex:1;min-width:110px;">환율(원/<span class="jc-sym">$</span>)<br><input id="jc-fx" type="number" min="0" value="1400" style="width:100%;padding:10px;border-radius:8px;border:1px solid #c9a44a;background:#0f1a30;color:#f5f0e6;font-size:16px;box-sizing:border-box;"></label></div><button id="jc-run" type="button" style="width:100%;padding:14px;border:none;border-radius:8px;background:linear-gradient(135deg,#c9a44a,#e8c56f);color:#16233f;font-size:18px;font-weight:700;cursor:pointer;">계산하기</button><div id="jc-out" style="display:none;margin-top:16px;padding:16px;border-radius:10px;background:#0f1a30;border:1px solid #3a4a6b;"></div><p style="margin:14px 0 0;font-size:12.5px;color:#9f9684;">※ 대표 세율 기준의 참고용 계산입니다. 실제 세액은 품목분류(HS코드)·신고 시점 고시환율·개별소비세 기준가격에 따라 달라질 수 있으니 정확한 금액은 <a href="https://www.customs.go.kr" target="_blank" rel="noopener" style="color:#cfc6b3;">관세청</a> 예상세액 조회 또는 국번없이 125로 확인하세요.</p></div>
+<script>(function(){
+var lt=String.fromCharCode(60),gt=String.fromCharCode(62);
+function t(s){return s.split('«').join(lt).split('»').join(gt);}
+var box=document.getElementById('jaylog-calc');if(!box)return;
+var pre=parseInt(box.getAttribute('data-preset'))||0;
+try{box.querySelector('#jc-item').selectedIndex=pre;}catch(e){}
+function won(n){return Math.round(n).toLocaleString('ko-KR')+'원';}
+var CNY_PER_USD=7.1;
+function syncCur(){
+ var cur=box.querySelector('#jc-cur').value;
+ var sym=(cur==='cny')?'¥':'$';
+ var syms=box.querySelectorAll('.jc-sym');for(var i=0;i<syms.length;i++){syms[i].textContent=sym;}
+ var fxEl=box.querySelector('#jc-fx');
+ if(cur==='cny'&&(fxEl.value==='1400'||fxEl.value===''))fxEl.value='195';
+ if(cur==='usd'&&(fxEl.value==='195'||fxEl.value===''))fxEl.value='1400';
+}
+box.querySelector('#jc-cur').addEventListener('change',syncCur);
+box.querySelector('#jc-country').addEventListener('change',function(){
+ box.querySelector('#jc-cur').value=(box.querySelector('#jc-country').value==='cn_tao')?'cny':'usd';
+ syncCur();
+});
+syncCur();
+box.querySelector('#jc-run').addEventListener('click',function(){
+ var price=parseFloat(box.querySelector('#jc-price').value)||0;
+ var ship=parseFloat(box.querySelector('#jc-ship').value)||0;
+ var fx=parseFloat(box.querySelector('#jc-fx').value)||1400;
+ var cty=box.querySelector('#jc-country').value;
+ var cur=box.querySelector('#jc-cur').value;
+ var priceUSD=(cur==='cny')?price/CNY_PER_USD:price;
+ var parts=box.querySelector('#jc-item').value.split(',');
+ var rate=parseFloat(parts[0])/100, excluded=parts[1]==='1', cat=parts[2];
+ var out=box.querySelector('#jc-out');out.style.display='block';
+ if(!(price>0)){out.innerHTML=t('«b style="color:#e8c56f;"»물품 가격을 입력해 주세요.«/b»');return;}
+ var us=(cty==='us_exp');
+ var limit=(us&&!excluded)?200:150;
+ if(priceUSD<=limit){
+  var margin=limit-priceUSD;
+  var note=excluded?t('«br»«span style="color:#cfc6b3;font-size:13px;"»이 품목은 목록통관 배제라 미국발이어도 기준이 150달러입니다.«/span»'):'';
+  out.innerHTML=t('«p style="margin:0;font-size:18px;"»«b style="color:#7fd49a;"»✅ 면세 예상«/b» — 물품가격이 '+limit+'달러 이하라 관세·부가세가 없습니다.«/p»«p style="margin:8px 0 0;font-size:13.5px;color:#cfc6b3;"»면세 한도까지 약 «b style="color:#e8c56f;"»$'+margin.toFixed(0)+'«/b» 남았습니다. (배송비·현지세 포함 결제총액 기준)'+note+'«/p»');
+  return;
+ }
+ var base=(price+ship)*fx;
+ var duty=base*rate;
+ var sct=0, edu=0;
+ if(cat==='lux'){ var ex=Math.max(0,(base+duty)-2000000); sct=ex*0.20; edu=sct*0.30; }
+ var vat=(base+duty+sct+edu)*0.1;
+ var total=duty+sct+edu+vat;
+ var rows=t('«tr»«td style="color:#cfc6b3;"»과세가격 (물품+배송)«/td»«td style="text-align:right;"»'+won(base)+'«/td»«/tr»')
+  +t('«tr»«td style="color:#cfc6b3;"»관세 ('+(rate*100)+'%)«/td»«td style="text-align:right;"»'+won(duty)+'«/td»«/tr»');
+ if(sct>0){
+  rows+=t('«tr»«td style="color:#cfc6b3;"»개별소비세 (200만원 초과분 20%)«/td»«td style="text-align:right;"»'+won(sct)+'«/td»«/tr»')
+   +t('«tr»«td style="color:#cfc6b3;"»교육세 (개소세의 30%)«/td»«td style="text-align:right;"»'+won(edu)+'«/td»«/tr»');
+ }
+ rows+=t('«tr»«td style="color:#cfc6b3;"»부가세 (10%)«/td»«td style="text-align:right;"»'+won(vat)+'«/td»«/tr»');
+ var luxNote=sct>0?t('«p style="margin:8px 0 0;font-size:12.5px;color:#9f9684;"»고가 사치품은 개별소비세·교육세가 더해진 추정입니다. 고가품은 관세청 예상세액으로 확인하세요.«/p»'):'';
+ out.innerHTML=t('«p style="margin:0 0 8px;font-size:18px;"»«b style="color:#e8c56f;"»💸 과세 예상«/b» — '+limit+'달러를 넘어 전체 금액에 과세됩니다.«/p»«table style="width:100%;font-size:15px;border-collapse:collapse;"»'+rows+t('«tr»«td style="padding-top:8px;font-weight:700;color:#e8c56f;border-top:1px solid #3a4a6b;"»총 예상 세금«/td»«td style="padding-top:8px;text-align:right;font-weight:700;font-size:18px;color:#e8c56f;border-top:1px solid #3a4a6b;"»'+won(total)+'«/td»«/tr»«/table»')+luxNote+t('«p style="margin:10px 0 0;font-size:13px;"»전파인증·검역·목록통관 등 세금 외 걸림돌은 «a href="https://jaylog.co.kr/customs-wizard/" style="color:#e8c56f;"»통관 진단«/a»에서 확인하세요.«/p»'));
+});
+})();</script>
+
+<h2 class="wp-block-heading">계산 결과, 이렇게 읽으세요</h2>
+<p>계산기는 <strong>면세 여부부터</strong> 판정합니다. 미국에서 오는 일반 물품은 200달러, 그 밖의 나라나 목록통관이 안 되는 품목(건강기능식품·화장품 등)은 150달러가 기준입니다. 이 금액을 넘으면 <strong>초과분이 아니라 전체 금액</strong>에 관세가 붙고, 여기에 다시 부가세 10%가 더해집니다. 이 구조를 자세히 알고 싶으면 <a href="https://jaylog.co.kr/?p=27">관부가세 계산법 완벽 정리</a>를, 면세 기준이 왜 나라마다 다른지는 <a href="https://jaylog.co.kr/?p=19">관세 면제 기준 150달러</a>를 참고하세요.</p>
+<h2 class="wp-block-heading">계산기 숫자와 실제 고지액이 다를 수 있는 이유</h2>
+<p>이 계산기는 품목별 대표 세율로 계산합니다. 실제 세액은 세관이 매기는 정확한 품목분류(HS코드)와 신고 시점 환율(관세청 고시환율)에 따라 조금 달라질 수 있습니다. 큰 금액을 앞두고 있다면 계산기로 대략을 잡은 뒤, <a href="https://www.customs.go.kr" target="_blank" rel="noopener">관세청</a> 예상세액 조회나 국번없이 125로 최종 확인하는 것을 권합니다.</p>
+<h2 class="wp-block-heading">세금 말고 통관 자체가 궁금하다면</h2>
+<p>전파인증에 걸리는지, 목록통관이 되는지, 수량 한도나 검역은 없는지 등 세금 외의 통관 걸림돌까지 한 번에 확인하려면 <a href="https://jaylog.co.kr/customs-wizard/"><strong>직구 통관 종합 진단</strong></a>을 이용해 보세요. 나라·품목·금액만 고르면 면세 여부부터 인증·검역·개별소비세·합산과세까지 근거와 함께 짚어 드립니다.</p>
