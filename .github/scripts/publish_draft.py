@@ -1,5 +1,6 @@
 # drafts/ 폴더의 초안을 워드프레스에 등록하는 클라우드 스크립트.
 # 초안 형식은 CLAUDE.md의 "drafts/ 초안 형식" 참고.
+from permalinks import resolve_links
 import os, re, json, base64, glob, shutil, datetime, urllib.request, io
 
 import yaml
@@ -98,6 +99,8 @@ def process(path):
             f.write(f"\n\n<!-- 중복감지: 기존 post {eid}(slug {slug}) 있어 재등록 안 함 / "
                     f"{datetime.datetime.now(KST).isoformat()} -->\n")
         return True
+
+    body = resolve_links(body, wp)
 
     def upload_image(brief, suffix):
         """이미지 업로드. 우선순위: drafts/img/<슬러그>-<suffix>.(png|jpg…) 로컬 파일이 있으면

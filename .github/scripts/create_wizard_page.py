@@ -2,6 +2,7 @@
 # 나라·품목·금액을 고르면 면세 여부·인증/검역 리스크·통관 유형·주의점을 한 번에 진단하고
 # 관련 심화글로 연결하는 인터랙티브 도구 — 다른 직구 블로그에 없는 독자 가치 자산(애드센스 저가치 대응).
 # 결과 링크/ID를 review/wizard-page.txt 에 기록.
+from permalinks import resolve_links
 import os, json, base64, urllib.request
 
 USER = "claude"
@@ -69,7 +70,7 @@ def wp(path, method="GET", data=None):
 def main():
     existing = wp(f"/pages?slug={SLUG}&status=publish,draft&_fields=id")
     payload = {"title": "직구 통관 진단 — 면세·인증·통관 한 번에 확인",
-               "slug": SLUG, "status": "publish", "content": CONTENT}
+               "slug": SLUG, "status": "publish", "content": resolve_links(CONTENT, wp)}
     if existing:
         pid = existing[0]["id"]
         r = wp(f"/pages/{pid}", "POST", payload)

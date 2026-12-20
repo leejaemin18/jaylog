@@ -3,6 +3,7 @@
 # 본문에 src="LOCAL:<파일명>" 이 있으면 drafts/img/<파일명>.(png|jpg…) 를 WP 미디어로 올리고
 #   그 URL로 치환한다(본문 이미지 여러 장 삽입용, API 미호출·로컬 드라이브 이미지).
 # 글 단위 실패 격리. 원문 백업은 review/post-{id}.md 에 이미 있음.
+from permalinks import resolve_links
 import os, re, json, base64, glob, io, urllib.request, urllib.error
 
 from PIL import Image
@@ -66,6 +67,15 @@ def main():
             body = open(f, encoding="utf-8").read().strip()
             if len(body) < 300:
                 raise RuntimeError(f"본문이 너무 짧음({len(body)}자) — 생성 오류 의심")
+            # 내보낸 원문이 있으면 작업 도중 바뀐 글은 덮어쓰지 않는다.
+            snapshot = f"review/post-{pid}.md"
+            if os.path.isfile(snapshot):
+                with open(snapshot, encoding="utf-8") as source:
+                    before = source.read().split("\n---\n\n", 1)[1].strip()
+                live = wp(f"/posts/{pid}?context=edit&_fields=content,status")
+                if live["content"]["raw"].replace("\r\n", "\n").strip() != before:
+                    raise RuntimeError("내보낸 후 본문이 변경된 글")
+            body = resolve_links(body, wp)
             body = resolve_local_images(body)  # LOCAL: 이미지 있으면 업로드·치환
             body = add_furniture(body)  # 목차 + 편집자 박스(멱등)
             payload = {"content": body}
@@ -101,12 +111,16 @@ def main():
                         raise RuntimeError(f"slug '{slug}'로도 글을 못 찾음")
                 else:
                     raise
+            if r["content"]["raw"].replace("\r\n", "\n").strip() != body.strip():
+                raise RuntimeError("저장 결과가 요청한 본문과 다름")
             done += 1
             print(f"✅ 적용: id {pid} | {r['title']['rendered'][:36]}")
         except Exception as e:
             failed.append(pid)
             print(f"::warning::id {pid} 실패 — {e}")
     print(f"\n완료: 적용 {done} / 실패 {len(failed)}" + (f" {failed}" if failed else ""))
+    if failed:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

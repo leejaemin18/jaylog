@@ -1,6 +1,7 @@
 # 전 글 SEO 점검 + 안전한 자동 수정 (blog-command의 seo-audit 명령).
 # 점검: 외부링크·내부링크수·이미지/alt·요약(excerpt)·H2수·글자수
 # 자동수정: 요약(excerpt)이 비어 있으면 첫 문단에서 생성해 채움 (Rank Math 메타설명 폴백으로 쓰임)
+from permalinks import internal_count
 import os, re, json, base64, html, urllib.request
 
 USER = "claude"
@@ -36,7 +37,7 @@ def main():
         # 외부 링크(관세청)
         outb = "O" if "customs.go.kr" in raw and "<a href=\"https://www.customs.go.kr" in raw else "X"
         # 내부 링크 수 (jaylog 본문 링크)
-        internal = len(re.findall(r'href="https://jaylog\.co\.kr/\?p=\d+"', raw)) + len(re.findall(r'href="/[a-z]', raw))
+        internal = internal_count(raw)
         # 이미지 / alt 유무
         imgs = re.findall(r"<img[^>]*>", raw)
         with_alt = sum(1 for i in imgs if re.search(r'alt="[^"]+"', i))

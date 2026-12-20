@@ -11,6 +11,7 @@ import os, re, sys, json, base64, html, datetime, urllib.request, urllib.error
 
 sys.path.insert(0, os.path.dirname(__file__))
 from jl_furniture import add_furniture
+from permalinks import resolve_links
 
 USER = "claude"
 PW = os.environ["WP_APP_PASSWORD"]
@@ -112,7 +113,7 @@ def fill(text, cmap):
         if slug not in cmap:
             raise RuntimeError(f"카테고리 '{slug}' 없음 — categories 단계를 먼저 실행하세요")
         return str(cmap[slug][0]) if kind == "CAT" else cmap[slug][1]
-    return re.sub(r"\{\{(CAT|CATURL):([a-z-]+)\}\}", rep, text)
+    return resolve_links(re.sub(r"\{\{(CAT|CATURL):([a-z-]+)\}\}", rep, text), wp)
 
 
 # ---------------- 단계별 ----------------
@@ -302,6 +303,30 @@ def step_nav():
         log("ℹ️ 푸터 메뉴 위치 없음 — 푸터 링크는 대문·편집자 박스로 노출")
 
 
+def step_page_links():
+    """Preserve current page content and change only links and the duplicate home heading."""
+    for slug in ("home", "sitemap", "customs-wizard", "gwanbuga-calculator"):
+        pages = wp(f"/pages?slug={slug}&status=publish&context=edit&_fields=id,content")
+        if len(pages) != 1:
+            raise RuntimeError(f"페이지를 찾을 수 없음: {slug}")
+        pid = pages[0]["id"]
+        old = pages[0]["content"]["raw"]
+        new = resolve_links(old, wp)
+        if slug == "home" and "<!--jaylog-home-->" in old and old.count("<h1 ") == 1:
+            new = new.replace("<h1 ", "<h2 ", 1).replace("</h1>", "</h2>", 1)
+        if old == new:
+            log(f"{slug} 변경 없음")
+            continue
+        if not DRY:
+            os.makedirs("review/backup-structure", exist_ok=True)
+            with open(f"review/backup-structure/page-{pid}.html", "w", encoding="utf-8") as f:
+                f.write(old)
+            result = wp(f"/pages/{pid}", "POST", {"content": new})
+            if result["content"]["raw"].strip() != new.strip():
+                raise RuntimeError(f"저장 결과 확인 필요: {slug}")
+        log(f"{slug} 숫자 주소 및 제목 정리")
+
+
 def step_verify():
     """렌더 결과 점검(읽기 전용): 동적 글목록 블록·목차·편집자 박스·메뉴가 실제로 출력되는지."""
     from index_health import audit
@@ -334,7 +359,7 @@ def step_verify():
 
 STEPS = {"profile": step_profile, "categories": step_categories, "pages": step_pages,
          "home": step_home, "furniture": step_furniture, "nav": step_nav,
-         "verify": step_verify}
+         "page-links": step_page_links, "verify": step_verify}
 
 
 def main():

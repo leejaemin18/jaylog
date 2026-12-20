@@ -1,6 +1,7 @@
 # 라이브 워드프레스의 발행·예약 글 전체 본문을 review/ 폴더로 내려받아 커밋한다.
 # (클라우드 세션은 WP 키가 없어 직접 못 읽으므로, Actions에서 실행해 리포로 가져온다.)
 # 산출물: review/post-{id}.md (본문 전체 + 메타), review/INDEX.md (지표 표)
+from permalinks import internal_count
 import os, re, json, base64, html, urllib.request
 
 USER = "claude"
@@ -36,7 +37,7 @@ def main():
         body_txt = text_of(raw)
         chars = len(body_txt.replace("\n", "").replace(" ", ""))
         h2 = len(re.findall(r"<h2", raw))
-        internal = len(re.findall(r'href="https://jaylog\.co\.kr/\?p=\d+"', raw))
+        internal = internal_count(raw)
         external = len(re.findall(r'href="https?://(?!jaylog\.co\.kr)', raw))
         imgs = re.findall(r"<img[^>]*>", raw)
         with_alt = sum(1 for i in imgs if re.search(r'alt="[^"]+"', i))

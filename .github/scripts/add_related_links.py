@@ -1,5 +1,6 @@
 # 내부링크가 부족한 글에 '함께 읽으면 좋은 글' 블록을 넣는다 (blog-command의 add-related 명령).
 # 고지문 앞에 삽입, 이미 블록이 있으면 건너뜀. 발행글 대상.
+from permalinks import resolve_links
 import os, json, base64, urllib.request
 
 USER = "claude"
@@ -39,7 +40,7 @@ def main():
         items = "".join(f'<li><a href="https://jaylog.co.kr/?p={i}">{t}</a></li>' for i, t in links)
         block = f'<h2 class="wp-block-heading">{MARK}</h2>\n<ul>{items}</ul>\n'
         new = raw.replace(NOTICE, block + NOTICE, 1) if NOTICE in raw else raw + "\n" + block
-        wp(f"/posts/{pid}", "POST", {"content": new})
+        wp(f"/posts/{pid}", "POST", {"content": resolve_links(new, wp)})
         done += 1
         print(f"🔗 관련글 블록 추가: id {pid} | {p['title']['raw'][:28]} → {[i for i,_ in links]}")
     print(f"완료: {done}건")

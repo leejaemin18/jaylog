@@ -2,6 +2,7 @@
 # 각 글은 인라인 계산기 대신 이 페이지로 버튼 링크 → 중복 위젯 복붙 신호 제거(애드센스 대응).
 # 페이지 자체도 설명을 충분히 넣어 '얇은 페이지'가 되지 않게 한다.
 # 결과 링크/ID를 review/calc-page.txt 에 기록(다른 세션이 링크를 알 수 있게).
+from permalinks import resolve_links
 import os, json, base64, re, urllib.request
 
 USER = "claude"
@@ -55,7 +56,7 @@ def wp(path, method="GET", data=None):
 def main():
     existing = wp(f"/pages?slug={SLUG}&status=publish,draft&_fields=id")
     payload = {"title": "관부가세 계산기 — 해외직구 예상 세금 바로 계산",
-               "slug": SLUG, "status": "publish", "content": CONTENT}
+               "slug": SLUG, "status": "publish", "content": resolve_links(CONTENT, wp)}
     if existing:
         pid = existing[0]["id"]
         r = wp(f"/pages/{pid}", "POST", payload)

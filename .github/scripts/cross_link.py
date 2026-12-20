@@ -1,5 +1,6 @@
 # 주제가 겹치는 글을 서로 보완 관계로 연결한다 (blog-command: cross-link).
 # 삭제 대신 상호 링크로 '규정편↔체크리스트편'처럼 묶어 중복 인상 완화. 멱등(마커).
+from permalinks import resolve_links
 import os, re, json, base64, urllib.request
 
 USER = "claude"
@@ -46,7 +47,7 @@ def main():
                 m = re.search(r'<h2[^>]*>\s*자주 묻는 질문', raw)
                 pos = m.start() if m else len(raw)
                 new = raw[:pos] + note + raw[pos:]
-            wp(f"/posts/{pid}", "POST", {"content": new})
+            wp(f"/posts/{pid}", "POST", {"content": resolve_links(new, wp)})
             print(f"✅ 상호 링크 삽입: {pid} → {tgt}")
         except Exception as e:
             print(f"::warning::{pid} 실패 — {e}")
