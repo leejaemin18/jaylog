@@ -1,8 +1,8 @@
 # [409] 플스5·닌텐도 스위치 직구, 세금보다 무서운 전파인증 함정
 
 - status: publish / date: 2026-08-24T11:18:42 / link: https://jaylog.co.kr/%ed%94%8c%ec%8a%a45%c2%b7%eb%8b%8c%ed%85%90%eb%8f%84-%ec%8a%a4%ec%9c%84%ec%b9%98-%ec%a7%81%ea%b5%ac-%ec%84%b8%ea%b8%88%eb%b3%b4%eb%8b%a4-%eb%ac%b4%ec%84%9c%ec%9a%b4-%ec%a0%84%ed%8c%8c%ec%9d%b8/
-- 글자수(공백제외): 2681 / h2: 4 / 표: 2 / 리스트: 2
-- 내부링크: 6 / 외부링크: 0 / 이미지: 4(alt 4)
+- 글자수(공백제외): 2697 / h2: 4 / 표: 2 / 리스트: 2
+- 내부링크: 7 / 외부링크: 0 / 이미지: 4(alt 4)
 - excerpt: 게임기 직구는 관세 8%보다 전파인증이 진짜 복병입니다. 플스5·스위치 실제 세금이 얼마인지 계산해 보고, 1대는 면제되지만 2대부터 통관에서 막히는 전파인증 규정과 미국판·일본판 주의점까지 정리했습니다.
 
 ---
@@ -74,4 +74,7 @@
 <p><strong>Q. 게임기도 전파인증을 받아야 하나요?</strong><br>게임기는 무선(WiFi·블루투스) 기능이 있어 원칙적으로 전파인증(적합성평가) 대상입니다. 다만 개인이 자가사용 목적으로 1대를 들여오면 면제됩니다. 2대 이상이면 면제가 안 돼 통관 보류·반송될 수 있습니다.</p>
 <p><strong>Q. 미국판 게임기를 한국에서 그냥 써도 되나요?</strong><br>닌텐도 스위치는 지역락이 없어 대체로 문제없지만 계정 지역·언어를 확인해야 하고, 플레이스테이션은 계정·일부 디스크 지역 차이가 있습니다. 전압은 프리볼트인지 어댑터를 확인하세요.</p>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"게임기 직구 관세율은 몇 %인가요?","acceptedAnswer":{"@type":"Answer","text":"게임기는 관세율 8%가 적용되고 부가세 10%가 더해집니다. 면세 기준(150달러, 미국발 특송 200달러)을 넘으면 전체 금액에 과세됩니다."}},{"@type":"Question","name":"게임기도 전파인증을 받아야 하나요?","acceptedAnswer":{"@type":"Answer","text":"게임기는 무선(WiFi·블루투스) 기능이 있어 원칙적으로 전파인증(적합성평가) 대상입니다. 다만 개인이 자가사용 목적으로 1대를 들여오면 면제됩니다. 2대 이상이면 면제가 안 돼 통관 보류·반송될 수 있습니다."}},{"@type":"Question","name":"미국판 게임기를 한국에서 그냥 써도 되나요?","acceptedAnswer":{"@type":"Answer","text":"닌텐도 스위치는 지역락이 없어 대체로 문제없지만 계정 지역·언어를 확인해야 하고, 플레이스테이션은 계정·일부 디스크 지역 차이가 있습니다. 전압은 프리볼트인지 어댑터를 확인하세요."}}]}</script>
+<aside class="jl-recent" aria-label="제이로그 최신 글" style="margin:2em 0;padding:20px 22px;background:#f6f9fb;border:1px solid #dbe4eb;border-radius:12px;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere;"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:12px;"><strong style="font-size:18px;color:#17344a;">새로 올라온 직구 가이드</strong><a href="https://jaylog.co.kr/sitemap/" style="font-size:15px;color:#186254;">전체 글 보기 →</a></div>
+<!-- wp:latest-posts {"postsToShow":4,"order":"desc","orderBy":"date","displayPostContent":false,"displayPostDate":false,"className":"jl-latest-guides"} /-->
+</aside>
 <!--jl-editor--><aside class="jl-editor" style="margin:2.4em 0 0;padding:20px 22px;border:1px solid #e3e6ec;border-radius:14px;background:#f8f9fb;line-height:1.75;"><p style="margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.04em;color:#6b7385;">이 글을 정리한 사람</p><p style="margin:0 0 8px;font-size:17px;font-weight:800;color:#1f2a44;"><a href="https://jaylog.co.kr/editor/" style="color:#1f2a44;text-decoration:none;">제이</a> <span style="font-size:14px;font-weight:600;color:#6b7385;">· 제이로그 운영자</span></p><p style="margin:0 0 10px;font-size:15px;color:#3a4150;">해외직구·통관 규정을 처음 직구하는 분도 따라올 수 있게 풀어 씁니다. 관세율·면세 기준 같은 수치는 관세청과 법령 등 공식 자료로 확인하고, 글 안에 출처를 함께 적습니다.</p><p style="margin:0 0 10px;font-size:14px;"><a href="https://jaylog.co.kr/editor/" style="color:#2c4a8a;font-weight:700;">운영자 소개</a> · <a href="https://jaylog.co.kr/editorial-policy/" style="color:#2c4a8a;font-weight:700;">편집 원칙</a> · <a href="https://jaylog.co.kr/contact/" style="color:#2c4a8a;font-weight:700;">틀린 내용 제보하기</a></p><p style="margin:0;font-size:13px;color:#7a8191;">규정이 바뀌거나 오류가 확인되면 본문을 고치고 수정일을 갱신합니다.</p></aside><!--/jl-editor-->

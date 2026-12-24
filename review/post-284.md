@@ -1,8 +1,8 @@
 # [284] 과오납 환급, 직구 관세 더 냈다면 돌려받자 — 경정청구·FTA 사후적용
 
 - status: publish / date: 2026-08-11T20:35:00 / link: https://jaylog.co.kr/%ec%a7%81%ea%b5%ac-%ea%b4%80%ec%84%b8-%eb%8d%94-%eb%83%88%eb%8b%a4%eb%a9%b4-%eb%8f%8c%eb%a0%a4%eb%b0%9b%ec%9e%90-%ea%b3%bc%ec%98%a4%eb%82%a9-%ed%99%98%ea%b8%89%c2%b7%ea%b2%bd%ec%a0%95/
-- 글자수(공백제외): 3086 / h2: 7 / 표: 2 / 리스트: 2
-- 내부링크: 6 / 외부링크: 2 / 이미지: 4(alt 4)
+- 글자수(공백제외): 3102 / h2: 7 / 표: 2 / 리스트: 2
+- 내부링크: 7 / 외부링크: 2 / 이미지: 4(alt 4)
 - excerpt: 세금을 잘못 냈거나 FTA 원산지증명서를 늦게 받았는데 그냥 넘어가지 않으셨나요. 직구 관세를 돌려받는 경정청구·과오납 환급·FTA 사후적용의 기한과 신청 순서를 관세법 근거로 정리했습니다.
 
 ---
@@ -63,4 +63,7 @@
 <p><strong>Q. 반품한 물건의 관세 환급과는 다른 건가요?</strong><br>다릅니다. 반품·반송으로 낸 관세를 되돌려받는 것은 위약물품·자가사용물품 재수출 환급으로, 자가사용 직구품은 6개월 기한이 적용됩니다. 세액 자체가 잘못 매겨진 경우(과다 납부·중복 납부·FTA 미적용)는 경정청구·과오납 환급으로 처리합니다.</p>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"관세 경정청구는 언제까지 할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"최초로 납세신고를 한 날부터 5년 이내에 세관장에게 신고 세액의 경정을 청구할 수 있습니다(관세법 제38조의3). 기간이 길어 몇 달 전, 심지어 몇 년 전 건도 아직 늦지 않은 경우가 많습니다."}},{"@type":"Question","name":"FTA 원산지증명서를 나중에 받았는데 관세를 돌려받을 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 구매 당시 증명서가 없어 일반 세율로 냈더라도, 수입신고 수리일부터 1년 이내에 유효한 원산지증명서를 갖춰 협정관세 사후적용을 신청하면 관세율이 0%인 품목은 낸 관세를 통째로 돌려받을 수 있습니다."}},{"@type":"Question","name":"반품한 물건의 관세 환급과는 다른 건가요?","acceptedAnswer":{"@type":"Answer","text":"다릅니다. 반품·반송으로 낸 관세를 되돌려받는 것은 위약물품·자가사용물품 재수출 환급으로, 자가사용 직구품은 6개월 기한이 적용됩니다. 세액 자체가 잘못 매겨진 경우(과다 납부·중복 납부·FTA 미적용)는 경정청구·과오납 환급으로 처리합니다."}}]}</script>
 <p><em>본 글은 일반 정보 제공 목적이며, 개별 사안은 관세청(국번없이 125) 또는 관세사 확인이 필요합니다.</em></p>
+<aside class="jl-recent" aria-label="제이로그 최신 글" style="margin:2em 0;padding:20px 22px;background:#f6f9fb;border:1px solid #dbe4eb;border-radius:12px;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere;"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:12px;"><strong style="font-size:18px;color:#17344a;">새로 올라온 직구 가이드</strong><a href="https://jaylog.co.kr/sitemap/" style="font-size:15px;color:#186254;">전체 글 보기 →</a></div>
+<!-- wp:latest-posts {"postsToShow":4,"order":"desc","orderBy":"date","displayPostContent":false,"displayPostDate":false,"className":"jl-latest-guides"} /-->
+</aside>
 <!--jl-editor--><aside class="jl-editor" style="margin:2.4em 0 0;padding:20px 22px;border:1px solid #e3e6ec;border-radius:14px;background:#f8f9fb;line-height:1.75;"><p style="margin:0 0 6px;font-size:13px;font-weight:700;letter-spacing:.04em;color:#6b7385;">이 글을 정리한 사람</p><p style="margin:0 0 8px;font-size:17px;font-weight:800;color:#1f2a44;"><a href="https://jaylog.co.kr/editor/" style="color:#1f2a44;text-decoration:none;">제이</a> <span style="font-size:14px;font-weight:600;color:#6b7385;">· 제이로그 운영자</span></p><p style="margin:0 0 10px;font-size:15px;color:#3a4150;">해외직구·통관 규정을 처음 직구하는 분도 따라올 수 있게 풀어 씁니다. 관세율·면세 기준 같은 수치는 관세청과 법령 등 공식 자료로 확인하고, 글 안에 출처를 함께 적습니다.</p><p style="margin:0 0 10px;font-size:14px;"><a href="https://jaylog.co.kr/editor/" style="color:#2c4a8a;font-weight:700;">운영자 소개</a> · <a href="https://jaylog.co.kr/editorial-policy/" style="color:#2c4a8a;font-weight:700;">편집 원칙</a> · <a href="https://jaylog.co.kr/contact/" style="color:#2c4a8a;font-weight:700;">틀린 내용 제보하기</a></p><p style="margin:0;font-size:13px;color:#7a8191;">규정이 바뀌거나 오류가 확인되면 본문을 고치고 수정일을 갱신합니다.</p></aside><!--/jl-editor-->
