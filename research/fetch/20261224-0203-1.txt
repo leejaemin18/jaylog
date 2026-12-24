@@ -1,0 +1,7 @@
+URL: https://jaylog.co.kr/robots.txt
+가져온 시각(UTC): 20261224-0203
+
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Sitemap: https://jaylog.co.kr/sitemap_index.xml
