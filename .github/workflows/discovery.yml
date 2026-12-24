@@ -1,0 +1,33 @@
+name: 새 글 검색 경로 점검
+
+on:
+  workflow_run:
+    workflows: ["초안 자동 등록 — 썸네일 생성 + 워드프레스 예약"]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: "17 0,12 * * *" # KST 09:17, 21:17. 워드프레스 직접 발행 및 예약 글 포함
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jaylog-discovery
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/scripts
+      - name: 공개 글과 사이트맵·RSS·본문 링크 대조
+        env:
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+          DRY_RUN: "1"
+        run: python3 .github/scripts/discovery.py

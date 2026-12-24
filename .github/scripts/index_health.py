@@ -9,19 +9,30 @@ from xml.etree import ElementTree
 import re
 
 SITE = "https://jaylog.co.kr/"
+INDEX = SITE + "sitemap_index.xml"
 
 
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()
         self.links = []
+        self.recent_links = []
+        self.in_recent = False
         self.canonical = []
         self.robots = []
         self.h1 = 0
 
+    def handle_endtag(self, tag):
+        if tag == "aside":
+            self.in_recent = False
+
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == "aside":
+            self.in_recent = "jl-recent" in (a.get("class") or "").split()
         if tag == "a" and a.get("href"):
+            if self.in_recent:
+                self.recent_links.append(a["href"])
             self.links.append(a["href"])
         if tag == "link" and "canonical" in (a.get("rel") or "").lower().split():
             self.canonical.append(unquote(a.get("href") or ""))
@@ -58,17 +69,27 @@ def inspect_page(url):
         return [f"조회 오류 {getattr(exc, 'code', type(exc).__name__)}"], []
 
 
+def load_sitemaps():
+    index = ElementTree.fromstring(fetch(INDEX)[3])
+    maps = [e.text for e in index.findall("{*}sitemap/{*}loc")]
+    # Rank Math can split post-sitemap.xml into post-sitemap1.xml, etc.
+    parts = [u for u in maps if re.fullmatch(re.escape(SITE) + r"post-sitemap\d*\.xml", u)]
+    if not parts:
+        raise ValueError("사이트맵 색인에서 글 사이트맵을 찾지 못했습니다.")
+    urls = []
+    for part in parts:
+        root = ElementTree.fromstring(fetch(part)[3])
+        urls.extend(unquote(e.text) for e in root.findall("{*}url/{*}loc"))
+    return maps, urls
+
+
 def audit(posts, log):
     by_url = {unquote(p["link"]): p["id"] for p in posts}
     ids = set(by_url.values())
     if len(ids) != len(posts):
         raise ValueError("발행 글 주소 중복")
-    _, _, _, index = fetch(SITE + "sitemap_index.xml")
-    maps = [node.text for node in ElementTree.fromstring(index).findall("{*}sitemap/{*}loc")]
-    log(f"사이트맵 색인 · 하위 {len(maps)}개 · 글 사이트맵 연결 {SITE + 'post-sitemap.xml' in maps}")
-    _, _, _, xml = fetch(SITE + "post-sitemap.xml")
-    root = ElementTree.fromstring(xml)
-    locs = [unquote(loc.text) for loc in root.findall("{*}url/{*}loc")]
+    maps, locs = load_sitemaps()
+    log(f"사이트맵 색인 · 하위 {len(maps)}개 · 글 사이트맵 연결 확인")
     log(f"발행 {len(ids)}편 · 글 XML {len(locs)}개 · 중복 {len(locs)-len(set(locs))} · "
         f"누락 {sorted(ids - {by_url[u] for u in locs if u in by_url})} · 기타 {sorted(set(locs)-by_url.keys())}")
     _, _, _, raw = fetch(SITE + "robots.txt")
